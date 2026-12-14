@@ -1,5 +1,7 @@
 # Trapiche manuscript analyses
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25190066.svg)](https://doi.org/10.5281/zenodo.25190066)
+
 Code and intermediate data behind the figures and tables of
 "Trapiche: Biome classification of metagenomic datasets using text and taxonomic profiles".
 
