@@ -1,0 +1,10 @@
+{
+  "n_samples": 6050,
+  "n_studies": 93,
+  "n_samples_multiple_runs": 110,
+  "n_files": 6173,
+  "n_unique_taxonomy_strings": 11947,
+  "otu_rows_dropped_no_k__": 2,
+  "reads_dropped_no_k__": 3.0,
+  "samples_with_no_kept_rows": 0
+}

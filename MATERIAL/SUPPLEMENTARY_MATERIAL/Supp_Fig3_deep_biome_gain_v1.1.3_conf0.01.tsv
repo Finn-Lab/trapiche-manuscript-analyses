@@ -1,0 +1,9 @@
+term	gold_term	n_previous	n_updated	pct_change	f1	curated_support	precision	recall	eligible
+Human:skin	root:host_associated:human:skin	13016	18679	43.5079901659496	0.75	14	0.6666666666666666	0.8571428571428571	True
+Fish:digestive_system	root:host_associated:fish:digestive_system	2055	2233	8.661800486618004	0.8	6	1.0	0.6666666666666666	True
+Terrestrial:soil	root:environmental:terrestrial:soil	29839	30877	3.4786688561949126	0.7843137254901961	31	1.0	0.6451612903225806	True
+Plants:rhizoplane	root:host_associated:plants:rhizoplane	1349	1393	3.261675315048184	0.7499999999999999	5	1.0	0.6	True
+Aquatic	root:environmental:aquatic	359	359	0.0	0.7218045112781954	73	0.8	0.6575342465753424	False
+Fish	root:host_associated:fish	1055	1055	0.0	0.8333333333333334	6	0.8333333333333334	0.8333333333333334	False
+Mammals	root:host_associated:mammals	3888	3888	0.0	0.7200000000000001	11	0.6428571428571429	0.8181818181818182	False
+Plants	root:host_associated:plants	9128	9128	0.0	0.7857142857142857	14	0.7857142857142857	0.7857142857142857	False

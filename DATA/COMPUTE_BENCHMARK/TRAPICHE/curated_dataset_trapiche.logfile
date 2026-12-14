@@ -1,0 +1,76 @@
+2025-10-29 12:58:36,692 trapiche.cli [INFO] trapiche CLI invoked | command_line_arguments='~/miniforge3/envs/trapiche_cpu/bin/trapiche ANALYSIS/samples_metadata.ndjson -o ANALYSIS/trapiche_analysis_output.ndjson --disable-minimal-result --sample-study-text-heuristic'
+2025-10-29 12:58:36,692 trapiche.cli [INFO] Parsed arguments: Namespace(input='ANALYSIS/samples_metadata.ndjson', output='ANALYSIS/trapiche_analysis_output.ndjson', disable_minimal_result=True, run_text=True, run_vectorise=True, run_taxonomy=True, sample_study_text_heuristic=True, log_file='trapiche.log', log_level=20)
+2025-10-29 12:58:36,787 trapiche.api [INFO] TrapicheWorkflowFromSequence created
+2025-10-29 12:58:36,807 trapiche.api [INFO] workflow_params | TrapicheWorkflowParams(run_text=True, keep_text_results=True, run_vectorise=True, keep_vectorise_results=False, run_taxonomy=True, keep_taxonomy_results=True, output_keys=None, sample_study_text_heuristic=True)
+2025-10-29 12:58:36,816 trapiche.api [INFO] text_params | TextToBiomeParams(device=None, max_length=256, threshold_rule=0.01, split_sentences=False, hf_model='SantiagoSanchezF/trapiche-biome-classifier-text', model_version='1.0')
+2025-10-29 12:58:36,835 trapiche.api [INFO] vectorise_params | TaxonomyToVectorParams(hf_model='SantiagoSanchezF/trapiche-biome-vectorizer-taxonomy', model_version='1.0')
+2025-10-29 12:58:36,855 trapiche.api [INFO] taxonomy_params | TaxonomyToBiomeParams(batch_size=200, k_knn=-1, dominance_threshold=0.5, top_prob_diff_threshold=0.05, top_prob_ratio_threshold=0.9, hf_model='SantiagoSanchezF/trapiche-biome-classifier-taxonomy', model_version='1.0')
+2025-10-29 12:58:36,867 trapiche.workflow [INFO] Running Trapiche workflow | run_text=True | run_vectorise=True | run_taxonomy=True | sample_study_text_heuristic=True
+2025-10-29 12:58:36,884 trapiche.workflow [INFO] Running TextToBiome step | use_heuristic=True
+2025-10-29 13:06:14,482 trapiche.workflow [INFO] Running Taxonomy Vectorization step | model_name=SantiagoSanchezF/trapiche-biome-vectorizer-taxonomy | model_version=1.0
+2025-10-29 13:06:57,400 trapiche.taxonomy_vectorization [INFO] Loading biome embeddings (full_model=False)
+2025-10-29 13:06:57,591 trapiche.taxonomy_vectorization [INFO] Loading taxonomy_graph file=~/.cache/huggingface/hub/models--SantiagoSanchezF--trapiche-biome-vectorizer-taxonomy/snapshots/8685716e143c4961855f6b9e01fb95f046caeea6/1.0/taxonomy_graph_1.0.graphml
+2025-10-29 13:07:05,044 trapiche.workflow [INFO] Running TaxonomyToBiome step | model_name=SantiagoSanchezF/trapiche-biome-classifier-taxonomy | model_version=1.0
+2025-10-29 13:07:05,058 trapiche.taxonomy_prediction [INFO] predict_runs called n_samples=405
+2025-10-29 13:07:05,068 trapiche.taxonomy_prediction [INFO] vectorise_run output shape=(405, 200)
+2025-10-29 13:07:05,079 trapiche.taxonomy_prediction [INFO] Starting full stack prediction
+2025-10-29 13:08:46,658 trapiche.taxonomy_prediction [INFO] Starting batch KNN refinement of predictions
+2025-10-29 13:08:46,664 trapiche.taxonomy_prediction [INFO] k_knn <= 0; skipping KNN refinement
+2025-10-29 13:08:46,670 trapiche.taxonomy_prediction [INFO] Starting batch KNN refinement of predictions
+2025-10-29 13:08:46,682 trapiche.taxonomy_prediction [INFO] k_knn <= 0; skipping KNN refinement
+2025-10-29 13:08:46,694 trapiche.taxonomy_prediction [INFO] Starting full stack prediction
+2025-10-29 13:08:54,980 trapiche.taxonomy_prediction [INFO] Starting batch KNN refinement of predictions
+2025-10-29 13:08:54,985 trapiche.taxonomy_prediction [INFO] k_knn <= 0; skipping KNN refinement
+2025-10-29 13:08:54,986 trapiche.taxonomy_prediction [INFO] Starting batch KNN refinement of predictions
+2025-10-29 13:08:54,996 trapiche.taxonomy_prediction [INFO] k_knn <= 0; skipping KNN refinement
+2025-10-29 13:08:55,004 trapiche.taxonomy_prediction [INFO] Starting full stack prediction
+2025-10-29 13:08:56,615 trapiche.taxonomy_prediction [INFO] Starting batch KNN refinement of predictions
+2025-10-29 13:08:56,624 trapiche.taxonomy_prediction [INFO] k_knn <= 0; skipping KNN refinement
+2025-10-29 13:08:56,636 trapiche.taxonomy_prediction [INFO] Starting batch KNN refinement of predictions
+2025-10-29 13:08:56,646 trapiche.taxonomy_prediction [INFO] k_knn <= 0; skipping KNN refinement
+2025-10-29 13:08:56,654 trapiche.taxonomy_prediction [INFO] chunked_fuzzy_prediction output size=405
+2025-10-29 13:08:56,707 trapiche.api [INFO] Workflow finished
+2025-10-29 13:08:56,715 trapiche.cli [INFO] Writing results to | output_path=ANALYSIS/trapiche_analysis_output.ndjson
+
+jobinfo 62957040
+Name                : wrap
+Partition           : standard
+Nodes               : compute-node
+Cores               : 1
+GPUs                : 0
+State               : RUNNING
+ExitCode            : --
+Submit              : 2025-10-29T12:33:37
+Start               : 2025-10-29T12:33:39
+End                 : --
+Waited              :   00:00:02
+Reserved walltime   : 2-00:00:00
+Used walltime       :   00:10:21
+Used CPU time       :   00:00:00
+% User (Computation): --
+% System (I/O)      : --
+Mem reserved        : 76G
+Max Mem used        : 22.79G (compute-node)
+Max Disk Write      : 1.00M (compute-node)
+Max Disk Read       : 597.27M (compute-node)
+(trapiche_cpu) bash-5.1$ jobinfo 62957040
+Name                : wrap
+Partition           : standard
+Nodes               : compute-node
+Cores               : 1
+GPUs                : 0
+State               : COMPLETED
+ExitCode            : 0:0
+Submit              : 2025-10-29T12:33:37
+Start               : 2025-10-29T12:33:39
+End                 : 2025-10-29T12:45:43
+Waited              :   00:00:02
+Reserved walltime   : 2-00:00:00
+Used walltime       :   00:12:04
+Used CPU time       :   00:03:56
+% User (Computation): 91.40%
+% System (I/O)      :  8.60%
+Mem reserved        : 76G
+Max Mem used        : 41.41G (compute-node)
+Max Disk Write      : 2.32M (compute-node)
+Max Disk Read       : 9.91G (compute-node)

@@ -1,0 +1,13 @@
+method,method_label,metric,point,ci_low,ci_high,boot_se,boot_mean,n_reps,bootstrap,n_eval_samples,n_eval_studies
+onn4mst_0.5,ONN4MST,precision,0.7804,0.6947,0.8579,0.0423,0.7785,1000,study-level,5268,91
+onn4mst_0.5,ONN4MST,recall,0.7575,0.6742,0.8295,0.0406,0.7556,1000,study-level,5268,91
+onn4mst_0.5,ONN4MST,fmax,0.7688,0.6867,0.8432,0.0408,0.7668,1000,study-level,5268,91
+onn4mst_0.5,ONN4MST,tau_at_fmax,0.0100,0.0100,0.0100,0.0000,0.0100,1000,study-level,5268,91
+trapiche_taxo,Trapiche (taxonomy only),precision,0.7878,0.7005,0.8626,0.0413,0.7869,1000,study-level,5268,91
+trapiche_taxo,Trapiche (taxonomy only),recall,0.8002,0.7285,0.8552,0.0329,0.7978,1000,study-level,5268,91
+trapiche_taxo,Trapiche (taxonomy only),fmax,0.7939,0.7159,0.8574,0.0364,0.7922,1000,study-level,5268,91
+trapiche_taxo,Trapiche (taxonomy only),tau_at_fmax,0.0100,0.0100,0.1600,0.0561,0.0464,1000,study-level,5268,91
+trapiche_full,Trapiche (taxonomy + text),precision,0.8852,0.8138,0.9429,0.0335,0.8858,1000,study-level,5268,91
+trapiche_full,Trapiche (taxonomy + text),recall,0.8177,0.7344,0.8811,0.0368,0.8169,1000,study-level,5268,91
+trapiche_full,Trapiche (taxonomy + text),fmax,0.8501,0.7742,0.9095,0.0341,0.8498,1000,study-level,5268,91
+trapiche_full,Trapiche (taxonomy + text),tau_at_fmax,0.0100,0.0100,0.0100,0.0000,0.0100,1000,study-level,5268,91

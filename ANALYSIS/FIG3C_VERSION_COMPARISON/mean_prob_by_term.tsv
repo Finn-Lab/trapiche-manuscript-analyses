@@ -1,0 +1,65 @@
+project	term	ORIGINAL_old	ORIGINAL_v1.1.2	v1.0.3__A_old_text_old_files	v1.0.3__B_new_text_new_files	v1.0.3__C_old_text_new_files	v1.0.4__A_old_text_old_files	v1.0.4__B_new_text_new_files	v1.0.4__C_old_text_new_files	v1.1.2-candidatus-patched__A_old_text_old_files	v1.1.2-candidatus-patched__B_new_text_new_files	v1.1.2__A_old_text_old_files	v1.1.2__B_new_text_new_files	v1.1.2__C_old_text_new_files	v1.1.2__D_new_proj_text_old_samp_text_new_files
+PRJEB14822	root:environmental:aquatic:lentic	0.0171	0.0234	0.0171	0.0171	0.0171	0.0171	0.0171	0.0171	0.0171	0.0171	0.0234	0.0234	0.0234	0.0234
+PRJEB14822	root:host_associated:cnidaria		0.0001										0.0001		
+PRJEB14822	root:host_associated:fish:digestive_system	0.0514	0.0485	0.0514	0.0491	0.0514	0.0514	0.0491	0.0514	0.0514	0.0491	0.0503	0.0485	0.0503	0.0503
+PRJEB14822	root:host_associated:fish:skin	0.0411	0.0351	0.0411	0.0405	0.0411	0.0411	0.0405	0.0411	0.0411	0.0405	0.0357	0.0351	0.0357	0.0357
+PRJEB15194	root:environmental:terrestrial:soil	0.2118	0.3662	0.2286	0.3006	0.2286	0.2118	0.2911	0.2118	0.2118	0.2911	0.2892	0.3662	0.2892	0.2892
+PRJEB15194	root:host_associated:plants:phylloplane	0.002	0.002	0.002	0.002	0.002	0.002	0.002	0.002	0.002	0.002	0.002	0.002	0.002	0.002
+PRJEB15194	root:host_associated:plants:rhizoplane	0.1575	0.1043	0.1575	0.0732	0.1575	0.1575	0.0732	0.1575	0.1575	0.0732	0.304	0.1043	0.304	0.304
+PRJEB15194	root:host_associated:plants:rhizosphere	0.015	0.0371	0.015	0.0139	0.015	0.015	0.0139	0.015	0.015	0.0139	0.0402	0.0371	0.0402	0.0402
+PRJEB15194	root:host_associated:plants:root	0.0168	0.0468	0.0168	0.0174	0.0168	0.0168	0.0174	0.0168	0.0168	0.0174	0.0495	0.0468	0.0495	0.0495
+PRJEB18644	root:environmental:terrestrial:volcanic	0.0156	0.0244	0.0156	0.0168	0.0156	0.0156	0.0168	0.0156	0.0156	0.0168	0.0242	0.0244	0.0242	0.0242
+PRJEB18644	root:host_associated:plants:rhizosphere		0.0027		0.0013			0.0013			0.0013		0.0027		
+PRJEB18644	root:host_associated:plants:root	0.0208	0.0257	0.0208	0.0256	0.0208	0.0208	0.0256	0.0208	0.0208	0.0256	0.0209	0.0257	0.0209	0.0257
+PRJEB5714	root:environmental:aquatic:freshwater	0.0035		0.0059		0.0062	0.0035		0.0055	0.0035		0.0023		0.0025	0.0025
+PRJEB5714	root:environmental:aquatic:lentic	0.0046	0.0002	0.0046	0.0001	0.0056	0.0046	0.0001	0.0056	0.0046	0.0001	0.0092	0.0002	0.0109	0.0109
+PRJEB5714	root:environmental:terrestrial:soil	0.3801		0.3801		0.3989	0.3801		0.3989	0.3801		0.3181		0.3496	0.3496
+PRJEB5714	root:host_associated:algae	0.0	0.0	0.0	0.0001	0.0	0.0	0.0001	0.0	0.0	0.0001	0.0	0.0	0.0	0.0
+PRJEB5714	root:host_associated:amphibia	0.1049	0.0676	0.1049	0.0676	0.1049	0.1049	0.0676	0.1049	0.1049	0.0676	0.1049	0.0676	0.1049	0.1049
+PRJEB5714	root:host_associated:animal:digestive_system	0.6671	0.6667	0.6671	0.6686	0.6692	0.6671	0.6686	0.6692	0.6671	0.6686	0.6649	0.6667	0.6673	0.6673
+PRJEB5714	root:host_associated:cnidaria	0.0783	0.0	0.0783	0.0	0.0371	0.0783	0.0	0.0371	0.0783	0.0	0.1394	0.0	0.0703	0.0703
+PRJEB5714	root:host_associated:fungi	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+PRJEB5714	root:host_associated:human:digestive_system		0.1972		0.2341			0.1995			0.1995		0.1972		
+PRJEB5714	root:host_associated:human:skin	0.6014		0.6014		0.609	0.6014		0.609	0.6014		0.5904		0.598	0.598
+PRJEB5714	root:host_associated:mammals:digestive_system	0.5879	0.5871	0.5879	0.5856	0.5986	0.5879	0.5856	0.5986	0.5879	0.5856	0.5887	0.5871	0.5999	0.5999
+PRJEB5714	root:host_associated:microbial:bacteria	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+PRJEB5714	root:host_associated:plants:rhizosphere		0.1312		0.0854			0.0854			0.0854		0.1312		
+PRJEB6345	root:host_associated:animal:digestive_system	0.5232	0.4056	0.5232	0.4056	0.5232	0.5232	0.4056	0.5232	0.5232	0.4056	0.5232	0.4056	0.5232	0.5232
+PRJEB6345	root:host_associated:human			0.4952	0.5482	0.4952									
+PRJEB6345	root:host_associated:human:digestive_system	0.3083	0.3421	0.309	0.3422	0.309	0.3083	0.3413	0.3083	0.3083	0.3413	0.3091	0.3421	0.3091	0.3339
+PRJEB6345	root:host_associated:human:reproductive_system	0.2729	0.2691	0.2729	0.2691	0.2729	0.2729	0.2691	0.2729	0.2729	0.2691	0.2729	0.2691	0.2729	0.2882
+PRJEB6345	root:host_associated:human:respiratory_system	0.2857	0.3012	0.3451	0.3457	0.3451	0.2857	0.3048	0.2857	0.2857	0.3048	0.2822	0.3012	0.2822	0.3011
+PRJEB6345	root:host_associated:human:skin	0.3107	0.2959	0.311	0.2935	0.311	0.3107	0.2959	0.3107	0.3107	0.2959	0.3107	0.2959	0.3107	0.3347
+PRJEB6345	root:host_associated:mammals:digestive_system	0.4154	0.4154				0.4154	0.4154	0.4154	0.4154	0.4154	0.4154	0.4154	0.4154	0.4154
+PRJEB6345	root:host_associated:mammals:respiratory_system		0.1321					0.1321			0.1321		0.1321		
+PRJEB6345	root:host_associated:mammals:skin		0.04		0.04			0.04			0.04		0.04		
+PRJEB6345	root:host_associated:microbial:bacteria	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+PRJNA355323	root:engineered:built_environment	0.4645	0.4964	0.4498	0.4954	0.4498	0.4645	0.4964	0.4645	0.4645	0.4964	0.4645	0.4964	0.4645	0.4647
+PRJNA355323	root:environmental:air	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+PRJNA355323	root:environmental:aquatic:freshwater	0.0022	0.004	0.0028	0.0043	0.0028	0.0022	0.0041	0.0022	0.0022	0.0041	0.0022	0.004	0.0022	0.0022
+PRJNA355323	root:environmental:aquatic:lentic	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+PRJNA355323	root:environmental:aquatic:non_marine_saline_and_alkaline	0.0074	0.0	0.0074	0.0001	0.0074	0.0074	0.0001	0.0074	0.0074	0.0001	0.0072	0.0	0.0072	0.0072
+PRJNA355323	root:environmental:aquatic:sediment	0.0002	0.0001	0.0002	0.0001	0.0002	0.0002	0.0001	0.0002	0.0002	0.0001	0.0002	0.0001	0.0002	0.0002
+PRJNA355323	root:environmental:aquatic:thermal_springs		0.0		0.0001			0.0001			0.0001		0.0		
+PRJNA355323	root:environmental:terrestrial:asphalt_lakes	0.4999	0.4997	0.419	0.4477	0.419	0.4999	0.4997	0.4999	0.4999	0.4997	0.4999	0.4997	0.4999	0.4999
+PRJNA355323	root:environmental:terrestrial:deep_subsurface		0.0002		0.0002			0.0002			0.0002		0.0002		
+PRJNA355323	root:environmental:terrestrial:geologic		0.0		0.0			0.0			0.0		0.0		
+PRJNA355323	root:environmental:terrestrial:rock_dwelling_(subaerial_biofilm)			0.3188		0.3188									
+PRJNA355323	root:environmental:terrestrial:soil		0.0007		0.0007			0.0006			0.0006		0.0007		
+PRJNA355323	root:environmental:terrestrial:volcanic	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+PRJNA355323	root:host_associated:algae	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+PRJNA355323	root:host_associated:amphibia				0.3148										
+PRJNA355323	root:host_associated:birds:digestive_system	0.0037	0.0015	0.0037	0.0019	0.0037	0.0037	0.0019	0.0037	0.0037	0.0019	0.0033	0.0015	0.0033	0.0033
+PRJNA355323	root:host_associated:cnidaria	0.0002	0.0	0.0002	0.0	0.0002	0.0002	0.0	0.0002	0.0002	0.0	0.0003	0.0	0.0003	0.0003
+PRJNA355323	root:host_associated:fungi	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+PRJNA355323	root:host_associated:human			0.3378	0.5282	0.3378									
+PRJNA355323	root:host_associated:human:digestive_system	0.1885	0.1226	0.1933	0.1357	0.1933	0.1885	0.1478	0.1885	0.1885	0.1478	0.1724	0.1226	0.1724	0.1724
+PRJNA355323	root:host_associated:human:reproductive_system	0.3292		0.3292		0.3292	0.3292		0.3292	0.3292		0.3168		0.3168	0.3168
+PRJNA355323	root:host_associated:human:skin	0.3622	0.2417	0.3683	0.2272	0.3683	0.3622	0.2272	0.3622	0.3622	0.2272	0.3687	0.2417	0.3687	0.3687
+PRJNA355323	root:host_associated:mammals:skin	0.1015		0.1015		0.1015	0.1015		0.1015	0.1015		0.1026		0.1026	0.1026
+PRJNA355323	root:host_associated:microbial:bacteria	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+PRJNA355323	root:host_associated:mollusca:digestive_system	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+PRJNA355323	root:host_associated:plants:phylloplane	0.0019	0.0018	0.0019	0.0017	0.0019	0.0019	0.0017	0.0019	0.0019	0.0017	0.0019	0.0018	0.0019	0.0019
+PRJNA355323	root:host_associated:plants:root	0.0017	0.0022	0.0017	0.0021	0.0017	0.0017	0.0021	0.0017	0.0017	0.0021	0.0019	0.0022	0.0019	0.0019
+PRJNA355323	root:host_associated:reptile:oral_cavity	0.0009		0.0009		0.0009	0.0009		0.0009	0.0009		0.001		0.001	0.001
+PRJNA355323	root:host_associated:tunicates			0.4418	0.4267	0.4418									

@@ -1,0 +1,10 @@
+method,method_label,metric,point,ci_low,ci_high,boot_se,boot_mean,n_reps,bootstrap,n_eval_samples,n_eval_studies
+onn4mst_0.5,ONN4MST,precision,0.6043,0.4590,0.6970,0.0618,0.5819,1000,study-level,4468,87
+onn4mst_0.5,ONN4MST,recall,0.3218,0.2325,0.3732,0.0358,0.3089,1000,study-level,4468,87
+onn4mst_0.5,ONN4MST,f1,0.4199,0.3154,0.4726,0.0407,0.4025,1000,study-level,4468,87
+trapiche_taxo,Trapiche (taxonomy only),precision,0.6427,0.5164,0.7111,0.0517,0.6172,1000,study-level,4468,87
+trapiche_taxo,Trapiche (taxonomy only),recall,0.4695,0.3808,0.5288,0.0378,0.4527,1000,study-level,4468,87
+trapiche_taxo,Trapiche (taxonomy only),f1,0.5426,0.4465,0.5937,0.0382,0.5214,1000,study-level,4468,87
+trapiche_full,Trapiche (taxonomy + text),precision,0.8652,0.7862,0.9033,0.0305,0.8466,1000,study-level,4468,87
+trapiche_full,Trapiche (taxonomy + text),recall,0.7485,0.6736,0.8476,0.0448,0.7527,1000,study-level,4468,87
+trapiche_full,Trapiche (taxonomy + text),f1,0.8026,0.7328,0.8670,0.0344,0.7964,1000,study-level,4468,87

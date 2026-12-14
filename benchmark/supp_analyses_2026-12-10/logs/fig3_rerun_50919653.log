@@ -1,0 +1,64 @@
+no threshold: reproduces figure3a_sunburst_term_f1.tsv and the v1.1.3 curated predictions
+no threshold: reproduces Figure_3b_percentage_increase_v1.1.3.tsv
+
+panel a (curated):
+  curated samples whose label reaches a Figure 2a pair: 237 / 267, 60 studies, 29 pairs
+written MATERIAL/IMAGES/Figure_3a_partial_f1_v1.1.3_conf0.01.pdf
+  curated, all calls: samples kept: 237 / 237 (100.0%)
+  curated, all calls: precision / recall / F1 (95% study bootstrap): 0.58 (0.48-0.67) / 0.58 (0.48-0.67) / 0.58 (0.48-0.67)
+  curated, score >= 0.01: samples kept: 180 / 237 (75.9%)
+  curated, score >= 0.01: precision / recall / F1 (95% study bootstrap): 0.68 (0.58-0.77) / 0.68 (0.58-0.77) / 0.68 (0.58-0.77)
+  curated, F1 difference, score >= 0.01 minus all calls: +0.10 (+0.05 to +0.16), bootstrap p = 0.000
+  curated, score < 0.01 (discarded): F1 (95% study bootstrap): 0.26 (0.11-0.45) on 57 samples
+  curated, samples where precision != recall (prediction above pair level): 0
+supplementary: F1 curve against MGnify labels:
+  MGnify labels: samples dropped as in the taxonomy training set: 243939
+written MATERIAL/IMAGES/Supp_Fig5_partial_f1_mgnify_v1.1.3_conf0.01.pdf
+  MGnify labels, all calls: samples kept: 86,112 / 86,112 (100.0%)
+  MGnify labels, all calls: precision / recall / F1 (95% study bootstrap): 0.61 (0.56-0.66) / 0.61 (0.56-0.66) / 0.61 (0.56-0.66)
+  MGnify labels, score >= 0.01: samples kept: 69,680 / 86,112 (80.9%)
+  MGnify labels, score >= 0.01: precision / recall / F1 (95% study bootstrap): 0.73 (0.69-0.77) / 0.73 (0.69-0.77) / 0.73 (0.69-0.77)
+  MGnify labels, F1 difference, score >= 0.01 minus all calls: +0.12 (+0.09 to +0.15), bootstrap p = 0.000
+  MGnify labels: studies: 970
+
+panel b:
+  shallow samples with a confident call: 17,398 / 21,990 (79.1%)
+  shallow samples without (score < TAU): 4,592
+  panel b: other biomes (pairs with fewer than 100 confident samples, human respiratory system, calls above pair level): 23 pairs + 92 calls above pair level, 787 samples
+  panel b F1, Human : skin: 0.76 (0.56-0.91); P 0.67 on 18 predicted, R 0.89 on 14 labelled; 20 curated samples from 5 studies
+  panel b F1, Aquatic : freshwater: 0.79 (0.56-0.92); P 0.75 on 12 predicted, R 0.83 on 9 labelled; 14 curated samples from 5 studies
+  panel b F1, Non-human : digestive system: 0.58 (0.32-0.79); P 0.41 on 17 predicted, R 1.00 on 6 labelled; 17 curated samples from 6 studies
+  panel b F1, Aquatic : marine: 0.77 (0.67-0.86); P 0.76 on 42 predicted, R 0.78 on 46 labelled; 56 curated samples from 19 studies
+  panel b F1, Human : digestive system: 1.00 (1.00-1.00); P 1.00 on 2 predicted, R 1.00 on 2 labelled; 2 curated samples from 2 studies
+  panel b F1, Terrestrial : soil: 0.93 (0.83-1.00); P 1.00 on 20 predicted, R 0.87 on 23 labelled; 23 curated samples from 9 studies
+  panel b F1, Plants : root: 0.67 (0.36-1.00); P 0.50 on 5 predicted, R 1.00 on 2 labelled; 5 curated samples from 3 studies
+  panel b F1, Engineered : built environment: 0.50 (0.15-0.77); P 0.80 on 5 predicted, R 0.36 on 11 labelled; 12 curated samples from 5 studies
+  panel b F1, Plants : rhizosphere: 0.76 (0.45-0.96); P 0.67 on 6 predicted, R 0.88 on 4 labelled; 7 curated samples from 3 studies
+  panel b F1, Human : reproductive system: nan (nan-nan); P 0.50 on 1 predicted, R nan on 0 labelled; 1 curated samples from 1 studies
+  panel b F1, Invertebrates : arthropoda: 0.50 (0.22-0.89); P 0.33 on 6 predicted, R 1.00 on 2 labelled; 6 curated samples from 2 studies
+  panel b F1, Aquatic : sediment: nan (nan-nan); P 0.50 on 5 predicted, R nan on 0 labelled; 5 curated samples from 5 studies
+  panel b F1, Fish : digestive system: 0.95 (0.82-1.00); P 1.00 on 4 predicted, R 0.90 on 5 labelled; 5 curated samples from 2 studies
+  panel b F1, Non-human : skin: nan (nan-nan); P 0.33 on 3 predicted, R nan on 0 labelled; 3 curated samples from 2 studies
+  panel b F1, Other biomes (pooled): 0.47 (0.33-0.59); P 0.57 on 34 predicted, R 0.39 on 56 labelled; 64 curated samples from 26 studies
+  panel b F1, No confident call (score < 0.01): 0.26 (0.16-0.39); P 0.26 on 57 predicted, R 0.26 on 57 labelled; 57 curated samples from 27 studies
+written MATERIAL/IMAGES/Figure_3b_confident_reannotation_v1.1.3_conf0.01.pdf
+
+supplementary: deep-biome gain:
+                 term  n_previous  n_updated  pct_change       f1  curated_support  eligible
+           Human:skin       13016      18679   43.507990 0.750000               14      True
+Fish:digestive_system        2055       2233    8.661800 0.800000                6      True
+     Terrestrial:soil       29839      30877    3.478669 0.784314               31      True
+    Plants:rhizoplane        1349       1393    3.261675 0.750000                5      True
+              Aquatic         359        359    0.000000 0.721805               73     False
+                 Fish        1055       1055    0.000000 0.833333                6     False
+              Mammals        3888       3888    0.000000 0.720000               11     False
+               Plants        9128       9128    0.000000 0.785714               14     False
+written MATERIAL/IMAGES/Supp_Fig3_deep_biome_gain_v1.1.3_conf0.01.pdf
+
+supplementary: example projects:
+  PRJNA355323: confident / no call / bacterial: 491 / 305 / 58
+  PRJEB6345: confident / no call / bacterial: 304 / 745 / 742
+  PRJEB15194: confident / no call / bacterial: 330 / 313 / 0
+written MATERIAL/IMAGES/Supp_Fig3_example_projects_v1.1.3_conf0.01.pdf
+  threshold TAU: 0.01
+written MATERIAL/SUPPLEMENTARY_MATERIAL/Figure_3_summary_v1.1.3_conf0.01.tsv

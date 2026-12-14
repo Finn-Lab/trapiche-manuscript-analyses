@@ -1,0 +1,2964 @@
+format-version: 1.2
+
+[Term]
+id: AMND:0001
+name: root
+namespace: default
+
+[Term]
+id: AMND:0002
+name: root:control
+namespace: default
+is_a: AMND:0001 ! root
+
+[Term]
+id: AMND:0003
+name: root:engineered
+namespace: default
+is_a: AMND:0001 ! root
+
+[Term]
+id: AMND:0004
+name: root:engineered:biogas_plant
+namespace: default
+is_a: AMND:0003 ! root:engineered
+
+[Term]
+id: AMND:0005
+name: root:engineered:biogas_plant:wet_fermentation
+namespace: default
+is_a: AMND:0004 ! root:engineered:biogas_plant
+
+[Term]
+id: AMND:0006
+name: root:engineered:bioreactor
+namespace: default
+is_a: AMND:0003 ! root:engineered
+
+[Term]
+id: AMND:0007
+name: root:engineered:bioreactor:continuous_culture
+namespace: default
+is_a: AMND:0006 ! root:engineered:bioreactor
+
+[Term]
+id: AMND:0008
+name: root:engineered:bioreactor:continuous_culture:marine_intertidal_flat_sediment_inoculum
+namespace: default
+is_a: AMND:0007 ! root:engineered:bioreactor:continuous_culture
+
+[Term]
+id: AMND:0009
+name: root:engineered:bioreactor:continuous_culture:marine_intertidal_flat_sediment_inoculum:wadden_sea_germany
+namespace: default
+is_a: AMND:0008 ! root:engineered:bioreactor:continuous_culture:marine_intertidal_flat_sediment_inoculum
+
+[Term]
+id: AMND:0010
+name: root:engineered:bioreactor:continuous_culture:marine_sediment_inoculum
+namespace: default
+is_a: AMND:0007 ! root:engineered:bioreactor:continuous_culture
+
+[Term]
+id: AMND:0011
+name: root:engineered:bioreactor:continuous_culture:marine_sediment_inoculum:wadden_sea_germany
+namespace: default
+is_a: AMND:0010 ! root:engineered:bioreactor:continuous_culture:marine_sediment_inoculum
+
+[Term]
+id: AMND:0012
+name: root:engineered:bioremediation
+namespace: default
+is_a: AMND:0003 ! root:engineered
+
+[Term]
+id: AMND:0013
+name: root:engineered:bioremediation:hydrocarbon
+namespace: default
+is_a: AMND:0012 ! root:engineered:bioremediation
+
+[Term]
+id: AMND:0014
+name: root:engineered:bioremediation:hydrocarbon:benzene
+namespace: default
+is_a: AMND:0013 ! root:engineered:bioremediation:hydrocarbon
+
+[Term]
+id: AMND:0015
+name: root:engineered:bioremediation:hydrocarbon:benzene:bioreactor
+namespace: default
+is_a: AMND:0014 ! root:engineered:bioremediation:hydrocarbon:benzene
+
+[Term]
+id: AMND:0016
+name: root:engineered:bioremediation:metal
+namespace: default
+is_a: AMND:0012 ! root:engineered:bioremediation
+
+[Term]
+id: AMND:0017
+name: root:engineered:bioremediation:persistent_organic_pollutants_(pop)
+namespace: default
+is_a: AMND:0012 ! root:engineered:bioremediation
+
+[Term]
+id: AMND:0018
+name: root:engineered:bioremediation:persistent_organic_pollutants_(pop):polycyclic_aromatic_hydrocarbons
+namespace: default
+is_a: AMND:0017 ! root:engineered:bioremediation:persistent_organic_pollutants_(pop)
+
+[Term]
+id: AMND:0019
+name: root:engineered:bioremediation:terephthalate
+namespace: default
+is_a: AMND:0012 ! root:engineered:bioremediation
+
+[Term]
+id: AMND:0020
+name: root:engineered:bioremediation:terephthalate:wastewater
+namespace: default
+is_a: AMND:0019 ! root:engineered:bioremediation:terephthalate
+
+[Term]
+id: AMND:0021
+name: root:engineered:bioremediation:terephthalate:wastewater:activated_sludge
+namespace: default
+is_a: AMND:0020 ! root:engineered:bioremediation:terephthalate:wastewater
+
+[Term]
+id: AMND:0022
+name: root:engineered:bioremediation:terephthalate:wastewater:bioreactor
+namespace: default
+is_a: AMND:0020 ! root:engineered:bioremediation:terephthalate:wastewater
+
+[Term]
+id: AMND:0023
+name: root:engineered:bioremediation:tetrachloroethylene_and_derivatives
+namespace: default
+is_a: AMND:0012 ! root:engineered:bioremediation
+
+[Term]
+id: AMND:0024
+name: root:engineered:bioremediation:tetrachloroethylene_and_derivatives:chloroethene
+namespace: default
+is_a: AMND:0023 ! root:engineered:bioremediation:tetrachloroethylene_and_derivatives
+
+[Term]
+id: AMND:0025
+name: root:engineered:bioremediation:tetrachloroethylene_and_derivatives:chloroethene:bioreactor
+namespace: default
+is_a: AMND:0024 ! root:engineered:bioremediation:tetrachloroethylene_and_derivatives:chloroethene
+
+[Term]
+id: AMND:0026
+name: root:engineered:bioremediation:tetrachloroethylene_and_derivatives:tetrachloroethylene
+namespace: default
+is_a: AMND:0023 ! root:engineered:bioremediation:tetrachloroethylene_and_derivatives
+
+[Term]
+id: AMND:0027
+name: root:engineered:bioremediation:tetrachloroethylene_and_derivatives:tetrachloroethylene:bioreactor
+namespace: default
+is_a: AMND:0026 ! root:engineered:bioremediation:tetrachloroethylene_and_derivatives:tetrachloroethylene
+
+[Term]
+id: AMND:0028
+name: root:engineered:biotransformation
+namespace: default
+is_a: AMND:0003 ! root:engineered
+
+[Term]
+id: AMND:0029
+name: root:engineered:biotransformation:microbial_enhanced_oil_recovery
+namespace: default
+is_a: AMND:0028 ! root:engineered:biotransformation
+
+[Term]
+id: AMND:0030
+name: root:engineered:biotransformation:microbial_solubilization_of_coal
+namespace: default
+is_a: AMND:0028 ! root:engineered:biotransformation
+
+[Term]
+id: AMND:0031
+name: root:engineered:biotransformation:mixed_alcohol_bioreactor
+namespace: default
+is_a: AMND:0028 ! root:engineered:biotransformation
+
+[Term]
+id: AMND:0032
+name: root:engineered:built_environment
+namespace: default
+is_a: AMND:0003 ! root:engineered
+
+[Term]
+id: AMND:0033
+name: root:engineered:food_production
+namespace: default
+is_a: AMND:0003 ! root:engineered
+
+[Term]
+id: AMND:0034
+name: root:engineered:food_production:dairy_products
+namespace: default
+is_a: AMND:0033 ! root:engineered:food_production
+
+[Term]
+id: AMND:0035
+name: root:engineered:food_production:fermented_beverages
+namespace: default
+is_a: AMND:0033 ! root:engineered:food_production
+
+[Term]
+id: AMND:0036
+name: root:engineered:food_production:fermented_seafood
+namespace: default
+is_a: AMND:0033 ! root:engineered:food_production
+
+[Term]
+id: AMND:0037
+name: root:engineered:food_production:fermented_vegetables
+namespace: default
+is_a: AMND:0033 ! root:engineered:food_production
+
+[Term]
+id: AMND:0038
+name: root:engineered:food_production:silage_fermentation
+namespace: default
+is_a: AMND:0033 ! root:engineered:food_production
+
+[Term]
+id: AMND:0039
+name: root:engineered:industrial_production
+namespace: default
+is_a: AMND:0003 ! root:engineered
+
+[Term]
+id: AMND:0040
+name: root:engineered:industrial_production:engineered_product
+namespace: default
+is_a: AMND:0039 ! root:engineered:industrial_production
+
+[Term]
+id: AMND:0041
+name: root:engineered:lab_enrichment
+namespace: default
+is_a: AMND:0003 ! root:engineered
+
+[Term]
+id: AMND:0042
+name: root:engineered:lab_enrichment:defined_media
+namespace: default
+is_a: AMND:0041 ! root:engineered:lab_enrichment
+
+[Term]
+id: AMND:0043
+name: root:engineered:lab_enrichment:defined_media:aerobic_media
+namespace: default
+is_a: AMND:0042 ! root:engineered:lab_enrichment:defined_media
+
+[Term]
+id: AMND:0044
+name: root:engineered:lab_enrichment:defined_media:anaerobic_media
+namespace: default
+is_a: AMND:0042 ! root:engineered:lab_enrichment:defined_media
+
+[Term]
+id: AMND:0045
+name: root:engineered:lab_enrichment:defined_media:marine_media
+namespace: default
+is_a: AMND:0042 ! root:engineered:lab_enrichment:defined_media
+
+[Term]
+id: AMND:0046
+name: root:engineered:lab_enrichment:defined_media:marine_media:algoconsortia
+namespace: default
+is_a: AMND:0045 ! root:engineered:lab_enrichment:defined_media:marine_media
+
+[Term]
+id: AMND:0047
+name: root:engineered:lab_enrichment:undefined_media
+namespace: default
+is_a: AMND:0041 ! root:engineered:lab_enrichment
+
+[Term]
+id: AMND:0048
+name: root:engineered:lab_synthesis
+namespace: default
+is_a: AMND:0003 ! root:engineered
+
+[Term]
+id: AMND:0049
+name: root:engineered:lab_synthesis:genetic_cross
+namespace: default
+is_a: AMND:0048 ! root:engineered:lab_synthesis
+
+[Term]
+id: AMND:0050
+name: root:engineered:modeled
+namespace: default
+is_a: AMND:0003 ! root:engineered
+
+[Term]
+id: AMND:0051
+name: root:engineered:modeled:simulated_communities_(dna_mixture)
+namespace: default
+is_a: AMND:0050 ! root:engineered:modeled
+
+[Term]
+id: AMND:0052
+name: root:engineered:modeled:simulated_communities_(microbial_mixture)
+namespace: default
+is_a: AMND:0050 ! root:engineered:modeled
+
+[Term]
+id: AMND:0053
+name: root:engineered:modeled:simulated_communities_(sequence_read_mixture)
+namespace: default
+is_a: AMND:0050 ! root:engineered:modeled
+
+[Term]
+id: AMND:0054
+name: root:engineered:modeled:simulated_communities_(sequence_read_mixture):sanger
+namespace: default
+is_a: AMND:0053 ! root:engineered:modeled:simulated_communities_(sequence_read_mixture)
+
+[Term]
+id: AMND:0055
+name: root:engineered:solid_waste
+namespace: default
+is_a: AMND:0003 ! root:engineered
+
+[Term]
+id: AMND:0056
+name: root:engineered:solid_waste:composting
+namespace: default
+is_a: AMND:0055 ! root:engineered:solid_waste
+
+[Term]
+id: AMND:0057
+name: root:engineered:solid_waste:composting:bioreactor
+namespace: default
+is_a: AMND:0056 ! root:engineered:solid_waste:composting
+
+[Term]
+id: AMND:0058
+name: root:engineered:solid_waste:composting:grass
+namespace: default
+is_a: AMND:0056 ! root:engineered:solid_waste:composting
+
+[Term]
+id: AMND:0059
+name: root:engineered:solid_waste:composting:grass:bioreactor
+namespace: default
+is_a: AMND:0058 ! root:engineered:solid_waste:composting:grass
+
+[Term]
+id: AMND:0060
+name: root:engineered:solid_waste:composting:wood
+namespace: default
+is_a: AMND:0056 ! root:engineered:solid_waste:composting
+
+[Term]
+id: AMND:0061
+name: root:engineered:solid_waste:composting:wood:bioreactor
+namespace: default
+is_a: AMND:0060 ! root:engineered:solid_waste:composting:wood
+
+[Term]
+id: AMND:0062
+name: root:engineered:solid_waste:landfill
+namespace: default
+is_a: AMND:0055 ! root:engineered:solid_waste
+
+[Term]
+id: AMND:0063
+name: root:engineered:solid_waste:solid_animal_waste
+namespace: default
+is_a: AMND:0055 ! root:engineered:solid_waste
+
+[Term]
+id: AMND:0064
+name: root:engineered:wastewater
+namespace: default
+is_a: AMND:0003 ! root:engineered
+
+[Term]
+id: AMND:0065
+name: root:engineered:wastewater:activated_sludge
+namespace: default
+is_a: AMND:0064 ! root:engineered:wastewater
+
+[Term]
+id: AMND:0066
+name: root:engineered:wastewater:industrial_wastewater
+namespace: default
+is_a: AMND:0064 ! root:engineered:wastewater
+
+[Term]
+id: AMND:0067
+name: root:engineered:wastewater:industrial_wastewater:agricultural_wastewater
+namespace: default
+is_a: AMND:0066 ! root:engineered:wastewater:industrial_wastewater
+
+[Term]
+id: AMND:0068
+name: root:engineered:wastewater:industrial_wastewater:landfill_leachate
+namespace: default
+is_a: AMND:0066 ! root:engineered:wastewater:industrial_wastewater
+
+[Term]
+id: AMND:0069
+name: root:engineered:wastewater:industrial_wastewater:mine_water
+namespace: default
+is_a: AMND:0066 ! root:engineered:wastewater:industrial_wastewater
+
+[Term]
+id: AMND:0070
+name: root:engineered:wastewater:industrial_wastewater:petrochemical
+namespace: default
+is_a: AMND:0066 ! root:engineered:wastewater:industrial_wastewater
+
+[Term]
+id: AMND:0071
+name: root:engineered:wastewater:industrial_wastewater:pulp_and_paper_wastewater
+namespace: default
+is_a: AMND:0066 ! root:engineered:wastewater:industrial_wastewater
+
+[Term]
+id: AMND:0072
+name: root:engineered:wastewater:nutrient_removal
+namespace: default
+is_a: AMND:0064 ! root:engineered:wastewater
+
+[Term]
+id: AMND:0073
+name: root:engineered:wastewater:nutrient_removal:biological_phosphorus_removal
+namespace: default
+is_a: AMND:0072 ! root:engineered:wastewater:nutrient_removal
+
+[Term]
+id: AMND:0074
+name: root:engineered:wastewater:nutrient_removal:biological_phosphorus_removal:activated_sludge
+namespace: default
+is_a: AMND:0073 ! root:engineered:wastewater:nutrient_removal:biological_phosphorus_removal
+
+[Term]
+id: AMND:0075
+name: root:engineered:wastewater:nutrient_removal:biological_phosphorus_removal:bioreactor
+namespace: default
+is_a: AMND:0073 ! root:engineered:wastewater:nutrient_removal:biological_phosphorus_removal
+
+[Term]
+id: AMND:0076
+name: root:engineered:wastewater:nutrient_removal:dissolved_organics_(aerobic)
+namespace: default
+is_a: AMND:0072 ! root:engineered:wastewater:nutrient_removal
+
+[Term]
+id: AMND:0077
+name: root:engineered:wastewater:nutrient_removal:dissolved_organics_(aerobic):activated_sludge
+namespace: default
+is_a: AMND:0076 ! root:engineered:wastewater:nutrient_removal:dissolved_organics_(aerobic)
+
+[Term]
+id: AMND:0078
+name: root:engineered:wastewater:nutrient_removal:dissolved_organics_(anaerobic)
+namespace: default
+is_a: AMND:0072 ! root:engineered:wastewater:nutrient_removal
+
+[Term]
+id: AMND:0079
+name: root:engineered:wastewater:nutrient_removal:dissolved_organics_(anaerobic):activated_sludge
+namespace: default
+is_a: AMND:0078 ! root:engineered:wastewater:nutrient_removal:dissolved_organics_(anaerobic)
+
+[Term]
+id: AMND:0080
+name: root:engineered:wastewater:nutrient_removal:nitrogen_removal
+namespace: default
+is_a: AMND:0072 ! root:engineered:wastewater:nutrient_removal
+
+[Term]
+id: AMND:0081
+name: root:engineered:wastewater:nutrient_removal:nitrogen_removal:anammox
+namespace: default
+is_a: AMND:0080 ! root:engineered:wastewater:nutrient_removal:nitrogen_removal
+
+[Term]
+id: AMND:0082
+name: root:engineered:wastewater:water_and_sludge
+namespace: default
+is_a: AMND:0064 ! root:engineered:wastewater
+
+[Term]
+id: AMND:0083
+name: root:environmental
+namespace: default
+is_a: AMND:0001 ! root
+
+[Term]
+id: AMND:0084
+name: root:environmental:air
+namespace: default
+is_a: AMND:0083 ! root:environmental
+
+[Term]
+id: AMND:0085
+name: root:environmental:air:indoor_air
+namespace: default
+is_a: AMND:0084 ! root:environmental:air
+
+[Term]
+id: AMND:0086
+name: root:environmental:air:outdoor_air
+namespace: default
+is_a: AMND:0084 ! root:environmental:air
+
+[Term]
+id: AMND:0087
+name: root:environmental:aquatic
+namespace: default
+is_a: AMND:0083 ! root:environmental
+
+[Term]
+id: AMND:0088
+name: root:environmental:aquatic:aquaculture
+namespace: default
+is_a: AMND:0087 ! root:environmental:aquatic
+
+[Term]
+id: AMND:0089
+name: root:environmental:aquatic:estuary
+namespace: default
+is_a: AMND:0087 ! root:environmental:aquatic
+
+[Term]
+id: AMND:0090
+name: root:environmental:aquatic:estuary:sediment
+namespace: default
+is_a: AMND:0089 ! root:environmental:aquatic:estuary
+
+[Term]
+id: AMND:0091
+name: root:environmental:aquatic:freshwater
+namespace: default
+is_a: AMND:0087 ! root:environmental:aquatic
+
+[Term]
+id: AMND:0092
+name: root:environmental:aquatic:freshwater:drinking_water
+namespace: default
+is_a: AMND:0091 ! root:environmental:aquatic:freshwater
+
+[Term]
+id: AMND:0093
+name: root:environmental:aquatic:freshwater:drinking_water:chlorinated
+namespace: default
+is_a: AMND:0092 ! root:environmental:aquatic:freshwater:drinking_water
+
+[Term]
+id: AMND:0094
+name: root:environmental:aquatic:freshwater:drinking_water:delivery_networks
+namespace: default
+is_a: AMND:0092 ! root:environmental:aquatic:freshwater:drinking_water
+
+[Term]
+id: AMND:0095
+name: root:environmental:aquatic:freshwater:groundwater
+namespace: default
+is_a: AMND:0091 ! root:environmental:aquatic:freshwater
+
+[Term]
+id: AMND:0096
+name: root:environmental:aquatic:freshwater:groundwater:acid_mine_drainage
+namespace: default
+is_a: AMND:0095 ! root:environmental:aquatic:freshwater:groundwater
+
+[Term]
+id: AMND:0097
+name: root:environmental:aquatic:freshwater:groundwater:biofilm
+namespace: default
+is_a: AMND:0095 ! root:environmental:aquatic:freshwater:groundwater
+
+[Term]
+id: AMND:0098
+name: root:environmental:aquatic:freshwater:groundwater:cave_water
+namespace: default
+is_a: AMND:0095 ! root:environmental:aquatic:freshwater:groundwater
+
+[Term]
+id: AMND:0099
+name: root:environmental:aquatic:freshwater:groundwater:coalbed_water
+namespace: default
+is_a: AMND:0095 ! root:environmental:aquatic:freshwater:groundwater
+
+[Term]
+id: AMND:0100
+name: root:environmental:aquatic:freshwater:groundwater:contaminated
+namespace: default
+is_a: AMND:0095 ! root:environmental:aquatic:freshwater:groundwater
+
+[Term]
+id: AMND:0101
+name: root:environmental:aquatic:freshwater:groundwater:mine
+namespace: default
+is_a: AMND:0095 ! root:environmental:aquatic:freshwater:groundwater
+
+[Term]
+id: AMND:0102
+name: root:environmental:aquatic:freshwater:groundwater:mine_drainage
+namespace: default
+is_a: AMND:0095 ! root:environmental:aquatic:freshwater:groundwater
+
+[Term]
+id: AMND:0103
+name: root:environmental:aquatic:freshwater:ice
+namespace: default
+is_a: AMND:0091 ! root:environmental:aquatic:freshwater
+
+[Term]
+id: AMND:0104
+name: root:environmental:aquatic:freshwater:ice:glacial_lake
+namespace: default
+is_a: AMND:0103 ! root:environmental:aquatic:freshwater:ice
+
+[Term]
+id: AMND:0105
+name: root:environmental:aquatic:freshwater:ice:glacier
+namespace: default
+is_a: AMND:0103 ! root:environmental:aquatic:freshwater:ice
+
+[Term]
+id: AMND:0106
+name: root:environmental:aquatic:freshwater:ice:ice_accretions
+namespace: default
+is_a: AMND:0103 ! root:environmental:aquatic:freshwater:ice
+
+[Term]
+id: AMND:0107
+name: root:environmental:aquatic:freshwater:lake
+namespace: default
+is_a: AMND:0091 ! root:environmental:aquatic:freshwater
+
+[Term]
+id: AMND:0108
+name: root:environmental:aquatic:freshwater:lentic
+namespace: default
+is_a: AMND:0091 ! root:environmental:aquatic:freshwater
+
+[Term]
+id: AMND:0109
+name: root:environmental:aquatic:freshwater:lentic:epilimnion
+namespace: default
+is_a: AMND:0108 ! root:environmental:aquatic:freshwater:lentic
+
+[Term]
+id: AMND:0110
+name: root:environmental:aquatic:freshwater:lentic:hypolimnion
+namespace: default
+is_a: AMND:0108 ! root:environmental:aquatic:freshwater:lentic
+
+[Term]
+id: AMND:0111
+name: root:environmental:aquatic:freshwater:lentic:limnetic_zone
+namespace: default
+is_a: AMND:0108 ! root:environmental:aquatic:freshwater:lentic
+
+[Term]
+id: AMND:0112
+name: root:environmental:aquatic:freshwater:lentic:littoral_zone
+namespace: default
+is_a: AMND:0108 ! root:environmental:aquatic:freshwater:lentic
+
+[Term]
+id: AMND:0113
+name: root:environmental:aquatic:freshwater:lentic:sediment
+namespace: default
+is_a: AMND:0108 ! root:environmental:aquatic:freshwater:lentic
+
+[Term]
+id: AMND:0114
+name: root:environmental:aquatic:freshwater:lotic
+namespace: default
+is_a: AMND:0091 ! root:environmental:aquatic:freshwater
+
+[Term]
+id: AMND:0115
+name: root:environmental:aquatic:freshwater:lotic:acidic
+namespace: default
+is_a: AMND:0114 ! root:environmental:aquatic:freshwater:lotic
+
+[Term]
+id: AMND:0116
+name: root:environmental:aquatic:freshwater:lotic:low_land_river_systems
+namespace: default
+is_a: AMND:0114 ! root:environmental:aquatic:freshwater:lotic
+
+[Term]
+id: AMND:0117
+name: root:environmental:aquatic:freshwater:lotic:microbial_mats
+namespace: default
+is_a: AMND:0114 ! root:environmental:aquatic:freshwater:lotic
+
+[Term]
+id: AMND:0118
+name: root:environmental:aquatic:freshwater:lotic:mid_stream
+namespace: default
+is_a: AMND:0114 ! root:environmental:aquatic:freshwater:lotic
+
+[Term]
+id: AMND:0119
+name: root:environmental:aquatic:freshwater:lotic:sediment
+namespace: default
+is_a: AMND:0114 ! root:environmental:aquatic:freshwater:lotic
+
+[Term]
+id: AMND:0120
+name: root:environmental:aquatic:freshwater:microbialites
+namespace: default
+is_a: AMND:0091 ! root:environmental:aquatic:freshwater
+
+[Term]
+id: AMND:0121
+name: root:environmental:aquatic:freshwater:pond
+namespace: default
+is_a: AMND:0091 ! root:environmental:aquatic:freshwater
+
+[Term]
+id: AMND:0122
+name: root:environmental:aquatic:freshwater:pond:sediment
+namespace: default
+is_a: AMND:0121 ! root:environmental:aquatic:freshwater:pond
+
+[Term]
+id: AMND:0123
+name: root:environmental:aquatic:freshwater:sediment
+namespace: default
+is_a: AMND:0091 ! root:environmental:aquatic:freshwater
+
+[Term]
+id: AMND:0124
+name: root:environmental:aquatic:freshwater:storm_water
+namespace: default
+is_a: AMND:0091 ! root:environmental:aquatic:freshwater
+
+[Term]
+id: AMND:0125
+name: root:environmental:aquatic:freshwater:storm_water:drainage_pipe_biofilm
+namespace: default
+is_a: AMND:0124 ! root:environmental:aquatic:freshwater:storm_water
+
+[Term]
+id: AMND:0126
+name: root:environmental:aquatic:freshwater:subglacial_lake
+namespace: default
+is_a: AMND:0091 ! root:environmental:aquatic:freshwater
+
+[Term]
+id: AMND:0127
+name: root:environmental:aquatic:freshwater:wetlands
+namespace: default
+is_a: AMND:0091 ! root:environmental:aquatic:freshwater
+
+[Term]
+id: AMND:0128
+name: root:environmental:aquatic:freshwater:wetlands:bog
+namespace: default
+is_a: AMND:0127 ! root:environmental:aquatic:freshwater:wetlands
+
+[Term]
+id: AMND:0129
+name: root:environmental:aquatic:freshwater:wetlands:marsh
+namespace: default
+is_a: AMND:0127 ! root:environmental:aquatic:freshwater:wetlands
+
+[Term]
+id: AMND:0130
+name: root:environmental:aquatic:freshwater:wetlands:sediment
+namespace: default
+is_a: AMND:0127 ! root:environmental:aquatic:freshwater:wetlands
+
+[Term]
+id: AMND:0131
+name: root:environmental:aquatic:freshwater:wetlands:swamp
+namespace: default
+is_a: AMND:0127 ! root:environmental:aquatic:freshwater:wetlands
+
+[Term]
+id: AMND:0132
+name: root:environmental:aquatic:lentic
+namespace: default
+is_a: AMND:0087 ! root:environmental:aquatic
+
+[Term]
+id: AMND:0133
+name: root:environmental:aquatic:lentic:brackish
+namespace: default
+is_a: AMND:0132 ! root:environmental:aquatic:lentic
+
+[Term]
+id: AMND:0134
+name: root:environmental:aquatic:marine
+namespace: default
+is_a: AMND:0087 ! root:environmental:aquatic
+
+[Term]
+id: AMND:0135
+name: root:environmental:aquatic:marine:brackish
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0136
+name: root:environmental:aquatic:marine:coastal
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0137
+name: root:environmental:aquatic:marine:coastal:sediment
+namespace: default
+is_a: AMND:0136 ! root:environmental:aquatic:marine:coastal
+
+[Term]
+id: AMND:0138
+name: root:environmental:aquatic:marine:cold_seeps
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0139
+name: root:environmental:aquatic:marine:cold_seeps:sediment
+namespace: default
+is_a: AMND:0138 ! root:environmental:aquatic:marine:cold_seeps
+
+[Term]
+id: AMND:0140
+name: root:environmental:aquatic:marine:fossil
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0141
+name: root:environmental:aquatic:marine:fossil:whale_fall
+namespace: default
+is_a: AMND:0140 ! root:environmental:aquatic:marine:fossil
+
+[Term]
+id: AMND:0142
+name: root:environmental:aquatic:marine:hydrothermal_vents
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0143
+name: root:environmental:aquatic:marine:hydrothermal_vents:black_smokers
+namespace: default
+is_a: AMND:0142 ! root:environmental:aquatic:marine:hydrothermal_vents
+
+[Term]
+id: AMND:0144
+name: root:environmental:aquatic:marine:hydrothermal_vents:diffuse_flow
+namespace: default
+is_a: AMND:0142 ! root:environmental:aquatic:marine:hydrothermal_vents
+
+[Term]
+id: AMND:0145
+name: root:environmental:aquatic:marine:hydrothermal_vents:microbial_mats
+namespace: default
+is_a: AMND:0142 ! root:environmental:aquatic:marine:hydrothermal_vents
+
+[Term]
+id: AMND:0146
+name: root:environmental:aquatic:marine:hydrothermal_vents:sediment
+namespace: default
+is_a: AMND:0142 ! root:environmental:aquatic:marine:hydrothermal_vents
+
+[Term]
+id: AMND:0147
+name: root:environmental:aquatic:marine:intertidal_zone
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0148
+name: root:environmental:aquatic:marine:intertidal_zone:beach
+namespace: default
+is_a: AMND:0147 ! root:environmental:aquatic:marine:intertidal_zone
+
+[Term]
+id: AMND:0149
+name: root:environmental:aquatic:marine:intertidal_zone:coral_reef
+namespace: default
+is_a: AMND:0147 ! root:environmental:aquatic:marine:intertidal_zone
+
+[Term]
+id: AMND:0150
+name: root:environmental:aquatic:marine:intertidal_zone:estuary
+namespace: default
+is_a: AMND:0147 ! root:environmental:aquatic:marine:intertidal_zone
+
+[Term]
+id: AMND:0151
+name: root:environmental:aquatic:marine:intertidal_zone:mangrove_swamp
+namespace: default
+is_a: AMND:0147 ! root:environmental:aquatic:marine:intertidal_zone
+
+[Term]
+id: AMND:0152
+name: root:environmental:aquatic:marine:intertidal_zone:microbialites
+namespace: default
+is_a: AMND:0147 ! root:environmental:aquatic:marine:intertidal_zone
+
+[Term]
+id: AMND:0153
+name: root:environmental:aquatic:marine:intertidal_zone:oil_contaminated
+namespace: default
+is_a: AMND:0147 ! root:environmental:aquatic:marine:intertidal_zone
+
+[Term]
+id: AMND:0154
+name: root:environmental:aquatic:marine:intertidal_zone:salt_marsh
+namespace: default
+is_a: AMND:0147 ! root:environmental:aquatic:marine:intertidal_zone
+
+[Term]
+id: AMND:0155
+name: root:environmental:aquatic:marine:intertidal_zone:sediment
+namespace: default
+is_a: AMND:0147 ! root:environmental:aquatic:marine:intertidal_zone
+
+[Term]
+id: AMND:0156
+name: root:environmental:aquatic:marine:marginal_sea
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0157
+name: root:environmental:aquatic:marine:neritic_zone
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0158
+name: root:environmental:aquatic:marine:neritic_zone:oil_contaminated_sediment
+namespace: default
+is_a: AMND:0157 ! root:environmental:aquatic:marine:neritic_zone
+
+[Term]
+id: AMND:0159
+name: root:environmental:aquatic:marine:neritic_zone:sediment
+namespace: default
+is_a: AMND:0157 ! root:environmental:aquatic:marine:neritic_zone
+
+[Term]
+id: AMND:0160
+name: root:environmental:aquatic:marine:oceanic
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0161
+name: root:environmental:aquatic:marine:oceanic:abyssal_plane
+namespace: default
+is_a: AMND:0160 ! root:environmental:aquatic:marine:oceanic
+
+[Term]
+id: AMND:0162
+name: root:environmental:aquatic:marine:oceanic:aphotic_zone
+namespace: default
+is_a: AMND:0160 ! root:environmental:aquatic:marine:oceanic
+
+[Term]
+id: AMND:0163
+name: root:environmental:aquatic:marine:oceanic:benthic
+namespace: default
+is_a: AMND:0160 ! root:environmental:aquatic:marine:oceanic
+
+[Term]
+id: AMND:0164
+name: root:environmental:aquatic:marine:oceanic:oil_contaminated
+namespace: default
+is_a: AMND:0160 ! root:environmental:aquatic:marine:oceanic
+
+[Term]
+id: AMND:0165
+name: root:environmental:aquatic:marine:oceanic:oil_contaminated_sediments
+namespace: default
+is_a: AMND:0160 ! root:environmental:aquatic:marine:oceanic
+
+[Term]
+id: AMND:0166
+name: root:environmental:aquatic:marine:oceanic:photic_zone
+namespace: default
+is_a: AMND:0160 ! root:environmental:aquatic:marine:oceanic
+
+[Term]
+id: AMND:0167
+name: root:environmental:aquatic:marine:oceanic:sediment
+namespace: default
+is_a: AMND:0160 ! root:environmental:aquatic:marine:oceanic
+
+[Term]
+id: AMND:0168
+name: root:environmental:aquatic:marine:oil_contaminated_sediment
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0169
+name: root:environmental:aquatic:marine:oil_field
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0170
+name: root:environmental:aquatic:marine:oil_field:bore_hole
+namespace: default
+is_a: AMND:0169 ! root:environmental:aquatic:marine:oil_field
+
+[Term]
+id: AMND:0171
+name: root:environmental:aquatic:marine:oil_seeps
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0172
+name: root:environmental:aquatic:marine:pelagic
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0173
+name: root:environmental:aquatic:marine:sediment
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0174
+name: root:environmental:aquatic:marine:volcanic
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0175
+name: root:environmental:aquatic:marine:wetlands
+namespace: default
+is_a: AMND:0134 ! root:environmental:aquatic:marine
+
+[Term]
+id: AMND:0176
+name: root:environmental:aquatic:marine:wetlands:sediment
+namespace: default
+is_a: AMND:0175 ! root:environmental:aquatic:marine:wetlands
+
+[Term]
+id: AMND:0177
+name: root:environmental:aquatic:meromictic_lake
+namespace: default
+is_a: AMND:0087 ! root:environmental:aquatic
+
+[Term]
+id: AMND:0178
+name: root:environmental:aquatic:non_marine_saline_and_alkaline
+namespace: default
+is_a: AMND:0087 ! root:environmental:aquatic
+
+[Term]
+id: AMND:0179
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:alkaline
+namespace: default
+is_a: AMND:0178 ! root:environmental:aquatic:non_marine_saline_and_alkaline
+
+[Term]
+id: AMND:0180
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:alkaline:carbonate
+namespace: default
+is_a: AMND:0179 ! root:environmental:aquatic:non_marine_saline_and_alkaline:alkaline
+
+[Term]
+id: AMND:0181
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:alkaline:microbial_mats
+namespace: default
+is_a: AMND:0179 ! root:environmental:aquatic:non_marine_saline_and_alkaline:alkaline
+
+[Term]
+id: AMND:0182
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:alkaline:sediment
+namespace: default
+is_a: AMND:0179 ! root:environmental:aquatic:non_marine_saline_and_alkaline:alkaline
+
+[Term]
+id: AMND:0183
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:hypersaline
+namespace: default
+is_a: AMND:0178 ! root:environmental:aquatic:non_marine_saline_and_alkaline
+
+[Term]
+id: AMND:0184
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:hypersaline:microbial_mats
+namespace: default
+is_a: AMND:0183 ! root:environmental:aquatic:non_marine_saline_and_alkaline:hypersaline
+
+[Term]
+id: AMND:0185
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:hypersaline:sediment
+namespace: default
+is_a: AMND:0183 ! root:environmental:aquatic:non_marine_saline_and_alkaline:hypersaline
+
+[Term]
+id: AMND:0186
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:near_boiling_(>90c)
+namespace: default
+is_a: AMND:0178 ! root:environmental:aquatic:non_marine_saline_and_alkaline
+
+[Term]
+id: AMND:0187
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:near_boiling_(>90c):alkaline
+namespace: default
+is_a: AMND:0186 ! root:environmental:aquatic:non_marine_saline_and_alkaline:near_boiling_(>90c)
+
+[Term]
+id: AMND:0188
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:saline
+namespace: default
+is_a: AMND:0178 ! root:environmental:aquatic:non_marine_saline_and_alkaline
+
+[Term]
+id: AMND:0189
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:saline:athalassic
+namespace: default
+is_a: AMND:0188 ! root:environmental:aquatic:non_marine_saline_and_alkaline:saline
+
+[Term]
+id: AMND:0190
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:saline:epilimnion
+namespace: default
+is_a: AMND:0188 ! root:environmental:aquatic:non_marine_saline_and_alkaline:saline
+
+[Term]
+id: AMND:0191
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:saline:hypolimnion
+namespace: default
+is_a: AMND:0188 ! root:environmental:aquatic:non_marine_saline_and_alkaline:saline
+
+[Term]
+id: AMND:0192
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:saline:microbial_mats
+namespace: default
+is_a: AMND:0188 ! root:environmental:aquatic:non_marine_saline_and_alkaline:saline
+
+[Term]
+id: AMND:0193
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:saline:sediment
+namespace: default
+is_a: AMND:0188 ! root:environmental:aquatic:non_marine_saline_and_alkaline:saline
+
+[Term]
+id: AMND:0194
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:saline:thalassic
+namespace: default
+is_a: AMND:0188 ! root:environmental:aquatic:non_marine_saline_and_alkaline:saline
+
+[Term]
+id: AMND:0195
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:salt_crystallizer_pond
+namespace: default
+is_a: AMND:0178 ! root:environmental:aquatic:non_marine_saline_and_alkaline
+
+[Term]
+id: AMND:0196
+name: root:environmental:aquatic:non_marine_saline_and_alkaline:salt_crystallizer_pond:microbial_mats
+namespace: default
+is_a: AMND:0195 ! root:environmental:aquatic:non_marine_saline_and_alkaline:salt_crystallizer_pond
+
+[Term]
+id: AMND:0197
+name: root:environmental:aquatic:sediment
+namespace: default
+is_a: AMND:0087 ! root:environmental:aquatic
+
+[Term]
+id: AMND:0198
+name: root:environmental:aquatic:thermal_springs
+namespace: default
+is_a: AMND:0087 ! root:environmental:aquatic
+
+[Term]
+id: AMND:0199
+name: root:environmental:aquatic:thermal_springs:hot_(42_90c)
+namespace: default
+is_a: AMND:0198 ! root:environmental:aquatic:thermal_springs
+
+[Term]
+id: AMND:0200
+name: root:environmental:aquatic:thermal_springs:hot_(42_90c):acidic
+namespace: default
+is_a: AMND:0199 ! root:environmental:aquatic:thermal_springs:hot_(42_90c)
+
+[Term]
+id: AMND:0201
+name: root:environmental:aquatic:thermal_springs:hot_(42_90c):alkaline
+namespace: default
+is_a: AMND:0199 ! root:environmental:aquatic:thermal_springs:hot_(42_90c)
+
+[Term]
+id: AMND:0202
+name: root:environmental:aquatic:thermal_springs:hot_(42_90c):neutral
+namespace: default
+is_a: AMND:0199 ! root:environmental:aquatic:thermal_springs:hot_(42_90c)
+
+[Term]
+id: AMND:0203
+name: root:environmental:aquatic:thermal_springs:hot_(42_90c):sediment
+namespace: default
+is_a: AMND:0199 ! root:environmental:aquatic:thermal_springs:hot_(42_90c)
+
+[Term]
+id: AMND:0204
+name: root:environmental:aquatic:thermal_springs:near_boiling_(>90c)
+namespace: default
+is_a: AMND:0198 ! root:environmental:aquatic:thermal_springs
+
+[Term]
+id: AMND:0205
+name: root:environmental:aquatic:thermal_springs:near_boiling_(>90c):alkaline
+namespace: default
+is_a: AMND:0204 ! root:environmental:aquatic:thermal_springs:near_boiling_(>90c)
+
+[Term]
+id: AMND:0206
+name: root:environmental:aquatic:thermal_springs:sediment
+namespace: default
+is_a: AMND:0198 ! root:environmental:aquatic:thermal_springs
+
+[Term]
+id: AMND:0207
+name: root:environmental:aquatic:thermal_springs:tepid_(25_34c)
+namespace: default
+is_a: AMND:0198 ! root:environmental:aquatic:thermal_springs
+
+[Term]
+id: AMND:0208
+name: root:environmental:aquatic:thermal_springs:tepid_(25_34c):sediment
+namespace: default
+is_a: AMND:0207 ! root:environmental:aquatic:thermal_springs:tepid_(25_34c)
+
+[Term]
+id: AMND:0209
+name: root:environmental:aquatic:thermal_springs:warm_(34_42c)
+namespace: default
+is_a: AMND:0198 ! root:environmental:aquatic:thermal_springs
+
+[Term]
+id: AMND:0210
+name: root:environmental:aquatic:thermal_springs:warm_(34_42c):neutral
+namespace: default
+is_a: AMND:0209 ! root:environmental:aquatic:thermal_springs:warm_(34_42c)
+
+[Term]
+id: AMND:0211
+name: root:environmental:aquatic:thermal_springs:warm_(34_42c):sediment
+namespace: default
+is_a: AMND:0209 ! root:environmental:aquatic:thermal_springs:warm_(34_42c)
+
+[Term]
+id: AMND:0212
+name: root:environmental:terrestrial
+namespace: default
+is_a: AMND:0083 ! root:environmental
+
+[Term]
+id: AMND:0213
+name: root:environmental:terrestrial:agricultural_field
+namespace: default
+is_a: AMND:0212 ! root:environmental:terrestrial
+
+[Term]
+id: AMND:0214
+name: root:environmental:terrestrial:asphalt_lakes
+namespace: default
+is_a: AMND:0212 ! root:environmental:terrestrial
+
+[Term]
+id: AMND:0215
+name: root:environmental:terrestrial:asphalt_lakes:tar
+namespace: default
+is_a: AMND:0214 ! root:environmental:terrestrial:asphalt_lakes
+
+[Term]
+id: AMND:0216
+name: root:environmental:terrestrial:deep_subsurface
+namespace: default
+is_a: AMND:0212 ! root:environmental:terrestrial
+
+[Term]
+id: AMND:0217
+name: root:environmental:terrestrial:deep_subsurface:clay
+namespace: default
+is_a: AMND:0216 ! root:environmental:terrestrial:deep_subsurface
+
+[Term]
+id: AMND:0218
+name: root:environmental:terrestrial:geologic
+namespace: default
+is_a: AMND:0212 ! root:environmental:terrestrial
+
+[Term]
+id: AMND:0219
+name: root:environmental:terrestrial:geologic:mine
+namespace: default
+is_a: AMND:0218 ! root:environmental:terrestrial:geologic
+
+[Term]
+id: AMND:0220
+name: root:environmental:terrestrial:oil_reservoir
+namespace: default
+is_a: AMND:0212 ! root:environmental:terrestrial
+
+[Term]
+id: AMND:0221
+name: root:environmental:terrestrial:rock_dwelling_(subaerial_biofilm)
+namespace: default
+is_a: AMND:0212 ! root:environmental:terrestrial
+
+[Term]
+id: AMND:0222
+name: root:environmental:terrestrial:soil
+namespace: default
+is_a: AMND:0212 ! root:environmental:terrestrial
+
+[Term]
+id: AMND:0223
+name: root:environmental:terrestrial:soil:agricultural
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0224
+name: root:environmental:terrestrial:soil:boreal_forest
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0225
+name: root:environmental:terrestrial:soil:clay
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0226
+name: root:environmental:terrestrial:soil:clay:agricultural_land
+namespace: default
+is_a: AMND:0225 ! root:environmental:terrestrial:soil:clay
+
+[Term]
+id: AMND:0227
+name: root:environmental:terrestrial:soil:clay:contaminated
+namespace: default
+is_a: AMND:0225 ! root:environmental:terrestrial:soil:clay
+
+[Term]
+id: AMND:0228
+name: root:environmental:terrestrial:soil:clay:grasslands
+namespace: default
+is_a: AMND:0225 ! root:environmental:terrestrial:soil:clay
+
+[Term]
+id: AMND:0229
+name: root:environmental:terrestrial:soil:clay:oil_contaminated
+namespace: default
+is_a: AMND:0225 ! root:environmental:terrestrial:soil:clay
+
+[Term]
+id: AMND:0230
+name: root:environmental:terrestrial:soil:contaminated
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0231
+name: root:environmental:terrestrial:soil:crop
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0232
+name: root:environmental:terrestrial:soil:crop:agricultural_land
+namespace: default
+is_a: AMND:0231 ! root:environmental:terrestrial:soil:crop
+
+[Term]
+id: AMND:0233
+name: root:environmental:terrestrial:soil:desert
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0234
+name: root:environmental:terrestrial:soil:forest_soil
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0235
+name: root:environmental:terrestrial:soil:grasslands
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0236
+name: root:environmental:terrestrial:soil:loam
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0237
+name: root:environmental:terrestrial:soil:loam:agricultural
+namespace: default
+is_a: AMND:0236 ! root:environmental:terrestrial:soil:loam
+
+[Term]
+id: AMND:0238
+name: root:environmental:terrestrial:soil:loam:contaminated
+namespace: default
+is_a: AMND:0236 ! root:environmental:terrestrial:soil:loam
+
+[Term]
+id: AMND:0239
+name: root:environmental:terrestrial:soil:loam:forest_soil
+namespace: default
+is_a: AMND:0236 ! root:environmental:terrestrial:soil:loam
+
+[Term]
+id: AMND:0240
+name: root:environmental:terrestrial:soil:loam:grasslands
+namespace: default
+is_a: AMND:0236 ! root:environmental:terrestrial:soil:loam
+
+[Term]
+id: AMND:0241
+name: root:environmental:terrestrial:soil:mine
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0242
+name: root:environmental:terrestrial:soil:mine_drainage
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0243
+name: root:environmental:terrestrial:soil:oil_contaminated
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0244
+name: root:environmental:terrestrial:soil:permafrost
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0245
+name: root:environmental:terrestrial:soil:sand
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0246
+name: root:environmental:terrestrial:soil:sand:desert
+namespace: default
+is_a: AMND:0245 ! root:environmental:terrestrial:soil:sand
+
+[Term]
+id: AMND:0247
+name: root:environmental:terrestrial:soil:sand:forest_soil
+namespace: default
+is_a: AMND:0245 ! root:environmental:terrestrial:soil:sand
+
+[Term]
+id: AMND:0248
+name: root:environmental:terrestrial:soil:sand:grasslands
+namespace: default
+is_a: AMND:0245 ! root:environmental:terrestrial:soil:sand
+
+[Term]
+id: AMND:0249
+name: root:environmental:terrestrial:soil:sand:oil_contaminated
+namespace: default
+is_a: AMND:0245 ! root:environmental:terrestrial:soil:sand
+
+[Term]
+id: AMND:0250
+name: root:environmental:terrestrial:soil:shrubland
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0251
+name: root:environmental:terrestrial:soil:silt
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0252
+name: root:environmental:terrestrial:soil:tropical_rainforest
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0253
+name: root:environmental:terrestrial:soil:uranium_contaminated
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0254
+name: root:environmental:terrestrial:soil:viriome
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0255
+name: root:environmental:terrestrial:soil:wetlands
+namespace: default
+is_a: AMND:0222 ! root:environmental:terrestrial:soil
+
+[Term]
+id: AMND:0256
+name: root:environmental:terrestrial:soil:wetlands:permafrost
+namespace: default
+is_a: AMND:0255 ! root:environmental:terrestrial:soil:wetlands
+
+[Term]
+id: AMND:0257
+name: root:environmental:terrestrial:volcanic
+namespace: default
+is_a: AMND:0212 ! root:environmental:terrestrial
+
+[Term]
+id: AMND:0258
+name: root:environmental:terrestrial:volcanic:fumaroles
+namespace: default
+is_a: AMND:0257 ! root:environmental:terrestrial:volcanic
+
+[Term]
+id: AMND:0259
+name: root:host_associated
+namespace: default
+is_a: AMND:0001 ! root
+
+[Term]
+id: AMND:0260
+name: root:host_associated:algae
+namespace: default
+is_a: AMND:0259 ! root:host_associated
+
+[Term]
+id: AMND:0261
+name: root:host_associated:algae:brown_algae
+namespace: default
+is_a: AMND:0260 ! root:host_associated:algae
+
+[Term]
+id: AMND:0262
+name: root:host_associated:algae:green_algae
+namespace: default
+is_a: AMND:0260 ! root:host_associated:algae
+
+[Term]
+id: AMND:0263
+name: root:host_associated:algae:green_algae:ectosymbionts
+namespace: default
+is_a: AMND:0262 ! root:host_associated:algae:green_algae
+
+[Term]
+id: AMND:0264
+name: root:host_associated:algae:red_algae
+namespace: default
+is_a: AMND:0260 ! root:host_associated:algae
+
+[Term]
+id: AMND:0265
+name: root:host_associated:algae:red_algae:ectosymbionts_
+namespace: default
+is_a: AMND:0264 ! root:host_associated:algae:red_algae
+
+[Term]
+id: AMND:0266
+name: root:host_associated:animal
+namespace: default
+is_a: AMND:0259 ! root:host_associated
+
+[Term]
+id: AMND:0267
+name: root:host_associated:animal:invertebrates
+namespace: default
+is_a: AMND:0266 ! root:host_associated:animal
+
+[Term]
+id: AMND:0268
+name: root:host_associated:animal:invertebrates:arthropoda
+namespace: default
+is_a: AMND:0267 ! root:host_associated:animal:invertebrates
+
+[Term]
+id: AMND:0269
+name: root:host_associated:animal:invertebrates:arthropoda:digestive_system
+namespace: default
+is_a: AMND:0268 ! root:host_associated:animal:invertebrates:arthropoda
+
+[Term]
+id: AMND:0270
+name: root:host_associated:animal:invertebrates:arthropoda:digestive_system:foregut
+namespace: default
+is_a: AMND:0269 ! root:host_associated:animal:invertebrates:arthropoda:digestive_system
+
+[Term]
+id: AMND:0271
+name: root:host_associated:animal:invertebrates:arthropoda:digestive_system:gut
+namespace: default
+is_a: AMND:0269 ! root:host_associated:animal:invertebrates:arthropoda:digestive_system
+
+[Term]
+id: AMND:0272
+name: root:host_associated:animal:invertebrates:arthropoda:digestive_system:gut:p3_segment
+namespace: default
+is_a: AMND:0271 ! root:host_associated:animal:invertebrates:arthropoda:digestive_system:gut
+
+[Term]
+id: AMND:0273
+name: root:host_associated:animal:invertebrates:arthropoda:digestive_system:gut:proctodeal_segment
+namespace: default
+is_a: AMND:0271 ! root:host_associated:animal:invertebrates:arthropoda:digestive_system:gut
+
+[Term]
+id: AMND:0274
+name: root:host_associated:animal:invertebrates:arthropoda:digestive_system:hindgut
+namespace: default
+is_a: AMND:0269 ! root:host_associated:animal:invertebrates:arthropoda:digestive_system
+
+[Term]
+id: AMND:0275
+name: root:host_associated:animal:invertebrates:arthropoda:digestive_system:hindgut:p1_segment
+namespace: default
+is_a: AMND:0274 ! root:host_associated:animal:invertebrates:arthropoda:digestive_system:hindgut
+
+[Term]
+id: AMND:0276
+name: root:host_associated:animal:invertebrates:arthropoda:digestive_system:hindgut:p3_segment
+namespace: default
+is_a: AMND:0274 ! root:host_associated:animal:invertebrates:arthropoda:digestive_system:hindgut
+
+[Term]
+id: AMND:0277
+name: root:host_associated:animal:invertebrates:arthropoda:digestive_system:midgut
+namespace: default
+is_a: AMND:0269 ! root:host_associated:animal:invertebrates:arthropoda:digestive_system
+
+[Term]
+id: AMND:0278
+name: root:host_associated:animal:invertebrates:arthropoda:digestive_system:oral
+namespace: default
+is_a: AMND:0269 ! root:host_associated:animal:invertebrates:arthropoda:digestive_system
+
+[Term]
+id: AMND:0279
+name: root:host_associated:animal:invertebrates:arthropoda:digestive_system:oral:saliva
+namespace: default
+is_a: AMND:0278 ! root:host_associated:animal:invertebrates:arthropoda:digestive_system:oral
+
+[Term]
+id: AMND:0280
+name: root:host_associated:animal:invertebrates:arthropoda:insecta
+namespace: default
+is_a: AMND:0268 ! root:host_associated:animal:invertebrates:arthropoda
+
+[Term]
+id: AMND:0281
+name: root:host_associated:animal:invertebrates:arthropoda:insecta:digestive_system
+namespace: default
+is_a: AMND:0280 ! root:host_associated:animal:invertebrates:arthropoda:insecta
+
+[Term]
+id: AMND:0282
+name: root:host_associated:animal:invertebrates:arthropoda:integument
+namespace: default
+is_a: AMND:0268 ! root:host_associated:animal:invertebrates:arthropoda
+
+[Term]
+id: AMND:0283
+name: root:host_associated:animal:invertebrates:arthropoda:integument:cuticle
+namespace: default
+is_a: AMND:0282 ! root:host_associated:animal:invertebrates:arthropoda:integument
+
+[Term]
+id: AMND:0284
+name: root:host_associated:animal:invertebrates:arthropoda:integument:cuticle:thoracic_segments
+namespace: default
+is_a: AMND:0283 ! root:host_associated:animal:invertebrates:arthropoda:integument:cuticle
+
+[Term]
+id: AMND:0285
+name: root:host_associated:animal:invertebrates:arthropoda:intracellular_endosymbionts
+namespace: default
+is_a: AMND:0268 ! root:host_associated:animal:invertebrates:arthropoda
+
+[Term]
+id: AMND:0286
+name: root:host_associated:animal:invertebrates:arthropoda:intracellular_endosymbionts:primary
+namespace: default
+is_a: AMND:0285 ! root:host_associated:animal:invertebrates:arthropoda:intracellular_endosymbionts
+
+[Term]
+id: AMND:0287
+name: root:host_associated:animal:invertebrates:arthropoda:intracellular_endosymbionts:primary:bacteriomes
+namespace: default
+is_a: AMND:0286 ! root:host_associated:animal:invertebrates:arthropoda:intracellular_endosymbionts:primary
+
+[Term]
+id: AMND:0288
+name: root:host_associated:animal:invertebrates:arthropoda:intracellular_endosymbionts:secondary
+namespace: default
+is_a: AMND:0285 ! root:host_associated:animal:invertebrates:arthropoda:intracellular_endosymbionts
+
+[Term]
+id: AMND:0289
+name: root:host_associated:animal:invertebrates:arthropoda:oral
+namespace: default
+is_a: AMND:0268 ! root:host_associated:animal:invertebrates:arthropoda
+
+[Term]
+id: AMND:0290
+name: root:host_associated:animal:invertebrates:arthropoda:respiratory_system
+namespace: default
+is_a: AMND:0268 ! root:host_associated:animal:invertebrates:arthropoda
+
+[Term]
+id: AMND:0291
+name: root:host_associated:animal:invertebrates:arthropoda:respiratory_system:gills
+namespace: default
+is_a: AMND:0290 ! root:host_associated:animal:invertebrates:arthropoda:respiratory_system
+
+[Term]
+id: AMND:0292
+name: root:host_associated:animal:invertebrates:arthropoda:symbiotic_fungal_gardens_and_galleries
+namespace: default
+is_a: AMND:0268 ! root:host_associated:animal:invertebrates:arthropoda
+
+[Term]
+id: AMND:0293
+name: root:host_associated:animal:invertebrates:arthropoda:symbiotic_fungal_gardens_and_galleries:fungus_gallery
+namespace: default
+is_a: AMND:0292 ! root:host_associated:animal:invertebrates:arthropoda:symbiotic_fungal_gardens_and_galleries
+
+[Term]
+id: AMND:0294
+name: root:host_associated:animal:invertebrates:arthropoda:symbiotic_fungal_gardens_and_galleries:fungus_garden
+namespace: default
+is_a: AMND:0292 ! root:host_associated:animal:invertebrates:arthropoda:symbiotic_fungal_gardens_and_galleries
+
+[Term]
+id: AMND:0295
+name: root:host_associated:animal:invertebrates:arthropoda:symbiotic_fungal_gardens_and_galleries:fungus_garden:garden_dump
+namespace: default
+is_a: AMND:0294 ! root:host_associated:animal:invertebrates:arthropoda:symbiotic_fungal_gardens_and_galleries:fungus_garden
+
+[Term]
+id: AMND:0296
+name: root:host_associated:animal:invertebrates:arthropoda:venom_gland
+namespace: default
+is_a: AMND:0268 ! root:host_associated:animal:invertebrates:arthropoda
+
+[Term]
+id: AMND:0297
+name: root:host_associated:animal:invertebrates:arthropoda:venom_gland:venom
+namespace: default
+is_a: AMND:0296 ! root:host_associated:animal:invertebrates:arthropoda:venom_gland
+
+[Term]
+id: AMND:0298
+name: root:host_associated:animal:invertebrates:bryozoans
+namespace: default
+is_a: AMND:0267 ! root:host_associated:animal:invertebrates
+
+[Term]
+id: AMND:0299
+name: root:host_associated:animal:invertebrates:bryozoans:gymnolaemates
+namespace: default
+is_a: AMND:0298 ! root:host_associated:animal:invertebrates:bryozoans
+
+[Term]
+id: AMND:0300
+name: root:host_associated:animal:invertebrates:cnidaria
+namespace: default
+is_a: AMND:0267 ! root:host_associated:animal:invertebrates
+
+[Term]
+id: AMND:0301
+name: root:host_associated:animal:invertebrates:cnidaria:coral
+namespace: default
+is_a: AMND:0300 ! root:host_associated:animal:invertebrates:cnidaria
+
+[Term]
+id: AMND:0302
+name: root:host_associated:animal:invertebrates:echinodermata
+namespace: default
+is_a: AMND:0267 ! root:host_associated:animal:invertebrates
+
+[Term]
+id: AMND:0303
+name: root:host_associated:animal:invertebrates:echinodermata:sea_urchin
+namespace: default
+is_a: AMND:0302 ! root:host_associated:animal:invertebrates:echinodermata
+
+[Term]
+id: AMND:0304
+name: root:host_associated:animal:invertebrates:spiralia
+namespace: default
+is_a: AMND:0267 ! root:host_associated:animal:invertebrates
+
+[Term]
+id: AMND:0305
+name: root:host_associated:animal:invertebrates:spiralia:annelida
+namespace: default
+is_a: AMND:0304 ! root:host_associated:animal:invertebrates:spiralia
+
+[Term]
+id: AMND:0306
+name: root:host_associated:animal:invertebrates:spiralia:annelida:digestive_system
+namespace: default
+is_a: AMND:0305 ! root:host_associated:animal:invertebrates:spiralia:annelida
+
+[Term]
+id: AMND:0307
+name: root:host_associated:animal:invertebrates:spiralia:annelida:digestive_system:digestive_tube
+namespace: default
+is_a: AMND:0306 ! root:host_associated:animal:invertebrates:spiralia:annelida:digestive_system
+
+[Term]
+id: AMND:0308
+name: root:host_associated:animal:invertebrates:spiralia:annelida:digestive_system:digestive_tube:extracellular_symbionts
+namespace: default
+is_a: AMND:0307 ! root:host_associated:animal:invertebrates:spiralia:annelida:digestive_system:digestive_tube
+
+[Term]
+id: AMND:0309
+name: root:host_associated:animal:invertebrates:spiralia:annelida:integument
+namespace: default
+is_a: AMND:0305 ! root:host_associated:animal:invertebrates:spiralia:annelida
+
+[Term]
+id: AMND:0310
+name: root:host_associated:animal:invertebrates:spiralia:annelida:integument:cuticle
+namespace: default
+is_a: AMND:0309 ! root:host_associated:animal:invertebrates:spiralia:annelida:integument
+
+[Term]
+id: AMND:0311
+name: root:host_associated:animal:invertebrates:spiralia:annelida:integument:cuticle:epibionts
+namespace: default
+is_a: AMND:0310 ! root:host_associated:animal:invertebrates:spiralia:annelida:integument:cuticle
+
+[Term]
+id: AMND:0312
+name: root:host_associated:animal:invertebrates:spiralia:annelida:integument:subcuticular_space
+namespace: default
+is_a: AMND:0309 ! root:host_associated:animal:invertebrates:spiralia:annelida:integument
+
+[Term]
+id: AMND:0313
+name: root:host_associated:animal:invertebrates:spiralia:annelida:integument:subcuticular_space:extracellular_symbionts
+namespace: default
+is_a: AMND:0312 ! root:host_associated:animal:invertebrates:spiralia:annelida:integument:subcuticular_space
+
+[Term]
+id: AMND:0314
+name: root:host_associated:animal:invertebrates:spiralia:annelida:intracellular_endosymbionts
+namespace: default
+is_a: AMND:0305 ! root:host_associated:animal:invertebrates:spiralia:annelida
+
+[Term]
+id: AMND:0315
+name: root:host_associated:animal:invertebrates:spiralia:annelida:intracellular_endosymbionts:trophosome
+namespace: default
+is_a: AMND:0314 ! root:host_associated:animal:invertebrates:spiralia:annelida:intracellular_endosymbionts
+
+[Term]
+id: AMND:0316
+name: root:host_associated:animal:invertebrates:spiralia:annelida:reproductive_system
+namespace: default
+is_a: AMND:0305 ! root:host_associated:animal:invertebrates:spiralia:annelida
+
+[Term]
+id: AMND:0317
+name: root:host_associated:animal:invertebrates:spiralia:annelida:reproductive_system:egg_capsule
+namespace: default
+is_a: AMND:0316 ! root:host_associated:animal:invertebrates:spiralia:annelida:reproductive_system
+
+[Term]
+id: AMND:0318
+name: root:host_associated:animal:invertebrates:spiralia:annelida:reproductive_system:egg_capsule:extracellular
+namespace: default
+is_a: AMND:0317 ! root:host_associated:animal:invertebrates:spiralia:annelida:reproductive_system:egg_capsule
+
+[Term]
+id: AMND:0319
+name: root:host_associated:animal:invertebrates:spiralia:mollusca
+namespace: default
+is_a: AMND:0304 ! root:host_associated:animal:invertebrates:spiralia
+
+[Term]
+id: AMND:0320
+name: root:host_associated:animal:invertebrates:spiralia:mollusca:digestive_system
+namespace: default
+is_a: AMND:0319 ! root:host_associated:animal:invertebrates:spiralia:mollusca
+
+[Term]
+id: AMND:0321
+name: root:host_associated:animal:invertebrates:spiralia:mollusca:digestive_system:ceca
+namespace: default
+is_a: AMND:0320 ! root:host_associated:animal:invertebrates:spiralia:mollusca:digestive_system
+
+[Term]
+id: AMND:0322
+name: root:host_associated:animal:invertebrates:spiralia:mollusca:digestive_system:ceca:uncharacterized
+namespace: default
+is_a: AMND:0321 ! root:host_associated:animal:invertebrates:spiralia:mollusca:digestive_system:ceca
+
+[Term]
+id: AMND:0323
+name: root:host_associated:animal:invertebrates:spiralia:mollusca:digestive_system:glands
+namespace: default
+is_a: AMND:0320 ! root:host_associated:animal:invertebrates:spiralia:mollusca:digestive_system
+
+[Term]
+id: AMND:0324
+name: root:host_associated:animal:invertebrates:spiralia:mollusca:respiratory_system
+namespace: default
+is_a: AMND:0319 ! root:host_associated:animal:invertebrates:spiralia:mollusca
+
+[Term]
+id: AMND:0325
+name: root:host_associated:animal:invertebrates:spiralia:mollusca:respiratory_system:gills
+namespace: default
+is_a: AMND:0324 ! root:host_associated:animal:invertebrates:spiralia:mollusca:respiratory_system
+
+[Term]
+id: AMND:0326
+name: root:host_associated:animal:invertebrates:spiralia:mollusca:respiratory_system:gills:extracellular
+namespace: default
+is_a: AMND:0325 ! root:host_associated:animal:invertebrates:spiralia:mollusca:respiratory_system:gills
+
+[Term]
+id: AMND:0327
+name: root:host_associated:animal:invertebrates:spiralia:mollusca:respiratory_system:gills:intracellular
+namespace: default
+is_a: AMND:0325 ! root:host_associated:animal:invertebrates:spiralia:mollusca:respiratory_system:gills
+
+[Term]
+id: AMND:0328
+name: root:host_associated:animal:invertebrates:spiralia:mollusca:shell
+namespace: default
+is_a: AMND:0319 ! root:host_associated:animal:invertebrates:spiralia:mollusca
+
+[Term]
+id: AMND:0329
+name: root:host_associated:animal:invertebrates:tunicates
+namespace: default
+is_a: AMND:0267 ! root:host_associated:animal:invertebrates
+
+[Term]
+id: AMND:0330
+name: root:host_associated:animal:invertebrates:tunicates:ascidians
+namespace: default
+is_a: AMND:0329 ! root:host_associated:animal:invertebrates:tunicates
+
+[Term]
+id: AMND:0331
+name: root:host_associated:animal:non_defined
+namespace: default
+is_a: AMND:0266 ! root:host_associated:animal
+
+[Term]
+id: AMND:0332
+name: root:host_associated:animal:non_defined:circulatory_system
+namespace: default
+is_a: AMND:0331 ! root:host_associated:animal:non_defined
+
+[Term]
+id: AMND:0333
+name: root:host_associated:animal:non_defined:digestive_system
+namespace: default
+is_a: AMND:0331 ! root:host_associated:animal:non_defined
+
+[Term]
+id: AMND:0334
+name: root:host_associated:animal:non_defined:digestive_system:fecal
+namespace: default
+is_a: AMND:0333 ! root:host_associated:animal:non_defined:digestive_system
+
+[Term]
+id: AMND:0335
+name: root:host_associated:animal:non_defined:fossil
+namespace: default
+is_a: AMND:0331 ! root:host_associated:animal:non_defined
+
+[Term]
+id: AMND:0336
+name: root:host_associated:animal:non_defined:fossil:bone
+namespace: default
+is_a: AMND:0335 ! root:host_associated:animal:non_defined:fossil
+
+[Term]
+id: AMND:0337
+name: root:host_associated:animal:non_defined:fossil:feces
+namespace: default
+is_a: AMND:0335 ! root:host_associated:animal:non_defined:fossil
+
+[Term]
+id: AMND:0338
+name: root:host_associated:animal:non_defined:reproductive_system
+namespace: default
+is_a: AMND:0331 ! root:host_associated:animal:non_defined
+
+[Term]
+id: AMND:0339
+name: root:host_associated:animal:non_defined:respiratory_system
+namespace: default
+is_a: AMND:0331 ! root:host_associated:animal:non_defined
+
+[Term]
+id: AMND:0340
+name: root:host_associated:animal:non_defined:skin
+namespace: default
+is_a: AMND:0331 ! root:host_associated:animal:non_defined
+
+[Term]
+id: AMND:0341
+name: root:host_associated:animal:porifera
+namespace: default
+is_a: AMND:0266 ! root:host_associated:animal
+
+[Term]
+id: AMND:0342
+name: root:host_associated:animal:vertebrates
+namespace: default
+is_a: AMND:0266 ! root:host_associated:animal
+
+[Term]
+id: AMND:0343
+name: root:host_associated:animal:vertebrates:amphibia
+namespace: default
+is_a: AMND:0342 ! root:host_associated:animal:vertebrates
+
+[Term]
+id: AMND:0344
+name: root:host_associated:animal:vertebrates:amphibia:digestive_system
+namespace: default
+is_a: AMND:0343 ! root:host_associated:animal:vertebrates:amphibia
+
+[Term]
+id: AMND:0345
+name: root:host_associated:animal:vertebrates:amphibia:excretory_system
+namespace: default
+is_a: AMND:0343 ! root:host_associated:animal:vertebrates:amphibia
+
+[Term]
+id: AMND:0346
+name: root:host_associated:animal:vertebrates:birds
+namespace: default
+is_a: AMND:0342 ! root:host_associated:animal:vertebrates
+
+[Term]
+id: AMND:0347
+name: root:host_associated:animal:vertebrates:birds:circulatory_system
+namespace: default
+is_a: AMND:0346 ! root:host_associated:animal:vertebrates:birds
+
+[Term]
+id: AMND:0348
+name: root:host_associated:animal:vertebrates:birds:circulatory_system:blood
+namespace: default
+is_a: AMND:0347 ! root:host_associated:animal:vertebrates:birds:circulatory_system
+
+[Term]
+id: AMND:0349
+name: root:host_associated:animal:vertebrates:birds:digestive_system
+namespace: default
+is_a: AMND:0346 ! root:host_associated:animal:vertebrates:birds
+
+[Term]
+id: AMND:0350
+name: root:host_associated:animal:vertebrates:birds:digestive_system:ceca
+namespace: default
+is_a: AMND:0349 ! root:host_associated:animal:vertebrates:birds:digestive_system
+
+[Term]
+id: AMND:0351
+name: root:host_associated:animal:vertebrates:birds:digestive_system:ceca:lumen
+namespace: default
+is_a: AMND:0350 ! root:host_associated:animal:vertebrates:birds:digestive_system:ceca
+
+[Term]
+id: AMND:0352
+name: root:host_associated:animal:vertebrates:birds:digestive_system:crop
+namespace: default
+is_a: AMND:0349 ! root:host_associated:animal:vertebrates:birds:digestive_system
+
+[Term]
+id: AMND:0353
+name: root:host_associated:animal:vertebrates:birds:digestive_system:crop:lumen
+namespace: default
+is_a: AMND:0352 ! root:host_associated:animal:vertebrates:birds:digestive_system:crop
+
+[Term]
+id: AMND:0354
+name: root:host_associated:animal:vertebrates:birds:digestive_system:digestive_tube
+namespace: default
+is_a: AMND:0349 ! root:host_associated:animal:vertebrates:birds:digestive_system
+
+[Term]
+id: AMND:0355
+name: root:host_associated:animal:vertebrates:birds:digestive_system:digestive_tube:cecum
+namespace: default
+is_a: AMND:0354 ! root:host_associated:animal:vertebrates:birds:digestive_system:digestive_tube
+
+[Term]
+id: AMND:0356
+name: root:host_associated:animal:vertebrates:birds:digestive_system:fecal
+namespace: default
+is_a: AMND:0349 ! root:host_associated:animal:vertebrates:birds:digestive_system
+
+[Term]
+id: AMND:0357
+name: root:host_associated:animal:vertebrates:birds:digestive_system:small_intestine
+namespace: default
+is_a: AMND:0349 ! root:host_associated:animal:vertebrates:birds:digestive_system
+
+[Term]
+id: AMND:0358
+name: root:host_associated:animal:vertebrates:birds:digestive_system:small_intestine:duodenal
+namespace: default
+is_a: AMND:0357 ! root:host_associated:animal:vertebrates:birds:digestive_system:small_intestine
+
+[Term]
+id: AMND:0359
+name: root:host_associated:animal:vertebrates:birds:reproductive_system
+namespace: default
+is_a: AMND:0346 ! root:host_associated:animal:vertebrates:birds
+
+[Term]
+id: AMND:0360
+name: root:host_associated:animal:vertebrates:birds:respiratory_system
+namespace: default
+is_a: AMND:0346 ! root:host_associated:animal:vertebrates:birds
+
+[Term]
+id: AMND:0361
+name: root:host_associated:animal:vertebrates:birds:respiratory_system:lungs
+namespace: default
+is_a: AMND:0360 ! root:host_associated:animal:vertebrates:birds:respiratory_system
+
+[Term]
+id: AMND:0362
+name: root:host_associated:animal:vertebrates:fish
+namespace: default
+is_a: AMND:0342 ! root:host_associated:animal:vertebrates
+
+[Term]
+id: AMND:0363
+name: root:host_associated:animal:vertebrates:fish:circulatory_system
+namespace: default
+is_a: AMND:0362 ! root:host_associated:animal:vertebrates:fish
+
+[Term]
+id: AMND:0364
+name: root:host_associated:animal:vertebrates:fish:circulatory_system:blood
+namespace: default
+is_a: AMND:0363 ! root:host_associated:animal:vertebrates:fish:circulatory_system
+
+[Term]
+id: AMND:0365
+name: root:host_associated:animal:vertebrates:fish:digestive_system
+namespace: default
+is_a: AMND:0362 ! root:host_associated:animal:vertebrates:fish
+
+[Term]
+id: AMND:0366
+name: root:host_associated:animal:vertebrates:fish:digestive_system:foregut
+namespace: default
+is_a: AMND:0365 ! root:host_associated:animal:vertebrates:fish:digestive_system
+
+[Term]
+id: AMND:0367
+name: root:host_associated:animal:vertebrates:fish:digestive_system:foregut:uncharacterized
+namespace: default
+is_a: AMND:0366 ! root:host_associated:animal:vertebrates:fish:digestive_system:foregut
+
+[Term]
+id: AMND:0368
+name: root:host_associated:animal:vertebrates:fish:digestive_system:intestine
+namespace: default
+is_a: AMND:0365 ! root:host_associated:animal:vertebrates:fish:digestive_system
+
+[Term]
+id: AMND:0369
+name: root:host_associated:animal:vertebrates:fish:excretory_system
+namespace: default
+is_a: AMND:0362 ! root:host_associated:animal:vertebrates:fish
+
+[Term]
+id: AMND:0370
+name: root:host_associated:animal:vertebrates:fish:excretory_system:kidneys
+namespace: default
+is_a: AMND:0369 ! root:host_associated:animal:vertebrates:fish:excretory_system
+
+[Term]
+id: AMND:0371
+name: root:host_associated:animal:vertebrates:fish:reproductive_system
+namespace: default
+is_a: AMND:0362 ! root:host_associated:animal:vertebrates:fish
+
+[Term]
+id: AMND:0372
+name: root:host_associated:animal:vertebrates:fish:skin
+namespace: default
+is_a: AMND:0362 ! root:host_associated:animal:vertebrates:fish
+
+[Term]
+id: AMND:0373
+name: root:host_associated:animal:vertebrates:fish:skin:slime
+namespace: default
+is_a: AMND:0372 ! root:host_associated:animal:vertebrates:fish:skin
+
+[Term]
+id: AMND:0374
+name: root:host_associated:animal:vertebrates:mammals
+namespace: default
+is_a: AMND:0342 ! root:host_associated:animal:vertebrates
+
+[Term]
+id: AMND:0375
+name: root:host_associated:animal:vertebrates:mammals:human
+namespace: default
+is_a: AMND:0374 ! root:host_associated:animal:vertebrates:mammals
+
+[Term]
+id: AMND:0376
+name: root:host_associated:animal:vertebrates:mammals:human:circulatory_system
+namespace: default
+is_a: AMND:0375 ! root:host_associated:animal:vertebrates:mammals:human
+
+[Term]
+id: AMND:0377
+name: root:host_associated:animal:vertebrates:mammals:human:circulatory_system:blood
+namespace: default
+is_a: AMND:0376 ! root:host_associated:animal:vertebrates:mammals:human:circulatory_system
+
+[Term]
+id: AMND:0378
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system
+namespace: default
+is_a: AMND:0375 ! root:host_associated:animal:vertebrates:mammals:human
+
+[Term]
+id: AMND:0379
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:hindgut
+namespace: default
+is_a: AMND:0378 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system
+
+[Term]
+id: AMND:0380
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:hindgut:rectum
+namespace: default
+is_a: AMND:0379 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system:hindgut
+
+[Term]
+id: AMND:0381
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:intestine
+namespace: default
+is_a: AMND:0378 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system
+
+[Term]
+id: AMND:0382
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:large_intestine
+namespace: default
+is_a: AMND:0378 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system
+
+[Term]
+id: AMND:0383
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:large_intestine:fecal
+namespace: default
+is_a: AMND:0382 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system:large_intestine
+
+[Term]
+id: AMND:0384
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:large_intestine:sigmoid_colon
+namespace: default
+is_a: AMND:0382 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system:large_intestine
+
+[Term]
+id: AMND:0385
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral
+namespace: default
+is_a: AMND:0378 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system
+
+[Term]
+id: AMND:0386
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral:attached_keratinized_gingiva
+namespace: default
+is_a: AMND:0385 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral
+
+[Term]
+id: AMND:0387
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral:buccal_mucosa
+namespace: default
+is_a: AMND:0385 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral
+
+[Term]
+id: AMND:0388
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral:hard_palate
+namespace: default
+is_a: AMND:0385 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral
+
+[Term]
+id: AMND:0389
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral:palatine_tonsils
+namespace: default
+is_a: AMND:0385 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral
+
+[Term]
+id: AMND:0390
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral:periodontal_pockets
+namespace: default
+is_a: AMND:0385 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral
+
+[Term]
+id: AMND:0391
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral:saliva
+namespace: default
+is_a: AMND:0385 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral
+
+[Term]
+id: AMND:0392
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral:subgingival_plaque
+namespace: default
+is_a: AMND:0385 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral
+
+[Term]
+id: AMND:0393
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral:supragingival_plaque
+namespace: default
+is_a: AMND:0385 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral
+
+[Term]
+id: AMND:0394
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral:throat
+namespace: default
+is_a: AMND:0385 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral
+
+[Term]
+id: AMND:0395
+name: root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral:tongue_dorsum
+namespace: default
+is_a: AMND:0385 ! root:host_associated:animal:vertebrates:mammals:human:digestive_system:oral
+
+[Term]
+id: AMND:0396
+name: root:host_associated:animal:vertebrates:mammals:human:excretory_system
+namespace: default
+is_a: AMND:0375 ! root:host_associated:animal:vertebrates:mammals:human
+
+[Term]
+id: AMND:0397
+name: root:host_associated:animal:vertebrates:mammals:human:excretory_system:urethra
+namespace: default
+is_a: AMND:0396 ! root:host_associated:animal:vertebrates:mammals:human:excretory_system
+
+[Term]
+id: AMND:0398
+name: root:host_associated:animal:vertebrates:mammals:human:excretory_system:urethra:urine
+namespace: default
+is_a: AMND:0397 ! root:host_associated:animal:vertebrates:mammals:human:excretory_system:urethra
+
+[Term]
+id: AMND:0399
+name: root:host_associated:animal:vertebrates:mammals:human:fossil
+namespace: default
+is_a: AMND:0375 ! root:host_associated:animal:vertebrates:mammals:human
+
+[Term]
+id: AMND:0400
+name: root:host_associated:animal:vertebrates:mammals:human:fossil:bone
+namespace: default
+is_a: AMND:0399 ! root:host_associated:animal:vertebrates:mammals:human:fossil
+
+[Term]
+id: AMND:0401
+name: root:host_associated:animal:vertebrates:mammals:human:lymphatic_system
+namespace: default
+is_a: AMND:0375 ! root:host_associated:animal:vertebrates:mammals:human
+
+[Term]
+id: AMND:0402
+name: root:host_associated:animal:vertebrates:mammals:human:lymphatic_system:lymph_nodes
+namespace: default
+is_a: AMND:0401 ! root:host_associated:animal:vertebrates:mammals:human:lymphatic_system
+
+[Term]
+id: AMND:0403
+name: root:host_associated:animal:vertebrates:mammals:human:milk
+namespace: default
+is_a: AMND:0375 ! root:host_associated:animal:vertebrates:mammals:human
+
+[Term]
+id: AMND:0404
+name: root:host_associated:animal:vertebrates:mammals:human:nervous_system
+namespace: default
+is_a: AMND:0375 ! root:host_associated:animal:vertebrates:mammals:human
+
+[Term]
+id: AMND:0405
+name: root:host_associated:animal:vertebrates:mammals:human:nervous_system:cerebrospinal_fluid
+namespace: default
+is_a: AMND:0404 ! root:host_associated:animal:vertebrates:mammals:human:nervous_system
+
+[Term]
+id: AMND:0406
+name: root:host_associated:animal:vertebrates:mammals:human:reproductive_system
+namespace: default
+is_a: AMND:0375 ! root:host_associated:animal:vertebrates:mammals:human
+
+[Term]
+id: AMND:0407
+name: root:host_associated:animal:vertebrates:mammals:human:reproductive_system:female
+namespace: default
+is_a: AMND:0406 ! root:host_associated:animal:vertebrates:mammals:human:reproductive_system
+
+[Term]
+id: AMND:0408
+name: root:host_associated:animal:vertebrates:mammals:human:reproductive_system:vagina
+namespace: default
+is_a: AMND:0406 ! root:host_associated:animal:vertebrates:mammals:human:reproductive_system
+
+[Term]
+id: AMND:0409
+name: root:host_associated:animal:vertebrates:mammals:human:reproductive_system:vagina:introitus
+namespace: default
+is_a: AMND:0408 ! root:host_associated:animal:vertebrates:mammals:human:reproductive_system:vagina
+
+[Term]
+id: AMND:0410
+name: root:host_associated:animal:vertebrates:mammals:human:reproductive_system:vagina:midpoint_vagina
+namespace: default
+is_a: AMND:0408 ! root:host_associated:animal:vertebrates:mammals:human:reproductive_system:vagina
+
+[Term]
+id: AMND:0411
+name: root:host_associated:animal:vertebrates:mammals:human:reproductive_system:vagina:posterior_fornix
+namespace: default
+is_a: AMND:0408 ! root:host_associated:animal:vertebrates:mammals:human:reproductive_system:vagina
+
+[Term]
+id: AMND:0412
+name: root:host_associated:animal:vertebrates:mammals:human:respiratory_system
+namespace: default
+is_a: AMND:0375 ! root:host_associated:animal:vertebrates:mammals:human
+
+[Term]
+id: AMND:0413
+name: root:host_associated:animal:vertebrates:mammals:human:respiratory_system:nasopharyngeal
+namespace: default
+is_a: AMND:0412 ! root:host_associated:animal:vertebrates:mammals:human:respiratory_system
+
+[Term]
+id: AMND:0414
+name: root:host_associated:animal:vertebrates:mammals:human:respiratory_system:nasopharyngeal:anterior_nares
+namespace: default
+is_a: AMND:0413 ! root:host_associated:animal:vertebrates:mammals:human:respiratory_system:nasopharyngeal
+
+[Term]
+id: AMND:0415
+name: root:host_associated:animal:vertebrates:mammals:human:respiratory_system:nasopharyngeal:nasal_cavity
+namespace: default
+is_a: AMND:0413 ! root:host_associated:animal:vertebrates:mammals:human:respiratory_system:nasopharyngeal
+
+[Term]
+id: AMND:0416
+name: root:host_associated:animal:vertebrates:mammals:human:respiratory_system:nasopharyngeal:pharynx
+namespace: default
+is_a: AMND:0413 ! root:host_associated:animal:vertebrates:mammals:human:respiratory_system:nasopharyngeal
+
+[Term]
+id: AMND:0417
+name: root:host_associated:animal:vertebrates:mammals:human:respiratory_system:pulmonary_system
+namespace: default
+is_a: AMND:0412 ! root:host_associated:animal:vertebrates:mammals:human:respiratory_system
+
+[Term]
+id: AMND:0418
+name: root:host_associated:animal:vertebrates:mammals:human:respiratory_system:pulmonary_system:lung
+namespace: default
+is_a: AMND:0417 ! root:host_associated:animal:vertebrates:mammals:human:respiratory_system:pulmonary_system
+
+[Term]
+id: AMND:0419
+name: root:host_associated:animal:vertebrates:mammals:human:respiratory_system:pulmonary_system:sputum
+namespace: default
+is_a: AMND:0417 ! root:host_associated:animal:vertebrates:mammals:human:respiratory_system:pulmonary_system
+
+[Term]
+id: AMND:0420
+name: root:host_associated:animal:vertebrates:mammals:human:respiratory_system:pulmonary_system:trachea
+namespace: default
+is_a: AMND:0417 ! root:host_associated:animal:vertebrates:mammals:human:respiratory_system:pulmonary_system
+
+[Term]
+id: AMND:0421
+name: root:host_associated:animal:vertebrates:mammals:human:respiratory_system:pulmonary_system:viriome
+namespace: default
+is_a: AMND:0417 ! root:host_associated:animal:vertebrates:mammals:human:respiratory_system:pulmonary_system
+
+[Term]
+id: AMND:0422
+name: root:host_associated:animal:vertebrates:mammals:human:skin
+namespace: default
+is_a: AMND:0375 ! root:host_associated:animal:vertebrates:mammals:human
+
+[Term]
+id: AMND:0423
+name: root:host_associated:animal:vertebrates:mammals:human:skin:axilla
+namespace: default
+is_a: AMND:0422 ! root:host_associated:animal:vertebrates:mammals:human:skin
+
+[Term]
+id: AMND:0424
+name: root:host_associated:animal:vertebrates:mammals:human:skin:medial_distal_leg
+namespace: default
+is_a: AMND:0422 ! root:host_associated:animal:vertebrates:mammals:human:skin
+
+[Term]
+id: AMND:0425
+name: root:host_associated:animal:vertebrates:mammals:human:skin:medial_distal_leg:venous_leg_ulcers
+namespace: default
+is_a: AMND:0424 ! root:host_associated:animal:vertebrates:mammals:human:skin:medial_distal_leg
+
+[Term]
+id: AMND:0426
+name: root:host_associated:animal:vertebrates:mammals:human:skin:naris
+namespace: default
+is_a: AMND:0422 ! root:host_associated:animal:vertebrates:mammals:human:skin
+
+[Term]
+id: AMND:0427
+name: root:host_associated:animal:vertebrates:mammals:human:skin:retroauricular_crease
+namespace: default
+is_a: AMND:0422 ! root:host_associated:animal:vertebrates:mammals:human:skin
+
+[Term]
+id: AMND:0428
+name: root:host_associated:animal:vertebrates:mammals:human:skin:umbilicus
+namespace: default
+is_a: AMND:0422 ! root:host_associated:animal:vertebrates:mammals:human:skin
+
+[Term]
+id: AMND:0429
+name: root:host_associated:animal:vertebrates:mammals:human:skin:volar_forearm
+namespace: default
+is_a: AMND:0422 ! root:host_associated:animal:vertebrates:mammals:human:skin
+
+[Term]
+id: AMND:0430
+name: root:host_associated:animal:vertebrates:mammals:non_human
+namespace: default
+is_a: AMND:0374 ! root:host_associated:animal:vertebrates:mammals
+
+[Term]
+id: AMND:0431
+name: root:host_associated:animal:vertebrates:mammals:non_human:circulatory_system
+namespace: default
+is_a: AMND:0430 ! root:host_associated:animal:vertebrates:mammals:non_human
+
+[Term]
+id: AMND:0432
+name: root:host_associated:animal:vertebrates:mammals:non_human:circulatory_system:blood
+namespace: default
+is_a: AMND:0431 ! root:host_associated:animal:vertebrates:mammals:non_human:circulatory_system
+
+[Term]
+id: AMND:0433
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system
+namespace: default
+is_a: AMND:0430 ! root:host_associated:animal:vertebrates:mammals:non_human
+
+[Term]
+id: AMND:0434
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:fecal
+namespace: default
+is_a: AMND:0433 ! root:host_associated:animal:vertebrates:mammals:non_human:digestive_system
+
+[Term]
+id: AMND:0435
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:fecal:uncharacterized
+namespace: default
+is_a: AMND:0434 ! root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:fecal
+
+[Term]
+id: AMND:0436
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:foregut
+namespace: default
+is_a: AMND:0433 ! root:host_associated:animal:vertebrates:mammals:non_human:digestive_system
+
+[Term]
+id: AMND:0437
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:foregut:rumen
+namespace: default
+is_a: AMND:0436 ! root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:foregut
+
+[Term]
+id: AMND:0438
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:large_intestine
+namespace: default
+is_a: AMND:0433 ! root:host_associated:animal:vertebrates:mammals:non_human:digestive_system
+
+[Term]
+id: AMND:0439
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:large_intestine:cecum
+namespace: default
+is_a: AMND:0438 ! root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:large_intestine
+
+[Term]
+id: AMND:0440
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:large_intestine:fecal
+namespace: default
+is_a: AMND:0438 ! root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:large_intestine
+
+[Term]
+id: AMND:0441
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:midgut
+namespace: default
+is_a: AMND:0433 ! root:host_associated:animal:vertebrates:mammals:non_human:digestive_system
+
+[Term]
+id: AMND:0442
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:oral
+namespace: default
+is_a: AMND:0433 ! root:host_associated:animal:vertebrates:mammals:non_human:digestive_system
+
+[Term]
+id: AMND:0443
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:oral:buccal_mucosa
+namespace: default
+is_a: AMND:0442 ! root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:oral
+
+[Term]
+id: AMND:0444
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:stomach
+namespace: default
+is_a: AMND:0433 ! root:host_associated:animal:vertebrates:mammals:non_human:digestive_system
+
+[Term]
+id: AMND:0445
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:stomach:endoperitrophic_space
+namespace: default
+is_a: AMND:0444 ! root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:stomach
+
+[Term]
+id: AMND:0446
+name: root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:stomach:rumen
+namespace: default
+is_a: AMND:0444 ! root:host_associated:animal:vertebrates:mammals:non_human:digestive_system:stomach
+
+[Term]
+id: AMND:0447
+name: root:host_associated:animal:vertebrates:mammals:non_human:excretory_system
+namespace: default
+is_a: AMND:0430 ! root:host_associated:animal:vertebrates:mammals:non_human
+
+[Term]
+id: AMND:0448
+name: root:host_associated:animal:vertebrates:mammals:non_human:excretory_system:urine
+namespace: default
+is_a: AMND:0447 ! root:host_associated:animal:vertebrates:mammals:non_human:excretory_system
+
+[Term]
+id: AMND:0449
+name: root:host_associated:animal:vertebrates:mammals:non_human:gastrointestinal_tract
+namespace: default
+is_a: AMND:0430 ! root:host_associated:animal:vertebrates:mammals:non_human
+
+[Term]
+id: AMND:0450
+name: root:host_associated:animal:vertebrates:mammals:non_human:gastrointestinal_tract:intestine
+namespace: default
+is_a: AMND:0449 ! root:host_associated:animal:vertebrates:mammals:non_human:gastrointestinal_tract
+
+[Term]
+id: AMND:0451
+name: root:host_associated:animal:vertebrates:mammals:non_human:gastrointestinal_tract:intestine:fecal
+namespace: default
+is_a: AMND:0450 ! root:host_associated:animal:vertebrates:mammals:non_human:gastrointestinal_tract:intestine
+
+[Term]
+id: AMND:0452
+name: root:host_associated:animal:vertebrates:mammals:non_human:lymphatic
+namespace: default
+is_a: AMND:0430 ! root:host_associated:animal:vertebrates:mammals:non_human
+
+[Term]
+id: AMND:0453
+name: root:host_associated:animal:vertebrates:mammals:non_human:lymphatic:lymph_nodes
+namespace: default
+is_a: AMND:0452 ! root:host_associated:animal:vertebrates:mammals:non_human:lymphatic
+
+[Term]
+id: AMND:0454
+name: root:host_associated:animal:vertebrates:mammals:non_human:milk
+namespace: default
+is_a: AMND:0430 ! root:host_associated:animal:vertebrates:mammals:non_human
+
+[Term]
+id: AMND:0455
+name: root:host_associated:animal:vertebrates:mammals:non_human:nervous_system
+namespace: default
+is_a: AMND:0430 ! root:host_associated:animal:vertebrates:mammals:non_human
+
+[Term]
+id: AMND:0456
+name: root:host_associated:animal:vertebrates:mammals:non_human:nervous_system:brain
+namespace: default
+is_a: AMND:0455 ! root:host_associated:animal:vertebrates:mammals:non_human:nervous_system
+
+[Term]
+id: AMND:0457
+name: root:host_associated:animal:vertebrates:mammals:non_human:reproductive_system
+namespace: default
+is_a: AMND:0430 ! root:host_associated:animal:vertebrates:mammals:non_human
+
+[Term]
+id: AMND:0458
+name: root:host_associated:animal:vertebrates:mammals:non_human:respiratory_system
+namespace: default
+is_a: AMND:0430 ! root:host_associated:animal:vertebrates:mammals:non_human
+
+[Term]
+id: AMND:0459
+name: root:host_associated:animal:vertebrates:mammals:non_human:respiratory_system:nasopharyngeal
+namespace: default
+is_a: AMND:0458 ! root:host_associated:animal:vertebrates:mammals:non_human:respiratory_system
+
+[Term]
+id: AMND:0460
+name: root:host_associated:animal:vertebrates:mammals:non_human:respiratory_system:nasopharyngeal:nasal_cavity
+namespace: default
+is_a: AMND:0459 ! root:host_associated:animal:vertebrates:mammals:non_human:respiratory_system:nasopharyngeal
+
+[Term]
+id: AMND:0461
+name: root:host_associated:animal:vertebrates:mammals:non_human:respiratory_system:pulmonary_system
+namespace: default
+is_a: AMND:0458 ! root:host_associated:animal:vertebrates:mammals:non_human:respiratory_system
+
+[Term]
+id: AMND:0462
+name: root:host_associated:animal:vertebrates:mammals:non_human:respiratory_system:pulmonary_system:viriome
+namespace: default
+is_a: AMND:0461 ! root:host_associated:animal:vertebrates:mammals:non_human:respiratory_system:pulmonary_system
+
+[Term]
+id: AMND:0463
+name: root:host_associated:animal:vertebrates:mammals:non_human:skin
+namespace: default
+is_a: AMND:0430 ! root:host_associated:animal:vertebrates:mammals:non_human
+
+[Term]
+id: AMND:0464
+name: root:host_associated:animal:vertebrates:reptile
+namespace: default
+is_a: AMND:0342 ! root:host_associated:animal:vertebrates
+
+[Term]
+id: AMND:0465
+name: root:host_associated:animal:vertebrates:reptile:oral
+namespace: default
+is_a: AMND:0464 ! root:host_associated:animal:vertebrates:reptile
+
+[Term]
+id: AMND:0466
+name: root:host_associated:animal:vertebrates:reptile:oral:venom_gland
+namespace: default
+is_a: AMND:0465 ! root:host_associated:animal:vertebrates:reptile:oral
+
+[Term]
+id: AMND:0467
+name: root:host_associated:animal:vertebrates:reptile:oral:venom_gland:venom
+namespace: default
+is_a: AMND:0466 ! root:host_associated:animal:vertebrates:reptile:oral:venom_gland
+
+[Term]
+id: AMND:0468
+name: root:host_associated:echinodermata
+namespace: default
+is_a: AMND:0259 ! root:host_associated
+
+[Term]
+id: AMND:0469
+name: root:host_associated:endosymbionts
+namespace: default
+is_a: AMND:0259 ! root:host_associated
+
+[Term]
+id: AMND:0470
+name: root:host_associated:endosymbionts:fungi
+namespace: default
+is_a: AMND:0469 ! root:host_associated:endosymbionts
+
+[Term]
+id: AMND:0471
+name: root:host_associated:endosymbionts:fungi:endosymbionts
+namespace: default
+is_a: AMND:0470 ! root:host_associated:endosymbionts:fungi
+
+[Term]
+id: AMND:0472
+name: root:host_associated:fungi
+namespace: default
+is_a: AMND:0259 ! root:host_associated
+
+[Term]
+id: AMND:0473
+name: root:host_associated:microbial
+namespace: default
+is_a: AMND:0259 ! root:host_associated
+
+[Term]
+id: AMND:0474
+name: root:host_associated:microbial:bacteria
+namespace: default
+is_a: AMND:0473 ! root:host_associated:microbial
+
+[Term]
+id: AMND:0475
+name: root:host_associated:microbial:dinoflagellates
+namespace: default
+is_a: AMND:0473 ! root:host_associated:microbial
+
+[Term]
+id: AMND:0476
+name: root:host_associated:microbial:dinoflagellates:endosymbionts
+namespace: default
+is_a: AMND:0475 ! root:host_associated:microbial:dinoflagellates
+
+[Term]
+id: AMND:0477
+name: root:host_associated:plants
+namespace: default
+is_a: AMND:0259 ! root:host_associated
+
+[Term]
+id: AMND:0478
+name: root:host_associated:plants:phylloplane
+namespace: default
+is_a: AMND:0477 ! root:host_associated:plants
+
+[Term]
+id: AMND:0479
+name: root:host_associated:plants:phylloplane:endophytes
+namespace: default
+is_a: AMND:0478 ! root:host_associated:plants:phylloplane
+
+[Term]
+id: AMND:0480
+name: root:host_associated:plants:phylloplane:epiphytes
+namespace: default
+is_a: AMND:0478 ! root:host_associated:plants:phylloplane
+
+[Term]
+id: AMND:0481
+name: root:host_associated:plants:rhizome
+namespace: default
+is_a: AMND:0477 ! root:host_associated:plants
+
+[Term]
+id: AMND:0482
+name: root:host_associated:plants:rhizome:epiphytes
+namespace: default
+is_a: AMND:0481 ! root:host_associated:plants:rhizome
+
+[Term]
+id: AMND:0483
+name: root:host_associated:plants:rhizoplane
+namespace: default
+is_a: AMND:0477 ! root:host_associated:plants
+
+[Term]
+id: AMND:0484
+name: root:host_associated:plants:rhizoplane:endophytes
+namespace: default
+is_a: AMND:0483 ! root:host_associated:plants:rhizoplane
+
+[Term]
+id: AMND:0485
+name: root:host_associated:plants:rhizoplane:epiphytes
+namespace: default
+is_a: AMND:0483 ! root:host_associated:plants:rhizoplane
+
+[Term]
+id: AMND:0486
+name: root:host_associated:plants:rhizoplane:soil
+namespace: default
+is_a: AMND:0483 ! root:host_associated:plants:rhizoplane
+
+[Term]
+id: AMND:0487
+name: root:host_associated:plants:rhizosphere
+namespace: default
+is_a: AMND:0477 ! root:host_associated:plants
+
+[Term]
+id: AMND:0488
+name: root:host_associated:plants:rhizosphere:epiphytes
+namespace: default
+is_a: AMND:0487 ! root:host_associated:plants:rhizosphere
+
+[Term]
+id: AMND:0489
+name: root:host_associated:plants:rhizosphere:forest_soil
+namespace: default
+is_a: AMND:0487 ! root:host_associated:plants:rhizosphere
+
+[Term]
+id: AMND:0490
+name: root:host_associated:plants:rhizosphere:soil
+namespace: default
+is_a: AMND:0487 ! root:host_associated:plants:rhizosphere
+
+[Term]
+id: AMND:0491
+name: root:host_associated:plants:root
+namespace: default
+is_a: AMND:0477 ! root:host_associated:plants
+
+[Term]
+id: AMND:0492
+name: root:host_associated:protists
+namespace: default
+is_a: AMND:0259 ! root:host_associated
+
+[Term]
+id: AMND:0493
+name: root:host_associated:protozoa
+namespace: default
+is_a: AMND:0259 ! root:host_associated
+
+[Term]
+id: AMND:0494
+name: root:mixed
+namespace: default
+is_a: AMND:0001 ! root

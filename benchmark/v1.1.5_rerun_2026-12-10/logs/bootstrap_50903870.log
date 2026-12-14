@@ -1,0 +1,69 @@
+analysis=v115 expert_key=expert_0.5
+job 50903870 on compute-node 2026-12-10T12:48:24+00:00; git 540bc0b96dc69806529f696efda7483acf0a4e77
+pair  onn4mst_0.5     P=0.6059 R=0.3224 F1=0.4208
+pair  expert_0.5      P=0.5791 R=0.3627 F1=0.4460
+pair  trapiche_taxo   P=0.6435 R=0.4703 F1=0.5435
+pair  trapiche_full   P=0.8652 R=0.7483 F1=0.8025
+cafa  onn4mst_0.5     P=0.7816 R=0.7587 Fmax=0.7700 tau=0.01
+cafa  expert_0.5      P=0.7747 R=0.7769 Fmax=0.7758 tau=0.01
+cafa  trapiche_taxo   P=0.7889 R=0.8011 Fmax=0.7949 tau=0.01
+cafa  trapiche_full   P=0.8855 R=0.8180 Fmax=0.8504 tau=0.01
+CAFA check: max diff vs cafa_eval = 3.885780586188048e-15 ; vs stored (3 dp) = nan
+all checks passed
+study: 100/1000
+study: 200/1000
+study: 300/1000
+study: 400/1000
+study: 500/1000
+study: 600/1000
+study: 700/1000
+study: 800/1000
+study: 900/1000
+study: 1000/1000
+sample: 100/1000
+sample: 200/1000
+sample: 300/1000
+sample: 400/1000
+sample: 500/1000
+sample: 600/1000
+sample: 700/1000
+sample: 800/1000
+sample: 900/1000
+sample: 1000/1000
+done
+           method     metric       min    median       max       std  primary_seed0
+0      expert_0.5         f1  0.446023  0.446821  0.455173  0.004272       0.446023
+1      expert_0.5  precision  0.568801  0.579143  0.596261  0.009018       0.579143
+2      expert_0.5     recall  0.362662  0.367580  0.371052  0.002921       0.362662
+3     onn4mst_0.5         f1  0.420844  0.422585  0.424118  0.000869       0.420844
+4     onn4mst_0.5  precision  0.599561  0.605926  0.615501  0.004490       0.605926
+5     onn4mst_0.5     recall  0.320914  0.323318  0.327375  0.001519       0.322374
+6   trapiche_full         f1  0.801476  0.812466  0.835996  0.012329       0.802531
+7   trapiche_full  precision  0.859692  0.865229  0.884822  0.010341       0.865229
+8   trapiche_full     recall  0.748307  0.769202  0.792874  0.014404       0.748307
+9   trapiche_taxo         f1  0.540099  0.547022  0.555795  0.004161       0.543469
+10  trapiche_taxo  precision  0.619977  0.633128  0.643542  0.006884       0.643542
+11  trapiche_taxo     recall  0.470331  0.481462  0.497985  0.009462       0.470331
+F1 ordering identical in every seed: {'full_gt_taxo': True, 'taxo_gt_onn4mst': True, 'full_gt_onn4mst': True}
+finished 2026-12-10T12:50:26+00:00
+Name                : trapiche_bootstrap
+Partition           : short
+Nodes               : compute-node
+Cores               : 1
+GPUs                : 0
+State               : RUNNING
+ExitCode            : --
+Submit              : 2026-12-10T12:48:22
+Start               : 2026-12-10T12:48:24
+End                 : --
+Waited              : 00:00:02
+Reserved walltime   : 02:00:00
+Used walltime       : 00:02:02
+Used CPU time       : 00:00:00
+% User (Computation): --
+% System (I/O)      : --
+Mem reserved        : 8G
+Max Mem used        : 390.42M (compute-node)
+Max Disk Write      : 1.98M (compute-node)
+Max Disk Read       : 4.46G (compute-node)
+GPU utilization     : --

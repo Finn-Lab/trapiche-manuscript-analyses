@@ -1,0 +1,65 @@
+id	parent	value	label	f1	f1_plot	value_fraction	precision	recall	f1_previous_trapiche	id_length
+root		21972	Root	1.0	1.0	1.0	1.0	1.0	1.0	1
+root:host_associated	root	16080	Host associated	0.7062937062937062	0.7062937062937062	0.7318405243036592	0.5872093023255814	0.8859649122807017	0.7292418772563177	2
+root:host_associated:annelida	root:host_associated	50	Annelida		-0.1	0.0022756235208447116				3
+root:host_associated:annelida:digestive_system	root:host_associated:annelida	50	Digestive system		-0.1	0.0022756235208447116				4
+root:host_associated:mollusca	root:host_associated	20	Mollusca	0.0	0.0	0.0009102494083378846	0.0	0.0	0.0	3
+root:host_associated:mollusca:digestive_system	root:host_associated:mollusca	20	Digestive system		-0.1	0.0009102494083378846				4
+root:environmental	root	5404	Environmental	0.7309644670050761	0.7309644670050761	0.2459493901328964	0.8571428571428571	0.6371681415929203	0.7884615384615384	2
+root:environmental:terrestrial	root:environmental	741	Terrestrial	0.6181818181818182	0.6181818181818182	0.033724740578918624	0.9444444444444444	0.4594594594594595	0.7741935483870968	3
+root:environmental:terrestrial:soil	root:environmental:terrestrial	702	Soil	0.6382978723404255	0.6382978723404255	0.03194975423265975	0.9375	0.4838709677419355	0.7924528301886793	4
+root:host_associated:plants	root:host_associated	1784	Plants	0.65	0.65	0.0811942472237393	0.5	0.9285714285714286	0.7878787878787878	3
+root:host_associated:plants:rhizosphere	root:host_associated:plants	709	Rhizosphere	0.3529411764705882	0.3529411764705882	0.03226834152557801	0.23076923076923078	0.75	0.5454545454545454	4
+root:host_associated:plants:root	root:host_associated:plants	884	Root	0.6153846153846153	0.6153846153846153	0.0402330238485345	0.4444444444444444	1.0	0.6153846153846153	4
+root:host_associated:plants:rhizoplane	root:host_associated:plants	52	Rhizoplane	0.6666666666666665	0.6666666666666665	0.0023666484616785	0.75	0.6	0.7499999999999999	4
+root:host_associated:mammals	root:host_associated	1537	Mammals	0.7200000000000001	0.7200000000000001	0.06995266703076643	0.6428571428571429	0.8181818181818182	0.7200000000000001	3
+root:host_associated:mammals:digestive_system	root:host_associated:mammals	1325	Digestive system	0.5882352941176471	0.5882352941176471	0.06030402330238485	0.45454545454545453	0.8333333333333334	0.5882352941176471	4
+root:host_associated:mammals:skin	root:host_associated:mammals	203	Skin	0.0	0.0	0.009239031494629528	0.0	0.0	0.0	4
+root:host_associated:human	root:host_associated	7655	Human	0.5925925925925926	0.5925925925925926	0.3483979610413253	0.6956521739130435	0.5161290322580645	0.5925925925925926	3
+root:host_associated:human:respiratory_system	root:host_associated:human	298	Respiratory system	0.0	0.0	0.01356271618423448	0.0	0.0	0.0	4
+root:host_associated:animal	root:host_associated	1589	Animal	0.11764705882352941	0.11764705882352941	0.07231931549244493	0.2	0.08333333333333333	0.6206896551724139	3
+root:host_associated:animal:digestive_system	root:host_associated:animal	1589	Digestive system	0.1818181818181818	0.1818181818181818	0.07231931549244493	0.2	0.16666666666666666	0.2608695652173913	4
+root:host_associated:human:digestive_system	root:host_associated:human	1362	Digestive system	0.4615384615384615	0.4615384615384615	0.06198798470780994	1.0	0.3	0.4615384615384615	4
+root:host_associated:human:skin	root:host_associated:human	5737	Skin	0.7272727272727273	0.7272727272727273	0.2611050427817222	0.631578947368421	0.8571428571428571	0.7272727272727273	4
+root:host_associated:human:reproductive_system	root:host_associated:human	256	Reproductive system	0.0	0.0	0.011651192426724922	0.0	0.0	0.0	4
+root:host_associated:mammals:respiratory_system	root:host_associated:mammals	9	Respiratory system	0.0	0.0	0.00040961223375204805	0.0	0.0	0.0	4
+root:host_associated:microbial	root:host_associated	1197	Microbial	0.0	0.0	0.05447842708902239	0.0	0.0	0.0	3
+root:host_associated:microbial:bacteria	root:host_associated:microbial	1197	Bacteria	0.0	0.0	0.05447842708902239	0.0	0.0	0.0	4
+root:host_associated:amphibia	root:host_associated	59	Amphibia	0.0	0.0	0.0026852357545967594	0.0	0.0	0.0	3
+root:host_associated:cnidaria	root:host_associated	311	Cnidaria	0.1875	0.1875	0.014154378299654106	0.10344827586206896	1.0	0.0	3
+root:host_associated:algae	root:host_associated	70	Algae	0.3333333333333333	0.3333333333333333	0.003185872929182596	0.25	0.5	0.28571428571428575	3
+root:host_associated:fungi	root:host_associated	10	Fungi	0.0	0.0	0.0004551247041689423	0.0	0.0	0.0	3
+root:environmental:aquatic	root:environmental	4630	Aquatic	0.7391304347826088	0.7391304347826088	0.2107227380302203	0.7846153846153846	0.6986301369863014	0.7659574468085105	3
+root:environmental:aquatic:lentic	root:environmental:aquatic	67	Lentic		-0.1	0.0030493355179319133				4
+root:environmental:aquatic:marine	root:environmental:aquatic	1513	Marine	0.6666666666666665	0.6666666666666665	0.06886036774076097	0.75	0.6	0.7307692307692308	4
+root:host_associated:porifera	root:host_associated	980	Porifera	0.4	0.4	0.04460222100855635	0.35714285714285715	0.45454545454545453	0.3846153846153846	3
+root:host_associated:human:circulatory_system	root:host_associated:human	2	Circulatory system		-0.1	9.102494083378845e-05				4
+root:host_associated:protists	root:host_associated	3	Protists	0.0	0.0	0.00013653741125068268	0.0	0.0	0.0	3
+root:engineered	root	488	Engineered	0.35294117647058826	0.35294117647058826	0.022210085563444382	0.8181818181818182	0.225	0.36734693877551017	2
+root:engineered:wastewater	root:engineered	14	Wastewater	0.75	0.75	0.0006371745858365192	0.75	0.75	1.0	3
+root:environmental:aquatic:sediment	root:environmental:aquatic	14	Sediment	0.0	0.0	0.0006371745858365192	0.0	0.0	0.0	4
+root:host_associated:reptile	root:host_associated	192	Reptile	0.5	0.5	0.008738394320043691	0.5	0.5	0.28571428571428575	3
+root:host_associated:reptile:oral_cavity	root:host_associated:reptile	192	Oral cavity	0.0	0.0	0.008738394320043691	0.0	0.0	0.0	4
+root:environmental:aquatic:thermal_springs	root:environmental:aquatic	10	Thermal springs	0.0	0.0	0.0004551247041689423	0.0	0.0		4
+root:host_associated:birds	root:host_associated	84	Birds	0.0	0.0	0.0038230475150191155	0.0	0.0	0.0	3
+root:host_associated:birds:digestive_system	root:host_associated:birds	84	Digestive system	0.0	0.0	0.0038230475150191155	0.0	0.0	0.0	4
+root:engineered:food_production	root:engineered	4	Food production	0.0	0.0	0.0001820498816675769	0.0	0.0	0.0	3
+root:environmental:aquatic:freshwater	root:environmental:aquatic	3012	Freshwater	0.5384615384615384	0.5384615384615384	0.1370835608956854	0.5	0.5833333333333334	0.5599999999999999	4
+root:environmental:terrestrial:agricultural_field	root:environmental:terrestrial	12	Agricultural field		-0.1	0.0005461496450027307				4
+root:engineered:modeled	root:engineered	1	Modeled	0.0	0.0	4.551247041689423e-05	0.0	0.0		3
+root:host_associated:plants:phylloplane	root:host_associated:plants	139	Phylloplane		-0.1	0.006326233387948298				4
+root:engineered:solid_waste	root:engineered	8	Solid waste	0.0	0.0	0.0003640997633351538	0.0	0.0	0.0	3
+root:environmental:air	root:environmental	33	Air	0.5	0.5	0.0015019115237575095	1.0	0.3333333333333333	0.8	3
+root:host_associated:insecta	root:host_associated	247	Insecta	0.3076923076923077	0.3076923076923077	0.011241580192972875	0.18181818181818182	1.0	0.4	3
+root:host_associated:insecta:digestive_system	root:host_associated:insecta	247	Digestive system	0.3076923076923077	0.3076923076923077	0.011241580192972875	0.18181818181818182	1.0	0.4	4
+root:host_associated:protozoa	root:host_associated	35	Protozoa	0.0	0.0	0.001592936464591298	0.0	0.0		3
+root:host_associated:fish	root:host_associated	257	Fish	1.0	1.0	0.011696704897141816	1.0	1.0	0.923076923076923	3
+root:host_associated:fish:digestive_system	root:host_associated:fish	227	Digestive system	0.9090909090909091	0.9090909090909091	0.01033133078463499	1.0	0.8333333333333334	0.9090909090909091	4
+root:host_associated:fish:skin	root:host_associated:fish	30	Skin	0.0	0.0	0.001365374112506827	0.0	0.0	0.0	4
+root:environmental:terrestrial:volcanic	root:environmental:terrestrial	21	Volcanic	0.6666666666666666	0.6666666666666666	0.0009557618787547789	1.0	0.5	0.8571428571428571	4
+root:environmental:aquatic:non_marine_saline_and_alkaline	root:environmental:aquatic	13	Non marine saline and alkaline	0.0	0.0	0.000591662115419625	0.0	0.0	0.0	4
+root:environmental:aquatic:aquaculture	root:environmental:aquatic	1	Aquaculture	0.5	0.5	4.551247041689423e-05	1.0	0.3333333333333333	0.0	4
+root:engineered:built_environment	root:engineered	461	Built environment	0.4444444444444444	0.4444444444444444	0.02098124886218824	0.6666666666666666	0.3333333333333333	0.5	3
+root:environmental:terrestrial:asphalt_lakes	root:environmental:terrestrial	3	Asphalt lakes		-0.1	0.00013653741125068268				4
+root:environmental:terrestrial:deep_subsurface	root:environmental:terrestrial	2	Deep subsurface	0.0	0.0	9.102494083378845e-05	0.0	0.0	0.0	4
+root:environmental:terrestrial:geologic	root:environmental:terrestrial	1	Geologic		-0.1	4.551247041689423e-05				4

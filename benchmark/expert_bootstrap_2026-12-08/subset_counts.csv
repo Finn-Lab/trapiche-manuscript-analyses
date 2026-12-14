@@ -1,0 +1,6 @@
+subset,n_samples,n_studies,definition
+independent_test_set,9382,94,all samples in 01.0_unseen_dataset_metadata_and_onn4mst_predictions.tsv
+with_taxonomy_run,6050,93,samples with an ONN4MST or Trapiche output (also the compute-benchmark set)
+cafa_eval_set,5268,91,non-null top prediction from every method incl. ONN4MST at -1/0.1/0.5 + ground truth; used for CAFA
+pair_eval_set,4468,87,cafa_eval_set minus samples whose ground truth collapses to 'Partial'; used for pair metric
+manuscript_pair_eval_set,4422,87,as reported; NOT reproducible from committed files (text-model prediction file missing)

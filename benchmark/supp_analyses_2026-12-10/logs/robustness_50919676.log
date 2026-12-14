@@ -1,0 +1,39 @@
+MGnify reference in taxonomy training set: 0.7142051130574464
+MGnify reference: 86112 samples, 970 studies
+         reference              split               group              configuration  n_samples  n_studies    f1  f1_lo  f1_hi  kept_at_0.01  f1_at_0.01  f1_at_0.01_lo  f1_at_0.01_hi
+         Benchmark                all                 all        Trapiche (taxonomy)       4459         87 0.712  0.602  0.787           NaN         NaN            NaN            NaN
+         Benchmark                all                 all Trapiche (taxonomy + text)       4459         87 0.848  0.786  0.904         0.935       0.851          0.787          0.908
+         Benchmark description_length          <=20 words        Trapiche (taxonomy)        550         23 0.533  0.336  0.660           NaN         NaN            NaN            NaN
+         Benchmark description_length          <=20 words Trapiche (taxonomy + text)        550         23 0.889  0.744  0.965         0.825       0.923          0.800          0.982
+         Benchmark description_length         21-50 words        Trapiche (taxonomy)       1898         40 0.658  0.456  0.800           NaN         NaN            NaN            NaN
+         Benchmark description_length         21-50 words Trapiche (taxonomy + text)       1898         40 0.809  0.659  0.905         0.935       0.805          0.643          0.905
+         Benchmark description_length        51-100 words        Trapiche (taxonomy)       1579         15 0.831  0.737  0.874           NaN         NaN            NaN            NaN
+         Benchmark description_length        51-100 words Trapiche (taxonomy + text)       1579         15 0.869  0.758  0.973         0.972       0.871          0.765          0.976
+         Benchmark description_length          >100 words        Trapiche (taxonomy)        432          9 0.747  0.643  0.877           NaN         NaN            NaN            NaN
+         Benchmark description_length          >100 words Trapiche (taxonomy + text)        432          9 0.884  0.805  0.967         0.944       0.891          0.801          0.973
+         Benchmark   biomes_per_study           one biome        Trapiche (taxonomy)       4428         86 0.711  0.596  0.789           NaN         NaN            NaN            NaN
+         Benchmark   biomes_per_study           one biome Trapiche (taxonomy + text)       4428         86 0.848  0.769  0.898         0.935       0.851          0.769          0.904
+MGnify annotations                all                 all        Trapiche (taxonomy)      86112        970 0.626  0.590  0.660           NaN         NaN            NaN            NaN
+MGnify annotations                all                 all Trapiche (taxonomy + text)      86112        970 0.613  0.561  0.659         0.809       0.730          0.686          0.767
+MGnify annotations description_length          <=20 words        Trapiche (taxonomy)      13434        165 0.677  0.556  0.763           NaN         NaN            NaN            NaN
+MGnify annotations description_length          <=20 words Trapiche (taxonomy + text)      13434        165 0.594  0.412  0.750         0.771       0.757          0.619          0.852
+MGnify annotations description_length         21-50 words        Trapiche (taxonomy)      26172        342 0.652  0.584  0.712           NaN         NaN            NaN            NaN
+MGnify annotations description_length         21-50 words Trapiche (taxonomy + text)      26172        342 0.649  0.561  0.732         0.811       0.751          0.677          0.819
+MGnify annotations description_length        51-100 words        Trapiche (taxonomy)      23131        280 0.567  0.492  0.639           NaN         NaN            NaN            NaN
+MGnify annotations description_length        51-100 words Trapiche (taxonomy + text)      23131        280 0.640  0.573  0.708         0.854       0.724          0.659          0.790
+MGnify annotations description_length          >100 words        Trapiche (taxonomy)      23375        183 0.627  0.569  0.679           NaN         NaN            NaN            NaN
+MGnify annotations description_length          >100 words Trapiche (taxonomy + text)      23375        183 0.556  0.463  0.645         0.784       0.697          0.622          0.770
+MGnify annotations   biomes_per_study           one biome        Trapiche (taxonomy)      86106        969 0.626  0.591  0.663           NaN         NaN            NaN            NaN
+MGnify annotations   biomes_per_study           one biome Trapiche (taxonomy + text)      86106        969 0.613  0.562  0.660         0.809       0.730          0.685          0.769
+MGnify annotations    experiment_type            amplicon        Trapiche (taxonomy)      69376        612 0.636  0.594  0.675           NaN         NaN            NaN            NaN
+MGnify annotations    experiment_type            amplicon Trapiche (taxonomy + text)      69376        612 0.581  0.525  0.635         0.797       0.698          0.655          0.742
+MGnify annotations    experiment_type            assembly        Trapiche (taxonomy)      14614        309 0.578  0.474  0.670           NaN         NaN            NaN            NaN
+MGnify annotations    experiment_type            assembly Trapiche (taxonomy + text)      14614        309 0.734  0.624  0.826         0.850       0.852          0.769          0.914
+MGnify annotations    experiment_type  metatranscriptomic        Trapiche (taxonomy)        266          6 0.759  0.408  0.836           NaN         NaN            NaN            NaN
+MGnify annotations    experiment_type  metatranscriptomic Trapiche (taxonomy + text)        266          6 0.485  0.283  0.728         0.898       0.536          0.462          0.894
+MGnify annotations    experiment_type               mixed        Trapiche (taxonomy)        299          8 0.821  0.601  0.886           NaN         NaN            NaN            NaN
+MGnify annotations    experiment_type               mixed Trapiche (taxonomy + text)        299          8 0.972  0.674  0.999         0.990       0.981          0.780          0.999
+MGnify annotations    experiment_type shotgun metagenomic        Trapiche (taxonomy)       1332         47 0.586  0.476  0.806           NaN         NaN            NaN            NaN
+MGnify annotations    experiment_type shotgun metagenomic Trapiche (taxonomy + text)       1332         47 0.866  0.650  0.944         0.899       0.932          0.784          0.979
+MGnify annotations    experiment_type             unknown        Trapiche (taxonomy)        225          7 0.529  0.343  0.728           NaN         NaN            NaN            NaN
+MGnify annotations    experiment_type             unknown Trapiche (taxonomy + text)        225          7 0.720  0.494  0.969         0.956       0.714          0.495          0.975

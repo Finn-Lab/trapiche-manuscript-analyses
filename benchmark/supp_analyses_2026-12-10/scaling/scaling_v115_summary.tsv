@@ -1,0 +1,10 @@
+n_samples	wall_s	peak_rss_gib	node
+1	29	33.46	compute-node
+500	74	33.57	compute-node
+1000	102	33.23	compute-node
+2000	162	33.28	compute-node
+3000	230	33.33	compute-node
+4000	297	33.70	compute-node
+5000	350	33.86	compute-node
+6050	418	33.35	compute-node
+# linear fit: wall_s = 37.0 + 0.0634 * n_samples, R^2 = 0.9987

@@ -1,0 +1,22 @@
+project	term	n	confident	of_which_bacterial
+PRJNA355323	root:engineered:built_environment	329	True	
+PRJNA355323	root:host_associated:human:skin	114	True	
+PRJNA355323	root:host_associated:human:digestive_system	26	True	
+PRJNA355323	root:environmental:terrestrial:asphalt_lakes	11	True	
+PRJNA355323	root:host_associated:mammals:skin	6	True	
+PRJNA355323	root:host_associated:birds:digestive_system	2	True	
+PRJNA355323	root:host_associated:human:reproductive_system	2	True	
+PRJNA355323	root:host_associated:plants:phylloplane	1	True	
+PRJNA355323	root:no_confident_call	305	False	58.0
+PRJEB6345	root:host_associated:human:digestive_system	267	True	
+PRJEB6345	root:host_associated:human:skin	24	True	
+PRJEB6345	root:host_associated:human:respiratory_system	7	True	
+PRJEB6345	root:host_associated:animal:digestive_system	3	True	
+PRJEB6345	root:host_associated:mammals:digestive_system	2	True	
+PRJEB6345	root:host_associated:human:reproductive_system	1	True	
+PRJEB6345	root:no_confident_call	745	False	742.0
+PRJEB15194	root:environmental:terrestrial:soil	153	True	
+PRJEB15194	root:host_associated:plants:root	135	True	
+PRJEB15194	root:host_associated:plants:rhizosphere	40	True	
+PRJEB15194	root:host_associated:plants:rhizoplane	2	True	
+PRJEB15194	root:no_confident_call	313	False	0.0

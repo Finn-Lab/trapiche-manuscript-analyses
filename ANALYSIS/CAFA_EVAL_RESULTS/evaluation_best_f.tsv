@@ -1,0 +1,6 @@
+filename	ns	tau	n	tp	fp	fn	pr	rc	cov	mi	ru	f	s	pr_micro	rc_micro	f_micro	cov_max
+onn4mst_-1_predictions_amnd_obo.txt	default	0.010	3846.000	3.575	1.809	2.641	0.638	0.554	0.730	1.809	2.641	0.593	3.201	0.664	0.575	0.616	0.730
+onn4mst_0.1_predictions_amnd_obo.txt	default	0.010	5268.000	5.128	1.717	1.087	0.724	0.787	1.000	1.717	1.087	0.754	2.032	0.749	0.825	0.785	1.000
+onn4mst_0.5_predictions_amnd_obo.txt	default	0.010	5268.000	4.931	1.218	1.285	0.780	0.757	1.000	1.218	1.285	0.769	1.771	0.802	0.793	0.798	1.000
+trapiche_full_predictions_amnd_obo.txt	default	0.010	4795.000	5.320	0.561	0.896	0.885	0.818	0.910	0.561	0.896	0.850	1.057	0.905	0.856	0.880	0.910
+trapiche_taxo_predictions_amnd_obo.txt	default	0.010	5268.000	5.129	1.122	1.087	0.788	0.800	1.000	1.122	1.087	0.794	1.562	0.821	0.825	0.823	1.000

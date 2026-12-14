@@ -1,0 +1,46 @@
+[2026-12-10T12:55:31+00:00] chunk_180 job=50906166 host=compute-node n=2000 trapiche=1.1.5
+	Command being timed: "trapiche ANALYSIS/MGNIFY_ALL_SAMPLES/V1.1.3/chunks/chunk_180.ndjson -o mgnify_v115_outputs/chunk_180.trapiche_results_v1.1.5.ndjson --log-file mgnify_v115_outputs/chunk_180.trapiche_results_v1.1.5.trapiche.log --disable-minimal-result --sample-study-text-heuristic"
+	User time (seconds): 205.21
+	System time (seconds): 5.43
+	Percent of CPU this job got: 295%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:11.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 34974552
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 936187
+	Voluntary context switches: 37281
+	Involuntary context switches: 547
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+[2026-12-10T12:56:42+00:00] exit=0 output_lines=2000
+Name                : trapiche_v115_mgnify
+Partition           : short
+Nodes               : compute-node
+Cores               : 4
+GPUs                : 0
+State               : RUNNING
+ExitCode            : --
+Submit              : 2026-12-10T12:55:29
+Start               : 2026-12-10T12:55:31
+End                 : --
+Waited              : 00:00:00
+Reserved walltime   : 02:00:00
+Used walltime       : 00:01:11
+Used CPU time       : 00:03:28
+% User (Computation): 97.52%
+% System (I/O)      :  2.78%
+Mem reserved        : 45G
+Max Mem used        : 33.97G (compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node)
+Max Disk Write      : 15.20M (compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node)
+Max Disk Read       : 9.70G (compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node,compute-node)
+GPU utilization     : --

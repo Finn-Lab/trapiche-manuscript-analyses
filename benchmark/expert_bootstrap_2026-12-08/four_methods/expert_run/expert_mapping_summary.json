@@ -1,0 +1,11 @@
+{
+  "n_samples": 6050,
+  "samples_with_zero_features": 0,
+  "fraction_on_model_features_median": 0.9997451305389404,
+  "fraction_on_model_features_p05": 0.9714363783597946,
+  "fraction_on_model_features_min": 0.3441697061061859,
+  "samples_below_50pct": 1,
+  "n_taxonomy_strings": 11947,
+  "taxonomy_strings_not_reaching_features": 2642,
+  "reads_not_reaching_features_fraction": 0.003943842835724354
+}

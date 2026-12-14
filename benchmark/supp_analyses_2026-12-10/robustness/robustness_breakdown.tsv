@@ -1,0 +1,37 @@
+reference	split	group	configuration	n_samples	n_studies	f1	f1_lo	f1_hi	kept_at_0.01	f1_at_0.01	f1_at_0.01_lo	f1_at_0.01_hi
+Benchmark	all	all	Trapiche (taxonomy)	4459	87	0.7123	0.6019	0.7865				
+Benchmark	all	all	Trapiche (taxonomy + text)	4459	87	0.8476	0.7858	0.9044	0.9354	0.8506	0.7865	0.9081
+Benchmark	description_length	<=20 words	Trapiche (taxonomy)	550	23	0.5327	0.3355	0.6598				
+Benchmark	description_length	<=20 words	Trapiche (taxonomy + text)	550	23	0.8891	0.7440	0.9654	0.8255	0.9229	0.7996	0.9819
+Benchmark	description_length	21-50 words	Trapiche (taxonomy)	1898	40	0.6581	0.4560	0.7998				
+Benchmark	description_length	21-50 words	Trapiche (taxonomy + text)	1898	40	0.8093	0.6588	0.9053	0.9347	0.8052	0.6433	0.9053
+Benchmark	description_length	51-100 words	Trapiche (taxonomy)	1579	15	0.8306	0.7369	0.8740				
+Benchmark	description_length	51-100 words	Trapiche (taxonomy + text)	1579	15	0.8692	0.7581	0.9730	0.9721	0.8710	0.7654	0.9756
+Benchmark	description_length	>100 words	Trapiche (taxonomy)	432	9	0.7465	0.6428	0.8771				
+Benchmark	description_length	>100 words	Trapiche (taxonomy + text)	432	9	0.8843	0.8051	0.9671	0.9444	0.8909	0.8011	0.9727
+Benchmark	biomes_per_study	one biome	Trapiche (taxonomy)	4428	86	0.7113	0.5956	0.7890				
+Benchmark	biomes_per_study	one biome	Trapiche (taxonomy + text)	4428	86	0.8476	0.7688	0.8985	0.9350	0.8506	0.7686	0.9038
+MGnify annotations	all	all	Trapiche (taxonomy)	86112	970	0.6259	0.5902	0.6602				
+MGnify annotations	all	all	Trapiche (taxonomy + text)	86112	970	0.6128	0.5609	0.6594	0.8092	0.7299	0.6860	0.7670
+MGnify annotations	description_length	<=20 words	Trapiche (taxonomy)	13434	165	0.6768	0.5562	0.7629				
+MGnify annotations	description_length	<=20 words	Trapiche (taxonomy + text)	13434	165	0.5943	0.4118	0.7502	0.7712	0.7569	0.6194	0.8517
+MGnify annotations	description_length	21-50 words	Trapiche (taxonomy)	26172	342	0.6517	0.5838	0.7118				
+MGnify annotations	description_length	21-50 words	Trapiche (taxonomy + text)	26172	342	0.6494	0.5607	0.7321	0.8111	0.7506	0.6770	0.8194
+MGnify annotations	description_length	51-100 words	Trapiche (taxonomy)	23131	280	0.5665	0.4920	0.6385				
+MGnify annotations	description_length	51-100 words	Trapiche (taxonomy + text)	23131	280	0.6398	0.5734	0.7081	0.8542	0.7243	0.6587	0.7904
+MGnify annotations	description_length	>100 words	Trapiche (taxonomy)	23375	183	0.6265	0.5690	0.6793				
+MGnify annotations	description_length	>100 words	Trapiche (taxonomy + text)	23375	183	0.5555	0.4628	0.6446	0.7843	0.6968	0.6220	0.7696
+MGnify annotations	biomes_per_study	one biome	Trapiche (taxonomy)	86106	969	0.6259	0.5909	0.6629				
+MGnify annotations	biomes_per_study	one biome	Trapiche (taxonomy + text)	86106	969	0.6128	0.5624	0.6600	0.8092	0.7299	0.6845	0.7692
+MGnify annotations	experiment_type	amplicon	Trapiche (taxonomy)	69376	612	0.6357	0.5944	0.6748				
+MGnify annotations	experiment_type	amplicon	Trapiche (taxonomy + text)	69376	612	0.5809	0.5253	0.6346	0.7973	0.6976	0.6551	0.7418
+MGnify annotations	experiment_type	assembly	Trapiche (taxonomy)	14614	309	0.5781	0.4744	0.6702				
+MGnify annotations	experiment_type	assembly	Trapiche (taxonomy + text)	14614	309	0.7343	0.6243	0.8259	0.8498	0.8523	0.7686	0.9135
+MGnify annotations	experiment_type	metatranscriptomic	Trapiche (taxonomy)	266	6	0.7594	0.4078	0.8355				
+MGnify annotations	experiment_type	metatranscriptomic	Trapiche (taxonomy + text)	266	6	0.4850	0.2831	0.7279	0.8985	0.5356	0.4621	0.8942
+MGnify annotations	experiment_type	mixed	Trapiche (taxonomy)	299	8	0.8211	0.6013	0.8858				
+MGnify annotations	experiment_type	mixed	Trapiche (taxonomy + text)	299	8	0.9716	0.6743	0.9990	0.9900	0.9814	0.7797	0.9990
+MGnify annotations	experiment_type	shotgun metagenomic	Trapiche (taxonomy)	1332	47	0.5860	0.4760	0.8058				
+MGnify annotations	experiment_type	shotgun metagenomic	Trapiche (taxonomy + text)	1332	47	0.8664	0.6502	0.9440	0.8994	0.9320	0.7844	0.9793
+MGnify annotations	experiment_type	unknown	Trapiche (taxonomy)	225	7	0.5289	0.3430	0.7281				
+MGnify annotations	experiment_type	unknown	Trapiche (taxonomy + text)	225	7	0.7200	0.4936	0.9695	0.9556	0.7140	0.4954	0.9745

@@ -1,0 +1,7 @@
+filename,tau,pr,rc,f,cov
+expert_-1_predictions_amnd_obo.txt,0.0100,0.6472,0.3761,0.4757,0.4912
+expert_0.1_predictions_amnd_obo.txt,0.0100,0.7406,0.7886,0.7639,1.0000
+expert_0.5_predictions_amnd_obo.txt,0.0100,0.7747,0.7769,0.7758,1.0000
+onn4mst_-1_predictions_amnd_obo.txt,0.0100,0.6392,0.5542,0.5936,0.7298
+onn4mst_0.1_predictions_amnd_obo.txt,0.0100,0.7258,0.7882,0.7557,1.0000
+onn4mst_0.5_predictions_amnd_obo.txt,0.0100,0.7816,0.7587,0.7700,1.0000

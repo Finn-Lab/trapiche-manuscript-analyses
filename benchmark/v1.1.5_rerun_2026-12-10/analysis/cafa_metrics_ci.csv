@@ -1,0 +1,17 @@
+method,method_label,metric,point,ci_low,ci_high,boot_se,boot_mean,n_reps,bootstrap,n_eval_samples,n_eval_studies
+onn4mst_0.5,ONN4MST,precision,0.7816,0.6959,0.8585,0.0421,0.7797,1000,study-level,5244,91
+onn4mst_0.5,ONN4MST,recall,0.7587,0.6756,0.8301,0.0404,0.7567,1000,study-level,5244,91
+onn4mst_0.5,ONN4MST,fmax,0.7700,0.6880,0.8436,0.0405,0.7679,1000,study-level,5244,91
+onn4mst_0.5,ONN4MST,tau_at_fmax,0.0100,0.0100,0.0100,0.0000,0.0100,1000,study-level,5244,91
+expert_0.5,EXPERT,precision,0.7747,0.6819,0.8511,0.0428,0.7727,1000,study-level,5244,91
+expert_0.5,EXPERT,recall,0.7769,0.6908,0.8460,0.0408,0.7751,1000,study-level,5244,91
+expert_0.5,EXPERT,fmax,0.7758,0.6875,0.8482,0.0414,0.7739,1000,study-level,5244,91
+expert_0.5,EXPERT,tau_at_fmax,0.0100,0.0100,0.0100,0.0000,0.0100,1000,study-level,5244,91
+trapiche_taxo,Trapiche (taxonomy only),precision,0.7889,0.7022,0.8632,0.0410,0.7879,1000,study-level,5244,91
+trapiche_taxo,Trapiche (taxonomy only),recall,0.8011,0.7294,0.8555,0.0327,0.7986,1000,study-level,5244,91
+trapiche_taxo,Trapiche (taxonomy only),fmax,0.7949,0.7171,0.8578,0.0362,0.7931,1000,study-level,5244,91
+trapiche_taxo,Trapiche (taxonomy only),tau_at_fmax,0.0100,0.0100,0.1600,0.0562,0.0465,1000,study-level,5244,91
+trapiche_full,Trapiche (taxonomy + text),precision,0.8855,0.8139,0.9431,0.0336,0.8860,1000,study-level,5244,91
+trapiche_full,Trapiche (taxonomy + text),recall,0.8180,0.7344,0.8816,0.0368,0.8172,1000,study-level,5244,91
+trapiche_full,Trapiche (taxonomy + text),fmax,0.8504,0.7745,0.9096,0.0342,0.8501,1000,study-level,5244,91
+trapiche_full,Trapiche (taxonomy + text),tau_at_fmax,0.0100,0.0100,0.0100,0.0000,0.0100,1000,study-level,5244,91

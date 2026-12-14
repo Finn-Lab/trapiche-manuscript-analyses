@@ -1,0 +1,14 @@
+slurm-*
+SCRATCH/
+*_tmp*
+*.log
+DATA/BENCHMARK/TAXONOMY_FILES/*
+
+# Large result sets kept outside git
+ANALYSIS/MGNIFY_ALL_SAMPLES/
+DATA/MGNIFY_ALL_SAMPLES/
+ANALYSIS/FIG3C_VERSION_COMPARISON/**/*.ndjson
+ANALYSIS/FIG3C_VERSION_COMPARISON/*.ndjson
+*.slurm.out
+*.pyc
+__pycache__/

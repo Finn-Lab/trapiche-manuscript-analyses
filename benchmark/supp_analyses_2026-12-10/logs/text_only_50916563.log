@@ -1,0 +1,66 @@
+stored replicates reproduced for ['onn4mst_0.5', 'expert_0.5', 'trapiche_taxo', 'trapiche_full']
+evaluation        method               method_label    metric    point   ci_low  ci_high  n_reps
+      pair   onn4mst_0.5                    ONN4MST precision 0.605926 0.459755 0.699363    1000
+      pair   onn4mst_0.5                    ONN4MST    recall 0.322374 0.233050 0.373263    1000
+      pair   onn4mst_0.5                    ONN4MST        f1 0.420844 0.315545 0.473129    1000
+      pair    expert_0.5                     EXPERT precision 0.579143 0.426578 0.670894    1000
+      pair    expert_0.5                     EXPERT    recall 0.362662 0.264238 0.403803    1000
+      pair    expert_0.5                     EXPERT        f1 0.446023 0.337629 0.492550    1000
+      pair trapiche_taxo   Trapiche (taxonomy only) precision 0.643542 0.517873 0.711652    1000
+      pair trapiche_taxo   Trapiche (taxonomy only)    recall 0.470331 0.381402 0.530357    1000
+      pair trapiche_taxo   Trapiche (taxonomy only)        f1 0.543469 0.446782 0.594559    1000
+      pair trapiche_full Trapiche (taxonomy + text) precision 0.865229 0.786265 0.903341    1000
+      pair trapiche_full Trapiche (taxonomy + text)    recall 0.748307 0.673232 0.847344    1000
+      pair trapiche_full Trapiche (taxonomy + text)        f1 0.802531 0.733306 0.866739    1000
+      pair trapiche_text       Trapiche (text only) precision 0.894266 0.770411 0.982772    1000
+      pair trapiche_text       Trapiche (text only)    recall 0.454316 0.368135 0.532861    1000
+      pair trapiche_text       Trapiche (text only)        f1 0.602528 0.508016 0.681358    1000
+      cafa   onn4mst_0.5                    ONN4MST precision 0.781612 0.695892 0.858536    1000
+      cafa   onn4mst_0.5                    ONN4MST    recall 0.758673 0.675618 0.830148    1000
+      cafa   onn4mst_0.5                    ONN4MST      fmax 0.769972 0.687972 0.843576    1000
+      cafa    expert_0.5                     EXPERT precision 0.774701 0.681854 0.851085    1000
+      cafa    expert_0.5                     EXPERT    recall 0.776866 0.690824 0.846017    1000
+      cafa    expert_0.5                     EXPERT      fmax 0.775782 0.687542 0.848231    1000
+      cafa trapiche_taxo   Trapiche (taxonomy only) precision 0.788908 0.702207 0.863200    1000
+      cafa trapiche_taxo   Trapiche (taxonomy only)    recall 0.801054 0.729446 0.855550    1000
+      cafa trapiche_taxo   Trapiche (taxonomy only)      fmax 0.794934 0.717146 0.857787    1000
+      cafa trapiche_full Trapiche (taxonomy + text) precision 0.885460 0.813858 0.943052    1000
+      cafa trapiche_full Trapiche (taxonomy + text)    recall 0.818014 0.734426 0.881612    1000
+      cafa trapiche_full Trapiche (taxonomy + text)      fmax 0.850402 0.774541 0.909574    1000
+      cafa trapiche_text       Trapiche (text only) precision 0.923733 0.845977 0.976097    1000
+      cafa trapiche_text       Trapiche (text only)    recall 0.791668 0.727259 0.851787    1000
+      cafa trapiche_text       Trapiche (text only)      fmax 0.852617 0.788288 0.902671    1000
+evaluation    metric                                            comparison  point_diff    ci_low   ci_high  p_boot_two_sided
+      pair precision                    Trapiche (text only) minus ONN4MST    0.288340  0.132902  0.486115             0.000
+      pair    recall                    Trapiche (text only) minus ONN4MST    0.131942  0.031860  0.261297             0.008
+      pair        f1                    Trapiche (text only) minus ONN4MST    0.181684  0.069558  0.326524             0.000
+      pair precision                     Trapiche (text only) minus EXPERT    0.315123  0.159224  0.519799             0.000
+      pair    recall                     Trapiche (text only) minus EXPERT    0.091654  0.003276  0.229732             0.042
+      pair        f1                     Trapiche (text only) minus EXPERT    0.156506  0.058995  0.310058             0.002
+      pair precision   Trapiche (text only) minus Trapiche (taxonomy only)    0.250723  0.134487  0.420807             0.000
+      pair    recall   Trapiche (text only) minus Trapiche (taxonomy only)   -0.016015 -0.114131  0.096482             0.948
+      pair        f1   Trapiche (text only) minus Trapiche (taxonomy only)    0.059059 -0.039060  0.175205             0.178
+      pair precision Trapiche (text only) minus Trapiche (taxonomy + text)    0.029037 -0.060007  0.133092             0.410
+      pair    recall Trapiche (text only) minus Trapiche (taxonomy + text)   -0.293991 -0.392563 -0.219559             0.000
+      pair        f1 Trapiche (text only) minus Trapiche (taxonomy + text)   -0.200003 -0.283062 -0.127849             0.000
+      cafa precision                    Trapiche (text only) minus ONN4MST    0.142121  0.063210  0.228665             0.000
+      cafa    recall                    Trapiche (text only) minus ONN4MST    0.032995 -0.069872  0.158123             0.552
+      cafa      fmax                    Trapiche (text only) minus ONN4MST    0.082645 -0.004591  0.190748             0.068
+      cafa precision                     Trapiche (text only) minus EXPERT    0.149032  0.070843  0.239954             0.000
+      cafa    recall                     Trapiche (text only) minus EXPERT    0.014801 -0.085797  0.143032             0.820
+      cafa      fmax                     Trapiche (text only) minus EXPERT    0.076834 -0.013268  0.189645             0.102
+      cafa precision   Trapiche (text only) minus Trapiche (taxonomy only)    0.134826  0.051046  0.227360             0.000
+      cafa    recall   Trapiche (text only) minus Trapiche (taxonomy only)   -0.009386 -0.107629  0.107852             0.866
+      cafa      fmax   Trapiche (text only) minus Trapiche (taxonomy only)    0.057683 -0.035117  0.163651             0.226
+      cafa precision Trapiche (text only) minus Trapiche (taxonomy + text)    0.038273  0.001284  0.077030             0.046
+      cafa    recall Trapiche (text only) minus Trapiche (taxonomy + text)   -0.026346 -0.098348  0.064515             0.534
+      cafa      fmax Trapiche (text only) minus Trapiche (taxonomy + text)    0.002215 -0.050398  0.065140             0.986
+trapiche_text
+Partial                       2987
+Aquatic:marine                 525
+Plants:root                    210
+Invertebrates:tunicates        170
+Engineered:food_production     166
+Engineered:solid_waste          70
+Aquatic:thermal_springs         57
+Invertebrates:arthropoda        48

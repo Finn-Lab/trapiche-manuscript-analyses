@@ -1,0 +1,26 @@
+job 50925984 on compute-node 2026-12-10T13:55:13+00:00; input benchmark/supp_analyses_2026-12-10/scaling/inputs/scaling_n05000.ndjson n=5000
+Model name:                              AMD EPYC 9555 64-Core Processor
+	Command being timed: "trapiche benchmark/supp_analyses_2026-12-10/scaling/inputs/scaling_n05000.ndjson -o benchmark/supp_analyses_2026-12-10/scaling/outputs/scaling_n05000_v1.1.5.ndjson --log-file benchmark/supp_analyses_2026-12-10/logs/scaling_n05000.trapiche.log --disable-minimal-result --sample-study-text-heuristic"
+	User time (seconds): 335.09
+	System time (seconds): 4.41
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:49.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 35278424
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 863088
+	Voluntary context switches: 109766
+	Involuntary context switches: 1234
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+trapiche exit=0 output_lines=5000 2026-12-10T14:01:03+00:00

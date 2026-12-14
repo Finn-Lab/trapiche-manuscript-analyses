@@ -1,0 +1,120 @@
+comparison	run_a	run_b	project	n	n_term_changed	n_sample_text_labels_changed	n_raw_taxo_changed
+total difference (what the two notebooks show)	ORIGINAL_old	ORIGINAL_v1.1.2	ALL	2963	600	1296	444
+total difference (what the two notebooks show)	ORIGINAL_old	ORIGINAL_v1.1.2	PRJEB14822	269	5	68	45
+total difference (what the two notebooks show)	ORIGINAL_old	ORIGINAL_v1.1.2	PRJEB15194	645	158	202	281
+total difference (what the two notebooks show)	ORIGINAL_old	ORIGINAL_v1.1.2	PRJEB18644	5	1	1	0
+total difference (what the two notebooks show)	ORIGINAL_old	ORIGINAL_v1.1.2	PRJEB5714	193	46	127	36
+total difference (what the two notebooks show)	ORIGINAL_old	ORIGINAL_v1.1.2	PRJEB6345	1055	108	406	1
+total difference (what the two notebooks show)	ORIGINAL_old	ORIGINAL_v1.1.2	PRJNA355323	796	282	492	81
+reproduces original with v1.0.3?	ORIGINAL_old	v1.0.3__A_old_text_old_files	ALL	2963	109	0	0
+reproduces original with v1.0.3?	ORIGINAL_old	v1.0.3__A_old_text_old_files	PRJEB14822	269	0	0	0
+reproduces original with v1.0.3?	ORIGINAL_old	v1.0.3__A_old_text_old_files	PRJEB15194	645	0	0	0
+reproduces original with v1.0.3?	ORIGINAL_old	v1.0.3__A_old_text_old_files	PRJEB18644	5	0	0	0
+reproduces original with v1.0.3?	ORIGINAL_old	v1.0.3__A_old_text_old_files	PRJEB5714	193	0	0	0
+reproduces original with v1.0.3?	ORIGINAL_old	v1.0.3__A_old_text_old_files	PRJEB6345	1055	7	0	0
+reproduces original with v1.0.3?	ORIGINAL_old	v1.0.3__A_old_text_old_files	PRJNA355323	796	102	0	0
+reproduces original with v1.0.4?	ORIGINAL_old	v1.0.4__A_old_text_old_files	ALL	2963	0	0	0
+reproduces original with v1.0.4?	ORIGINAL_old	v1.0.4__A_old_text_old_files	PRJEB14822	269	0	0	0
+reproduces original with v1.0.4?	ORIGINAL_old	v1.0.4__A_old_text_old_files	PRJEB15194	645	0	0	0
+reproduces original with v1.0.4?	ORIGINAL_old	v1.0.4__A_old_text_old_files	PRJEB18644	5	0	0	0
+reproduces original with v1.0.4?	ORIGINAL_old	v1.0.4__A_old_text_old_files	PRJEB5714	193	0	0	0
+reproduces original with v1.0.4?	ORIGINAL_old	v1.0.4__A_old_text_old_files	PRJEB6345	1055	0	0	0
+reproduces original with v1.0.4?	ORIGINAL_old	v1.0.4__A_old_text_old_files	PRJNA355323	796	0	0	0
+reproduces new run?	ORIGINAL_v1.1.2	v1.1.2__B_new_text_new_files	ALL	2963	0	0	0
+reproduces new run?	ORIGINAL_v1.1.2	v1.1.2__B_new_text_new_files	PRJEB14822	269	0	0	0
+reproduces new run?	ORIGINAL_v1.1.2	v1.1.2__B_new_text_new_files	PRJEB15194	645	0	0	0
+reproduces new run?	ORIGINAL_v1.1.2	v1.1.2__B_new_text_new_files	PRJEB18644	5	0	0	0
+reproduces new run?	ORIGINAL_v1.1.2	v1.1.2__B_new_text_new_files	PRJEB5714	193	0	0	0
+reproduces new run?	ORIGINAL_v1.1.2	v1.1.2__B_new_text_new_files	PRJEB6345	1055	0	0	0
+reproduces new run?	ORIGINAL_v1.1.2	v1.1.2__B_new_text_new_files	PRJNA355323	796	0	0	0
+code v1.0.3->v1.0.4, same input	v1.0.3__A_old_text_old_files	v1.0.4__A_old_text_old_files	ALL	2963	109	0	0
+code v1.0.3->v1.0.4, same input	v1.0.3__A_old_text_old_files	v1.0.4__A_old_text_old_files	PRJEB14822	269	0	0	0
+code v1.0.3->v1.0.4, same input	v1.0.3__A_old_text_old_files	v1.0.4__A_old_text_old_files	PRJEB15194	645	0	0	0
+code v1.0.3->v1.0.4, same input	v1.0.3__A_old_text_old_files	v1.0.4__A_old_text_old_files	PRJEB18644	5	0	0	0
+code v1.0.3->v1.0.4, same input	v1.0.3__A_old_text_old_files	v1.0.4__A_old_text_old_files	PRJEB5714	193	0	0	0
+code v1.0.3->v1.0.4, same input	v1.0.3__A_old_text_old_files	v1.0.4__A_old_text_old_files	PRJEB6345	1055	7	0	0
+code v1.0.3->v1.0.4, same input	v1.0.3__A_old_text_old_files	v1.0.4__A_old_text_old_files	PRJNA355323	796	102	0	0
+code v1.0.4->v1.1.2, old input	v1.0.4__A_old_text_old_files	v1.1.2__A_old_text_old_files	ALL	2963	51	0	430
+code v1.0.4->v1.1.2, old input	v1.0.4__A_old_text_old_files	v1.1.2__A_old_text_old_files	PRJEB14822	269	4	0	45
+code v1.0.4->v1.1.2, old input	v1.0.4__A_old_text_old_files	v1.1.2__A_old_text_old_files	PRJEB15194	645	37	0	281
+code v1.0.4->v1.1.2, old input	v1.0.4__A_old_text_old_files	v1.1.2__A_old_text_old_files	PRJEB18644	5	0	0	0
+code v1.0.4->v1.1.2, old input	v1.0.4__A_old_text_old_files	v1.1.2__A_old_text_old_files	PRJEB5714	193	0	0	22
+code v1.0.4->v1.1.2, old input	v1.0.4__A_old_text_old_files	v1.1.2__A_old_text_old_files	PRJEB6345	1055	1	0	1
+code v1.0.4->v1.1.2, old input	v1.0.4__A_old_text_old_files	v1.1.2__A_old_text_old_files	PRJNA355323	796	9	0	81
+code v1.0.4->v1.1.2, new input	v1.0.4__B_new_text_new_files	v1.1.2__B_new_text_new_files	ALL	2963	58	0	431
+code v1.0.4->v1.1.2, new input	v1.0.4__B_new_text_new_files	v1.1.2__B_new_text_new_files	PRJEB14822	269	5	0	45
+code v1.0.4->v1.1.2, new input	v1.0.4__B_new_text_new_files	v1.1.2__B_new_text_new_files	PRJEB15194	645	44	0	281
+code v1.0.4->v1.1.2, new input	v1.0.4__B_new_text_new_files	v1.1.2__B_new_text_new_files	PRJEB18644	5	0	0	0
+code v1.0.4->v1.1.2, new input	v1.0.4__B_new_text_new_files	v1.1.2__B_new_text_new_files	PRJEB5714	193	0	0	23
+code v1.0.4->v1.1.2, new input	v1.0.4__B_new_text_new_files	v1.1.2__B_new_text_new_files	PRJEB6345	1055	1	0	1
+code v1.0.4->v1.1.2, new input	v1.0.4__B_new_text_new_files	v1.1.2__B_new_text_new_files	PRJNA355323	796	8	0	81
+taxonomy files only (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__C_old_text_new_files	ALL	2963	0	0	32
+taxonomy files only (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__C_old_text_new_files	PRJEB14822	269	0	0	0
+taxonomy files only (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__C_old_text_new_files	PRJEB15194	645	0	0	0
+taxonomy files only (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__C_old_text_new_files	PRJEB18644	5	0	0	0
+taxonomy files only (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__C_old_text_new_files	PRJEB5714	193	0	0	32
+taxonomy files only (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__C_old_text_new_files	PRJEB6345	1055	0	0	0
+taxonomy files only (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__C_old_text_new_files	PRJNA355323	796	0	0	0
+text formatting only (v1.1.2)	v1.1.2__C_old_text_new_files	v1.1.2__B_new_text_new_files	ALL	2963	552	1296	0
+text formatting only (v1.1.2)	v1.1.2__C_old_text_new_files	v1.1.2__B_new_text_new_files	PRJEB14822	269	1	68	0
+text formatting only (v1.1.2)	v1.1.2__C_old_text_new_files	v1.1.2__B_new_text_new_files	PRJEB15194	645	121	202	0
+text formatting only (v1.1.2)	v1.1.2__C_old_text_new_files	v1.1.2__B_new_text_new_files	PRJEB18644	5	1	1	0
+text formatting only (v1.1.2)	v1.1.2__C_old_text_new_files	v1.1.2__B_new_text_new_files	PRJEB5714	193	46	127	0
+text formatting only (v1.1.2)	v1.1.2__C_old_text_new_files	v1.1.2__B_new_text_new_files	PRJEB6345	1055	107	406	0
+text formatting only (v1.1.2)	v1.1.2__C_old_text_new_files	v1.1.2__B_new_text_new_files	PRJNA355323	796	276	492	0
+all input changes (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__B_new_text_new_files	ALL	2963	552	1296	32
+all input changes (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__B_new_text_new_files	PRJEB14822	269	1	68	0
+all input changes (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__B_new_text_new_files	PRJEB15194	645	121	202	0
+all input changes (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__B_new_text_new_files	PRJEB18644	5	1	1	0
+all input changes (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__B_new_text_new_files	PRJEB5714	193	46	127	32
+all input changes (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__B_new_text_new_files	PRJEB6345	1055	107	406	0
+all input changes (v1.1.2)	v1.1.2__A_old_text_old_files	v1.1.2__B_new_text_new_files	PRJNA355323	796	276	492	0
+all input changes (v1.0.4)	v1.0.4__A_old_text_old_files	v1.0.4__B_new_text_new_files	ALL	2963	556	1296	28
+all input changes (v1.0.4)	v1.0.4__A_old_text_old_files	v1.0.4__B_new_text_new_files	PRJEB14822	269	0	68	0
+all input changes (v1.0.4)	v1.0.4__A_old_text_old_files	v1.0.4__B_new_text_new_files	PRJEB15194	645	126	202	0
+all input changes (v1.0.4)	v1.0.4__A_old_text_old_files	v1.0.4__B_new_text_new_files	PRJEB18644	5	1	1	0
+all input changes (v1.0.4)	v1.0.4__A_old_text_old_files	v1.0.4__B_new_text_new_files	PRJEB5714	193	46	127	28
+all input changes (v1.0.4)	v1.0.4__A_old_text_old_files	v1.0.4__B_new_text_new_files	PRJEB6345	1055	107	406	0
+all input changes (v1.0.4)	v1.0.4__A_old_text_old_files	v1.0.4__B_new_text_new_files	PRJNA355323	796	276	492	0
+code v1.0.4->v1.1.2 with Candidatus parsing restored	v1.0.4__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	ALL	2963	0	0	0
+code v1.0.4->v1.1.2 with Candidatus parsing restored	v1.0.4__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	PRJEB14822	269	0	0	0
+code v1.0.4->v1.1.2 with Candidatus parsing restored	v1.0.4__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	PRJEB15194	645	0	0	0
+code v1.0.4->v1.1.2 with Candidatus parsing restored	v1.0.4__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	PRJEB18644	5	0	0	0
+code v1.0.4->v1.1.2 with Candidatus parsing restored	v1.0.4__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	PRJEB5714	193	0	0	0
+code v1.0.4->v1.1.2 with Candidatus parsing restored	v1.0.4__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	PRJEB6345	1055	0	0	0
+code v1.0.4->v1.1.2 with Candidatus parsing restored	v1.0.4__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	PRJNA355323	796	0	0	0
+Candidatus parsing regression only (old input)	v1.1.2__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	ALL	2963	51	0	430
+Candidatus parsing regression only (old input)	v1.1.2__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	PRJEB14822	269	4	0	45
+Candidatus parsing regression only (old input)	v1.1.2__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	PRJEB15194	645	37	0	281
+Candidatus parsing regression only (old input)	v1.1.2__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	PRJEB18644	5	0	0	0
+Candidatus parsing regression only (old input)	v1.1.2__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	PRJEB5714	193	0	0	22
+Candidatus parsing regression only (old input)	v1.1.2__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	PRJEB6345	1055	1	0	1
+Candidatus parsing regression only (old input)	v1.1.2__A_old_text_old_files	v1.1.2-candidatus-patched__A_old_text_old_files	PRJNA355323	796	9	0	81
+Candidatus parsing regression only (new input)	v1.1.2__B_new_text_new_files	v1.1.2-candidatus-patched__B_new_text_new_files	ALL	2963	58	0	431
+Candidatus parsing regression only (new input)	v1.1.2__B_new_text_new_files	v1.1.2-candidatus-patched__B_new_text_new_files	PRJEB14822	269	5	0	45
+Candidatus parsing regression only (new input)	v1.1.2__B_new_text_new_files	v1.1.2-candidatus-patched__B_new_text_new_files	PRJEB15194	645	44	0	281
+Candidatus parsing regression only (new input)	v1.1.2__B_new_text_new_files	v1.1.2-candidatus-patched__B_new_text_new_files	PRJEB18644	5	0	0	0
+Candidatus parsing regression only (new input)	v1.1.2__B_new_text_new_files	v1.1.2-candidatus-patched__B_new_text_new_files	PRJEB5714	193	0	0	23
+Candidatus parsing regression only (new input)	v1.1.2__B_new_text_new_files	v1.1.2-candidatus-patched__B_new_text_new_files	PRJEB6345	1055	1	0	1
+Candidatus parsing regression only (new input)	v1.1.2__B_new_text_new_files	v1.1.2-candidatus-patched__B_new_text_new_files	PRJNA355323	796	8	0	81
+project text trailing period only	v1.1.2__C_old_text_new_files	v1.1.2__D_new_proj_text_old_samp_text_new_files	ALL	2963	1	0	0
+project text trailing period only	v1.1.2__C_old_text_new_files	v1.1.2__D_new_proj_text_old_samp_text_new_files	PRJEB14822	269	0	0	0
+project text trailing period only	v1.1.2__C_old_text_new_files	v1.1.2__D_new_proj_text_old_samp_text_new_files	PRJEB15194	645	0	0	0
+project text trailing period only	v1.1.2__C_old_text_new_files	v1.1.2__D_new_proj_text_old_samp_text_new_files	PRJEB18644	5	0	0	0
+project text trailing period only	v1.1.2__C_old_text_new_files	v1.1.2__D_new_proj_text_old_samp_text_new_files	PRJEB5714	193	0	0	0
+project text trailing period only	v1.1.2__C_old_text_new_files	v1.1.2__D_new_proj_text_old_samp_text_new_files	PRJEB6345	1055	0	0	0
+project text trailing period only	v1.1.2__C_old_text_new_files	v1.1.2__D_new_proj_text_old_samp_text_new_files	PRJNA355323	796	1	0	0
+sample text segment order only	v1.1.2__D_new_proj_text_old_samp_text_new_files	v1.1.2__B_new_text_new_files	ALL	2963	551	1296	0
+sample text segment order only	v1.1.2__D_new_proj_text_old_samp_text_new_files	v1.1.2__B_new_text_new_files	PRJEB14822	269	1	68	0
+sample text segment order only	v1.1.2__D_new_proj_text_old_samp_text_new_files	v1.1.2__B_new_text_new_files	PRJEB15194	645	121	202	0
+sample text segment order only	v1.1.2__D_new_proj_text_old_samp_text_new_files	v1.1.2__B_new_text_new_files	PRJEB18644	5	1	1	0
+sample text segment order only	v1.1.2__D_new_proj_text_old_samp_text_new_files	v1.1.2__B_new_text_new_files	PRJEB5714	193	46	127	0
+sample text segment order only	v1.1.2__D_new_proj_text_old_samp_text_new_files	v1.1.2__B_new_text_new_files	PRJEB6345	1055	107	406	0
+sample text segment order only	v1.1.2__D_new_proj_text_old_samp_text_new_files	v1.1.2__B_new_text_new_files	PRJNA355323	796	275	492	0
+original vs v1.1.2 with parsing fixed (remaining = input text)	ORIGINAL_old	v1.1.2-candidatus-patched__B_new_text_new_files	ALL	2963	556	1296	28
+original vs v1.1.2 with parsing fixed (remaining = input text)	ORIGINAL_old	v1.1.2-candidatus-patched__B_new_text_new_files	PRJEB14822	269	0	68	0
+original vs v1.1.2 with parsing fixed (remaining = input text)	ORIGINAL_old	v1.1.2-candidatus-patched__B_new_text_new_files	PRJEB15194	645	126	202	0
+original vs v1.1.2 with parsing fixed (remaining = input text)	ORIGINAL_old	v1.1.2-candidatus-patched__B_new_text_new_files	PRJEB18644	5	1	1	0
+original vs v1.1.2 with parsing fixed (remaining = input text)	ORIGINAL_old	v1.1.2-candidatus-patched__B_new_text_new_files	PRJEB5714	193	46	127	28
+original vs v1.1.2 with parsing fixed (remaining = input text)	ORIGINAL_old	v1.1.2-candidatus-patched__B_new_text_new_files	PRJEB6345	1055	107	406	0
+original vs v1.1.2 with parsing fixed (remaining = input text)	ORIGINAL_old	v1.1.2-candidatus-patched__B_new_text_new_files	PRJNA355323	796	276	492	0

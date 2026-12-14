@@ -1,0 +1,17 @@
+2026-12-10 13:55:15,753 trapiche.cli [INFO] trapiche CLI invoked | command_line_arguments='trapiche benchmark/supp_analyses_2026-12-10/scaling/inputs/scaling_n00001.ndjson -o benchmark/supp_analyses_2026-12-10/scaling/outputs/scaling_n00001_v1.1.5.ndjson --log-file benchmark/supp_analyses_2026-12-10/logs/scaling_n00001.trapiche.log --disable-minimal-result --sample-study-text-heuristic'
+2026-12-10 13:55:15,753 trapiche.cli [INFO] Parsed arguments: Namespace(input='benchmark/supp_analyses_2026-12-10/scaling/inputs/scaling_n00001.ndjson', output='benchmark/supp_analyses_2026-12-10/scaling/outputs/scaling_n00001_v1.1.5.ndjson', disable_minimal_result=True, run_text=None, run_vectorise=None, run_taxonomy=None, sample_study_text_heuristic=True, config_file=None, text_hf_model=None, text_model_version=None, text_local_model_dir=None, vector_hf_model=None, vector_model_version=None, vector_local_model_dir=None, taxonomy_hf_model=None, taxonomy_model_version=None, taxonomy_local_model_dir=None, log_file='benchmark/supp_analyses_2026-12-10/logs/scaling_n00001.trapiche.log', log_level=20)
+2026-12-10 13:55:15,755 trapiche.api [INFO] TrapicheWorkflowFromSequence created
+2026-12-10 13:55:15,755 trapiche.api [INFO] workflow_params | run_text=True keep_text_results=True run_vectorise=True keep_vectorise_results=False run_taxonomy=True keep_taxonomy_results=True output_keys=None sample_study_text_heuristic=True run_study_summary=True study_summary_confidence_threshold=0.2
+2026-12-10 13:55:15,755 trapiche.api [INFO] text_params | device=None max_length=256 batch_size=8 threshold_rule=0.01 split_sentences=False hf_model='microbiome-informatics/trapiche-biome-classifier-text' model_version='1.0' local_model_dir=None
+2026-12-10 13:55:15,755 trapiche.api [INFO] vectorise_params | hf_model='microbiome-informatics/trapiche-biome-vectorizer-taxonomy' model_version='1.0' local_model_dir=None
+2026-12-10 13:55:15,755 trapiche.api [INFO] taxonomy_params | batch_size=200 dominance_threshold=0.5 top_prob_diff_threshold=0.05 top_prob_ratio_threshold=0.9 hf_model='microbiome-informatics/trapiche-biome-classifier-taxonomy' model_version='1.0' local_model_dir=None
+2026-12-10 13:55:15,755 trapiche.workflow [INFO] Running Trapiche workflow | run_text=True | run_vectorise=True | run_taxonomy=True | sample_study_text_heuristic=True
+2026-12-10 13:55:15,755 trapiche.workflow [INFO] Running TextToBiome step | use_heuristic=True
+2026-12-10 13:55:25,782 trapiche.taxonomy_vectorization [INFO] Loading biome embeddings (full_model=False)
+2026-12-10 13:55:25,791 trapiche.taxonomy_vectorization [INFO] Loading taxonomy_graph file=~/.cache/huggingface/hub/models--microbiome-informatics--trapiche-biome-vectorizer-taxonomy/snapshots/8685716e143c4961855f6b9e01fb95f046caeea6/1.0/taxonomy_graph_1.0.graphml
+2026-12-10 13:55:30,332 trapiche.workflow [INFO] Running TaxonomyToBiome step | model_name=microbiome-informatics/trapiche-biome-classifier-taxonomy | model_version=1.0
+2026-12-10 13:55:30,333 trapiche.taxonomy_prediction [INFO] predict_runs called n_samples=1
+2026-12-10 13:55:30,333 trapiche.taxonomy_prediction [INFO] vectorise_run output shape=(1, 200)
+2026-12-10 13:55:41,465 trapiche.taxonomy_prediction [INFO] chunked_fuzzy_prediction output size=1
+2026-12-10 13:55:41,466 trapiche.api [INFO] Workflow finished
+2026-12-10 13:55:41,466 trapiche.cli [INFO] Writing results to | output_path=benchmark/supp_analyses_2026-12-10/scaling/outputs/scaling_n00001_v1.1.5.ndjson

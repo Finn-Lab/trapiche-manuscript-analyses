@@ -1,0 +1,5 @@
+filename	ns	tau	n	tp	fp	fn	pr	rc	cov	mi	ru	f	s	pr_micro	rc_micro	f_micro	cov_max
+mgnify_project_annotation_amend_obo.txt	default	0.010	325.000	1.240	0.775	2.557	0.623	0.420	1.000	0.775	2.557	0.502	2.672	0.615	0.327	0.427	1.000
+onn4mst_predictions_amend_obo.txt	default	0.010	325.000	2.058	2.932	1.738	0.452	0.591	1.000	2.932	1.738	0.512	3.409	0.412	0.542	0.468	1.000
+trapiche_final_predictions_amend_obo.txt	default	0.010	325.000	2.246	1.938	1.551	0.570	0.673	1.000	1.938	1.551	0.617	2.482	0.537	0.592	0.563	1.000
+trapiche_raw_predictions_amend_obo.txt	default	0.130	323.000	2.480	2.732	1.317	0.517	0.703	0.994	2.732	1.317	0.596	3.033	0.476	0.653	0.551	1.000

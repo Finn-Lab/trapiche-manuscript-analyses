@@ -1,0 +1,7 @@
+,Trapiche,EXPERT,ONN4MST
+SLURM jobs (n),1.0,3.0,27.0
+Total wall time (h),0.4197,0.0206,7.4578
+Peak memory per job (GiB),41.16,3.39,22.21
+Reserved memory per job (GiB),76.0,32.0,36.0
+Peak memory × wall time (GiB·h),17.2758,0.0548,32.3748
+Throughput (samples h⁻¹),14414.2952,294324.3243,811.2336

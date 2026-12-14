@@ -1,0 +1,6 @@
+[submodule "TOOLS/CAFA-evaluator"]
+	path = TOOLS/CAFA-evaluator
+	url = https://github.com/BioComputingUP/CAFA-evaluator.git
+[submodule "TOOLS/ONN4MST"]
+	path = TOOLS/ONN4MST
+	url = https://github.com/HUST-NingKang-Lab/ONN4MST.git

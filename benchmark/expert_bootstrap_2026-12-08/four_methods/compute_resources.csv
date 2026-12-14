@@ -1,0 +1,5 @@
+method,slurm_jobs,total_wall_time_h,peak_memory_gib,reserved_memory_gib,memory_x_wall_time_gib_h,throughput_samples_per_h,n_samples,nodes,cores_per_job
+ONN4MST,27,7.4578,22.2100,36.0000,32.3748,811.2336,6050,compute-node;compute-node;compute-node;compute-node;compute-node;compute-node;compute-node;compute-node;compute-node;compute-node;compute-node;compute-node;compute-node;compute-node;compute-node;compute-node;compute-node;compute-node;compute-node,1
+Trapiche,1,0.4197,41.1600,76.0000,17.2758,14414.2952,6050,compute-node,1
+EXPERT,3,0.0206,3.3900,32.0000,0.0548,294324.3243,6050,compute-node;compute-node,1
+EXPERT (convert + search only),2,0.0106,3.3900,32.0000,0.0334,573157.8947,6050,compute-node;compute-node,1

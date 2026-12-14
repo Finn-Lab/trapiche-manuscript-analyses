@@ -1,0 +1,26 @@
+....2026-09-28 16:32:09,287 trapiche.utils [WARNING] Unknown biome label 'root:Nonexistent:Biome'; dropping.
+2026-09-28 16:32:34,065 trapiche.workflow [WARNING] Sample at position 1 has neither ext_text_pred_project nor ext_text_pred_sample; text predictions will be None.
+.....trapiche/trapiche/config.py:207: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpqmnyjtva/trapiche.log' mode='a' encoding='utf-8'>
+  logger.handlers.clear()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..trapiche/trapiche/config.py:207: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6c8iq99l/trapiche.log' mode='a' encoding='utf-8'>
+  logger.handlers.clear()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..........................
+======================================================================
+FAIL: test_cli_full_if_available (test.test_integration_api_cli.TestCLIIntegration.test_cli_full_if_available)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "trapiche/test/test_integration_api_cli.py", line 251, in test_cli_full_if_available
+    self.fail(
+AssertionError: CLI failed: returncode=-9
+stdout=
+stderr=
+
+----------------------------------------------------------------------
+Ran 64 tests in 43.513s
+
+FAILED (failures=1)
+Failed to parse taxonomy file sample_pr2.mseq: boom
+exit=1
+slurmstepd: error: Detected 1 oom_kill event in StepId=56864215.batch. Some of the step tasks have been OOM Killed.

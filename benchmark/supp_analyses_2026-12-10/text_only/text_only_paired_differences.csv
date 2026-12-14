@@ -1,0 +1,25 @@
+evaluation,metric,comparison,point_diff,ci_low,ci_high,p_boot_two_sided
+pair,precision,Trapiche (text only) minus ONN4MST,0.2883,0.1329,0.4861,0.0000
+pair,recall,Trapiche (text only) minus ONN4MST,0.1319,0.0319,0.2613,0.0080
+pair,f1,Trapiche (text only) minus ONN4MST,0.1817,0.0696,0.3265,0.0000
+pair,precision,Trapiche (text only) minus EXPERT,0.3151,0.1592,0.5198,0.0000
+pair,recall,Trapiche (text only) minus EXPERT,0.0917,0.0033,0.2297,0.0420
+pair,f1,Trapiche (text only) minus EXPERT,0.1565,0.0590,0.3101,0.0020
+pair,precision,Trapiche (text only) minus Trapiche (taxonomy only),0.2507,0.1345,0.4208,0.0000
+pair,recall,Trapiche (text only) minus Trapiche (taxonomy only),-0.0160,-0.1141,0.0965,0.9480
+pair,f1,Trapiche (text only) minus Trapiche (taxonomy only),0.0591,-0.0391,0.1752,0.1780
+pair,precision,Trapiche (text only) minus Trapiche (taxonomy + text),0.0290,-0.0600,0.1331,0.4100
+pair,recall,Trapiche (text only) minus Trapiche (taxonomy + text),-0.2940,-0.3926,-0.2196,0.0000
+pair,f1,Trapiche (text only) minus Trapiche (taxonomy + text),-0.2000,-0.2831,-0.1278,0.0000
+cafa,precision,Trapiche (text only) minus ONN4MST,0.1421,0.0632,0.2287,0.0000
+cafa,recall,Trapiche (text only) minus ONN4MST,0.0330,-0.0699,0.1581,0.5520
+cafa,fmax,Trapiche (text only) minus ONN4MST,0.0826,-0.0046,0.1907,0.0680
+cafa,precision,Trapiche (text only) minus EXPERT,0.1490,0.0708,0.2400,0.0000
+cafa,recall,Trapiche (text only) minus EXPERT,0.0148,-0.0858,0.1430,0.8200
+cafa,fmax,Trapiche (text only) minus EXPERT,0.0768,-0.0133,0.1896,0.1020
+cafa,precision,Trapiche (text only) minus Trapiche (taxonomy only),0.1348,0.0510,0.2274,0.0000
+cafa,recall,Trapiche (text only) minus Trapiche (taxonomy only),-0.0094,-0.1076,0.1079,0.8660
+cafa,fmax,Trapiche (text only) minus Trapiche (taxonomy only),0.0577,-0.0351,0.1637,0.2260
+cafa,precision,Trapiche (text only) minus Trapiche (taxonomy + text),0.0383,0.0013,0.0770,0.0460
+cafa,recall,Trapiche (text only) minus Trapiche (taxonomy + text),-0.0263,-0.0983,0.0645,0.5340
+cafa,fmax,Trapiche (text only) minus Trapiche (taxonomy + text),0.0022,-0.0504,0.0651,0.9860

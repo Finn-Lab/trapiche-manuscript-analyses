@@ -1,0 +1,46 @@
+[2026-12-10T12:55:31+00:00] chunk_020 job=50906170 host=compute-node n=2000 trapiche=1.1.5
+	Command being timed: "trapiche ANALYSIS/MGNIFY_ALL_SAMPLES/V1.1.3/chunks/chunk_020.ndjson -o mgnify_v115_outputs/chunk_020.trapiche_results_v1.1.5.ndjson --log-file mgnify_v115_outputs/chunk_020.trapiche_results_v1.1.5.trapiche.log --disable-minimal-result --sample-study-text-heuristic"
+	User time (seconds): 267.38
+	System time (seconds): 5.15
+	Percent of CPU this job got: 294%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:32.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 35230024
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1091502
+	Voluntary context switches: 54700
+	Involuntary context switches: 1213
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+[2026-12-10T12:57:03+00:00] exit=0 output_lines=2000
+Name                : trapiche_v115_mgnify
+Partition           : short
+Nodes               : compute-node
+Cores               : 4
+GPUs                : 0
+State               : RUNNING
+ExitCode            : --
+Submit              : 2026-12-10T12:55:29
+Start               : 2026-12-10T12:55:31
+End                 : --
+Waited              : 00:00:00
+Reserved walltime   : 02:00:00
+Used walltime       : 00:01:32
+Used CPU time       : 00:00:00
+% User (Computation): --
+% System (I/O)      : --
+Mem reserved        : 45G
+Max Mem used        : 33.44G (compute-node)
+Max Disk Write      : 14.47M (compute-node)
+Max Disk Read       : 9.66G (compute-node)
+GPU utilization     : --

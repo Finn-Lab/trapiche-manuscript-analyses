@@ -1,0 +1,69 @@
+method,method_label,biome_pair,n_samples,n_studies,f1_point,ci_low,ci_high,boot_se,n_reps_with_pair
+onn4mst_0.5,ONN4MST,Air,32,4,0.0000,0.0000,0.0000,0.0000,981
+onn4mst_0.5,ONN4MST,Aquatic:freshwater,189,3,0.1176,0.0000,0.1356,0.0586,959
+onn4mst_0.5,ONN4MST,Aquatic:marine,439,8,0.7467,0.2996,0.8890,0.1437,1000
+onn4mst_0.5,ONN4MST,Aquatic:non_marine_saline_and_alkaline,29,5,0.2500,0.0000,0.8333,0.2143,994
+onn4mst_0.5,ONN4MST,Aquatic:thermal_springs,66,4,0.0000,0.0000,0.0000,0.0000,990
+onn4mst_0.5,ONN4MST,Engineered:food_production,183,8,0.0000,0.0000,0.0000,0.0000,1000
+onn4mst_0.5,ONN4MST,Engineered:solid_waste,78,5,0.0000,0.0000,0.0000,0.0000,996
+onn4mst_0.5,ONN4MST,Engineered:wastewater,45,7,0.2381,0.0000,0.4590,0.1287,998
+onn4mst_0.5,ONN4MST,Fish:digestive_system,75,4,0.0000,0.0000,0.0000,0.0000,993
+onn4mst_0.5,ONN4MST,Human:digestive_system,673,12,0.6725,0.3963,0.8250,0.1085,1000
+onn4mst_0.5,ONN4MST,Human:reproductive_system,660,5,0.5748,0.3586,0.6281,0.0797,996
+onn4mst_0.5,ONN4MST,Human:respiratory_system,1083,5,0.7984,0.0265,0.9186,0.2978,995
+onn4mst_0.5,ONN4MST,Human:skin,510,5,0.4863,0.1738,0.7539,0.1564,995
+onn4mst_0.5,ONN4MST,Invertebrates:arthropoda,60,4,0.1250,0.0000,0.3429,0.1055,982
+onn4mst_0.5,ONN4MST,Non_human:digestive_system,103,2,0.7860,0.4141,0.9287,0.1401,858
+onn4mst_0.5,ONN4MST,Plants:rhizosphere,57,4,0.5051,0.0000,0.7471,0.1718,982
+onn4mst_0.5,ONN4MST,Plants:root,177,3,0.2905,0.0000,0.5601,0.1278,943
+expert_0.5,EXPERT,Air,32,4,0.0000,0.0000,0.0000,0.0000,981
+expert_0.5,EXPERT,Aquatic:freshwater,189,3,0.4498,0.0000,0.5037,0.2213,959
+expert_0.5,EXPERT,Aquatic:marine,439,8,0.7095,0.2542,0.8730,0.1546,1000
+expert_0.5,EXPERT,Aquatic:non_marine_saline_and_alkaline,29,5,0.2963,0.0000,0.8696,0.2329,994
+expert_0.5,EXPERT,Aquatic:thermal_springs,66,4,0.0000,0.0000,0.0000,0.0000,990
+expert_0.5,EXPERT,Engineered:food_production,183,8,0.0000,0.0000,0.0000,0.0000,1000
+expert_0.5,EXPERT,Engineered:solid_waste,78,5,0.0000,0.0000,0.0000,0.0000,996
+expert_0.5,EXPERT,Engineered:wastewater,45,7,0.1690,0.0000,0.4351,0.1384,998
+expert_0.5,EXPERT,Fish:digestive_system,75,4,0.0000,0.0000,0.0000,0.0000,993
+expert_0.5,EXPERT,Human:digestive_system,673,12,0.7459,0.5054,0.8628,0.0940,1000
+expert_0.5,EXPERT,Human:reproductive_system,660,5,0.8237,0.5645,0.8831,0.0952,996
+expert_0.5,EXPERT,Human:respiratory_system,1083,5,0.7771,0.0302,0.8880,0.2847,995
+expert_0.5,EXPERT,Human:skin,510,5,0.6131,0.4332,0.6879,0.0608,995
+expert_0.5,EXPERT,Invertebrates:arthropoda,60,4,0.1284,0.0000,0.3100,0.0749,982
+expert_0.5,EXPERT,Non_human:digestive_system,103,2,0.6332,0.2396,0.8717,0.1738,858
+expert_0.5,EXPERT,Plants:rhizosphere,57,4,0.3243,0.0000,0.6074,0.1805,982
+expert_0.5,EXPERT,Plants:root,177,3,0.4500,0.0000,0.5467,0.1417,943
+trapiche_taxo,Trapiche (taxonomy only),Air,32,4,0.0000,0.0000,0.0000,0.0000,981
+trapiche_taxo,Trapiche (taxonomy only),Aquatic:freshwater,189,3,0.7391,0.0000,0.8266,0.2278,959
+trapiche_taxo,Trapiche (taxonomy only),Aquatic:marine,439,8,0.7530,0.5394,0.8579,0.0792,1000
+trapiche_taxo,Trapiche (taxonomy only),Aquatic:non_marine_saline_and_alkaline,29,5,0.3415,0.0000,0.8333,0.2341,994
+trapiche_taxo,Trapiche (taxonomy only),Aquatic:thermal_springs,66,4,0.6931,0.0000,1.0000,0.1739,990
+trapiche_taxo,Trapiche (taxonomy only),Engineered:food_production,183,8,0.2101,0.0000,0.4473,0.1128,1000
+trapiche_taxo,Trapiche (taxonomy only),Engineered:solid_waste,78,5,0.0000,0.0000,0.0000,0.0000,996
+trapiche_taxo,Trapiche (taxonomy only),Engineered:wastewater,45,7,0.4909,0.1775,0.7273,0.1392,998
+trapiche_taxo,Trapiche (taxonomy only),Fish:digestive_system,75,4,0.3619,0.0000,0.7161,0.2176,993
+trapiche_taxo,Trapiche (taxonomy only),Human:digestive_system,673,12,0.7384,0.4822,0.8468,0.0952,1000
+trapiche_taxo,Trapiche (taxonomy only),Human:reproductive_system,660,5,0.9235,0.5501,0.9816,0.1185,996
+trapiche_taxo,Trapiche (taxonomy only),Human:respiratory_system,1083,5,0.7146,0.0138,0.8153,0.2351,995
+trapiche_taxo,Trapiche (taxonomy only),Human:skin,510,5,0.6011,0.3045,0.8013,0.1304,995
+trapiche_taxo,Trapiche (taxonomy only),Invertebrates:arthropoda,60,4,0.2087,0.0000,0.5559,0.1735,982
+trapiche_taxo,Trapiche (taxonomy only),Non_human:digestive_system,103,2,0.5345,0.1566,0.7867,0.1863,858
+trapiche_taxo,Trapiche (taxonomy only),Plants:rhizosphere,57,4,0.2388,0.0000,0.4693,0.1335,982
+trapiche_taxo,Trapiche (taxonomy only),Plants:root,177,3,0.6084,0.0476,0.7196,0.2044,943
+trapiche_full,Trapiche (taxonomy + text),Air,32,4,0.5778,0.0000,1.0000,0.3164,981
+trapiche_full,Trapiche (taxonomy + text),Aquatic:freshwater,189,3,0.2170,0.0000,1.0000,0.3865,959
+trapiche_full,Trapiche (taxonomy + text),Aquatic:marine,439,8,0.8020,0.3487,0.9892,0.1742,1000
+trapiche_full,Trapiche (taxonomy + text),Aquatic:non_marine_saline_and_alkaline,29,5,1.0000,1.0000,1.0000,0.0000,994
+trapiche_full,Trapiche (taxonomy + text),Aquatic:thermal_springs,66,4,0.9355,0.6667,1.0000,0.0900,990
+trapiche_full,Trapiche (taxonomy + text),Engineered:food_production,183,8,0.7379,0.4750,1.0000,0.1538,1000
+trapiche_full,Trapiche (taxonomy + text),Engineered:solid_waste,78,5,0.9870,0.9326,1.0000,0.0227,996
+trapiche_full,Trapiche (taxonomy + text),Engineered:wastewater,45,7,0.8090,0.3761,1.0000,0.1609,998
+trapiche_full,Trapiche (taxonomy + text),Fish:digestive_system,75,4,0.9796,0.9091,1.0000,0.0221,993
+trapiche_full,Trapiche (taxonomy + text),Human:digestive_system,673,12,0.7798,0.5055,0.9169,0.1085,1000
+trapiche_full,Trapiche (taxonomy + text),Human:reproductive_system,660,5,0.9243,0.5458,0.9817,0.1181,996
+trapiche_full,Trapiche (taxonomy + text),Human:respiratory_system,1083,5,0.7156,0.0274,0.8153,0.2315,995
+trapiche_full,Trapiche (taxonomy + text),Human:skin,510,5,0.6337,0.3140,0.8288,0.1340,995
+trapiche_full,Trapiche (taxonomy + text),Invertebrates:arthropoda,60,4,0.9483,0.8675,1.0000,0.0358,982
+trapiche_full,Trapiche (taxonomy + text),Non_human:digestive_system,103,2,0.7727,0.3152,0.9879,0.1862,858
+trapiche_full,Trapiche (taxonomy + text),Plants:rhizosphere,57,4,0.4301,0.0000,0.7164,0.1786,982
+trapiche_full,Trapiche (taxonomy + text),Plants:root,177,3,0.8063,0.2821,0.9180,0.2143,943

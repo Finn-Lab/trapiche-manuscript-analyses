@@ -1,0 +1,29 @@
+{
+  "n_pair": 4459,
+  "n_cafa": 5244,
+  "pair_prediction_categories": {
+    "Partial": 2987,
+    "Aquatic:marine": 525,
+    "Plants:root": 210,
+    "Invertebrates:tunicates": 170,
+    "Engineered:food_production": 166,
+    "Engineered:solid_waste": 70,
+    "Aquatic:thermal_springs": 57,
+    "Invertebrates:arthropoda": 48,
+    "Engineered:wastewater": 45,
+    "Microbial": 41,
+    "Air": 31,
+    "Aquatic:non_marine_saline_and_alkaline": 28,
+    "Invertebrates:spiralia": 25,
+    "Fungi": 25,
+    "Aquatic:freshwater": 23,
+    "Engineered:lab_enrichment": 7,
+    "Aquatic:lentic": 1
+  },
+  "pair_set_top_label_depth_counts": {
+    "3": 595,
+    "4": 634,
+    "5": 290,
+    "6": 2940
+  }
+}

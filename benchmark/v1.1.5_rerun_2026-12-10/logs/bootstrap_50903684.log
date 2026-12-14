@@ -1,0 +1,14 @@
+analysis=v115 expert_key=expert_0.5
+job 50903684 on compute-node 2026-12-10T12:47:50+00:00; git 540bc0b96dc69806529f696efda7483acf0a4e77
+Traceback (most recent call last):
+  File "benchmark/expert_bootstrap_2026-12-08/scripts/01_point_estimates.py", line 32, in <module>
+    pair_df, common_samples, meta = C.load_pair_data()
+  File "benchmark/expert_bootstrap_2026-12-08/scripts/common.py", line 147, in load_pair_data
+    d = json.loads(Path(compiled_json or COMPILED_JSON).read_text())
+  File "/usr/lib64/python3.9/pathlib.py", line 1194, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/usr/lib64/python3.9/pathlib.py", line 1180, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "/usr/lib64/python3.9/pathlib.py", line 1038, in _opener
+    return self._accessor.open(self, flags, mode)
+FileNotFoundError: [Errno 2] No such file or directory: 'benchmark/v1.1.5_rerun_2026-12-10/analysis/inputs/compiled_predictions_with_expert.json'
