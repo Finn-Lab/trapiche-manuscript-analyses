@@ -18,6 +18,7 @@ Code and intermediate data behind the figures and tables of
 | `benchmark/supp_analyses_2026-12-10/` | Text-only ablation, threshold stability, robustness, scaling (Supplementary Tables 1-3, Supplementary Figure 7) |
 | `TOOLS/AD_HOC/` | Trapiche runs on MGnify, the Figure 3c version comparison, and Figure 3 (`16_figure3_confident_calls.py`) |
 | `ANALYSIS/`, `DATA/`, `MATERIAL/` | Intermediate results, inputs, and figure/table outputs |
+| `TOOLS/CAFA-evaluator`, `TOOLS/ONN4MST` | Upstream tools, as git submodules pinned to the versions used |
 
 `benchmark/expert_bootstrap_2026-12-08/` and `benchmark/v1.1.5_rerun_2026-12-10/` have a `README.md` or `REPORT.md`
 with the commands, versions and job IDs; the other scripts describe their inputs and outputs in their headers.
@@ -25,6 +26,10 @@ Paths are relative to the repository root. SLURM scripts are submitted from the 
 software locations from environment variables (e.g. `TRAPICHE_VENV`).
 
 ## Rerunning
+
+Clone with `git clone --recurse-submodules` to get the two tools under `TOOLS/`; archived copies of this
+repository do not include them (CAFA-evaluator: https://github.com/BioComputingUP/CAFA-evaluator,
+ONN4MST: https://github.com/HUST-NingKang-Lab/ONN4MST).
 
 Python 3.9 with the pins in `benchmark/expert_bootstrap_2026-12-08/environment_bootstrap_venv.txt`.
 Figure 3 and Supplementary Figures 3, 5 and 6 need only the data deposit:
